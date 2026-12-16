@@ -1,0 +1,102 @@
+# 7. Adding Shelly devices
+
+[← Overview](README.md) · [Deutsch](../de/07-shelly.md)
+
+**Time:** 5–10 minutes per device · **You need:** a connected display in the **Wi-Fi** or LAN and the Shelly
+device within Bluetooth range.
+
+Shelly devices have **no tile of their own**. The display reads and switches them and passes everything on to the
+Miniserver over **Modbus** ([Modbus](05-modbus.md)). In Loxone Config you then use them like any other input or
+output.
+
+There are two kinds:
+
+| Kind | Examples | How the display reaches them |
+|---|---|---|
+| **Shelly BLU** (battery) | door/window, motion, H&T (temperature/humidity), button, wall switch, distance, weather station | **Bluetooth** – the display listens, no pairing needed |
+| **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor) | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
+
+## Search for the device
+
+1. Tab **Plug-ins** → **Add ▾ → Devices → Shelly device …**
+2. **Start Bluetooth search**.
+3. **Press the button of the device** so that it sends (BLU devices send only rarely otherwise). It appears in the
+   list.
+
+![Add Shelly](img/tool_shelly_add.png)
+
+*What you see now:* model, Bluetooth address and signal strength; “encrypted” or “set up Wi-Fi” behind it.
+
+## Shelly BLU (sensors and buttons)
+
+1. Select the device and give it a name (e.g. “Bathroom window”).
+2. **Encrypted?** Then enter the **key** (32 characters). You find it in the Shelly app or the Shelly BLE debug app
+   when you switch on the encryption there.
+3. **OK** – done. No pairing, no extra load on the battery.
+
+Double-clicking the device shows its settings with the Modbus values (e.g. window open, battery, illuminance,
+rotation):
+
+![Shelly BLU door/window](img/tool_shelly_sensor.png)
+
+## Shelly Wi-Fi (Plug M Gen3, Presence Gen4)
+
+### New device – set up Wi-Fi
+
+1. Select the device marked “set up Wi-Fi” in the list.
+2. **Set up Wi-Fi** – over Bluetooth the display gives the Shelly **the Wi-Fi it is in itself** (name and
+   password; nobody sees the password).
+3. Wait until the device is in the Wi-Fi; the tool shows its new address.
+4. Recommended: choose a **fixed address** so that the display always finds the device.
+5. Set a **password** for the Shelly device (protects it in the Wi-Fi), **Test connection**, **OK**.
+
+### Device is already in the Wi-Fi
+
+Set up with the Shelly app? Then **Search in the Wi-Fi** – the display finds it in the network. Select it, enter the
+password of the device (if set), **OK**.
+
+![Shelly plug](img/tool_shelly_plug.png)
+
+The plug delivers power, voltage, current, energy and temperature among others; the output **Relay** switches it from
+the Miniserver.
+
+### Presence sensor (Presence Gen4)
+
+Set up like the plug. Then you define the **zones** (e.g. “Sofa”, “Dining table”) directly in the config tool – you
+do not need the Shelly app for that.
+
+1. Double-click the presence sensor in the plug-in list and choose **Zones and sensor settings …** (or right-click
+   the entry). The tool loads the zones from the sensor through the display.
+
+   ![Zones of the presence sensor](img/tool_presence_zones.png)
+
+   *What you see now:* on the left the room from above, as you look from the room at the sensor (yellow dot at the
+   top, grid 0.5 m, up to 8 m). Zones are coloured rectangles, **red dots** are persons the sensor detects right
+   now – live, every second. So you see at once whether a zone is in the right place.
+2. **Add zone** creates a new zone. **Drag** a zone to move it, drag a **yellow corner** to resize it.
+3. **Double-click** a zone (or **Zone …**): name, colour, **Zone active**, **Presence after** (how long someone must
+   be detected) and **Absence after** (how long nobody must be there until the zone counts as empty).
+   **Delete zone** removes it.
+4. On the right the tabs for the sensor itself: **LED**, **Mounting** (height, **Calibrate tilt** – mount the sensor
+   first and keep it still), **Detection**, **Fine-tuning** and **Brightness**.
+5. **Apply** writes the zones and settings to the sensor through the display.
+
+**Back up and copy:** **Save backup** keeps the settings of the sensor in the configuration, **Restore …** writes them
+back (e.g. after a replacement). **Save as template …** and **Apply template …** copy zones and settings to another
+presence sensor.
+
+In the Miniserver the main zone and up to 4 further zones arrive as their own presence inputs (see *Modbus IOs* in the plug-in settings).
+
+## Afterwards
+
+1. **Transfer to display**.
+2. **Modbus in the Miniserver program …** – see [Modbus](05-modbus.md).
+
+## Problems
+
+| Problem | Solution |
+|---|---|
+| A BLU device does not appear | Press the button of the device and search again; closer to the display |
+| Values stay empty | Encrypted? Check the key. |
+| Plug “not reachable” | Is it in the Wi-Fi (LED)? Fixed address right? **Test connection** in the window |
+| “Set up Wi-Fi” fails | The display itself must be in the **Wi-Fi** (not only LAN), otherwise it knows no Wi-Fi password |

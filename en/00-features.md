@@ -1,0 +1,203 @@
+# What can the Home Automation Display do?
+
+[← Overview](README.md) · [Deutsch](../de/00-funktionen.md)
+
+**Your Loxone home at a glance – right on the wall, no phone, no app.**
+
+Control lights, shading, heating, energy, music and the door lock with one tap on a touch display. You decide what
+appears where: in the config tool on your PC you design your pages by drag & drop, with a preview, and send them to
+the display with one click.
+
+## Two sizes – one way to use it
+
+| Compact: square, 480 × 480 | Spacious: 8 inch, 1280 × 800 |
+|---|---|
+| ![Square display](img/display_page.png) | ![8-inch display](img/display_page_8inch.png) |
+| Fits where a light switch would be. Ideal for single rooms: lights, blinds and room climate always at hand. | The control centre for the whole house. Plenty of room for tiles, energy flow, calendar and weather on one page – mounted in landscape or portrait. |
+
+Both versions run the same software and use the same config tool. Your pages adapt to the size.
+
+## Design your display your way
+
+No rigid template: you decide what goes where and how it looks.
+
+- **Tabs in your order** – by room, floor or topic such as "Energy" and "Garden", each with its own name and icon.
+  On the display you swipe between the tabs.
+- **Arrange tiles freely** – drag & drop to any place, in any size, snapping to halves, thirds and quarters. A tile
+  can also fill the whole page.
+- **Your own labels** – give each tile the name you want instead of the one from Loxone Config; or show just the icon
+  without text.
+- **Your own icons and colours** – icons from the library or your own SVG files, tile colours automatically by
+  function or chosen individually. Lighting moods and selection buttons can be renamed and given icons too.
+- **Your style** – light or dark design, pages longer than the screen (just keep swiping).
+
+The **preview** in the config tool shows every change as it will look on the display – once everything is right,
+send it with one click.
+
+![Designing pages in the config tool](img/tool_main.png)
+
+[Designing pages](04-designing-pages.md)
+
+## All your Loxone blocks – beautifully as tiles
+
+The display recognises more than 50 Loxone block types automatically and shows each as a fitting tile: a dimmer as
+a slider, the room controller as a dial, the blind with a window picture, the energy flow as a live graphic. A tap
+operates it, a **gear** or **button i** opens all details.
+
+| Light | Shading | Climate | Energy |
+|---|---|---|---|
+| ![Lighting controller](img/blocks/LightControllerV2.png) | ![Blind](img/blocks/Jalousie.png) | ![Room controller](img/blocks/IRoomControllerV2.png) | ![Energy flow](img/blocks/EFM.png) |
+
+Any tile can also fill a whole page – for example the energy flow as a large dashboard.
+
+![Energy flow over the whole page](img/blocks/EFM_full.png)
+
+All blocks with pictures: [Supported blocks](13-blocks.md)
+
+## Weather and calendar – your day at a glance
+
+The weather forecast for your location and the family's appointments from Google, Outlook or iCloud appear right on
+the display, coloured by calendar, with a day view. Especially handy: keywords such as "holiday" or "home office"
+switch operating modes in the Miniserver automatically – the heating knows nobody is home.
+
+Both fit as a small tile next to other blocks or fill a whole page – as an information screen, e.g. in the hallway.
+
+| | Tile | Whole page |
+|---|---|---|
+| **Weather** | ![Weather as a tile](img/blocks/PluginForecast.png) | ![Weather over the whole page](img/blocks/PluginForecast_full.png) |
+| **Calendar** | ![Calendar as a tile](img/blocks/PluginCalendar.png) | ![Calendar over the whole page](img/blocks/PluginCalendar_full.png) |
+
+Month view on the 8-inch display:
+
+![Calendar on the 8-inch display](img/display_calendar_8inch.png)
+
+[Set up weather forecast and calendar](08-weather-calendar.md)
+
+## The front door under control – Nuki on the display
+
+Nuki Smart Lock and Nuki Opener connect directly to the display over Bluetooth – no bridge needed. Lock, unlock,
+open the door, see the battery level. And because the state also reaches the Miniserver, "leaving home" can, for
+example, check automatically that the door is locked.
+
+| Nuki Smart Lock | Nuki Opener |
+|---|---|
+| ![Nuki](img/blocks/PluginNuki.png) | ![Nuki Opener](img/blocks/PluginNukiOpener.png) |
+
+[Set up Nuki](06-nuki.md)
+
+## Shelly sensors without extra hardware
+
+The display is also a receiver for Shelly devices: BLU window and motion sensors, temperature, buttons, Wi-Fi plugs
+with power metering and presence sensors with zones. Everything arrives as an input in the Miniserver – an
+inexpensive way to extend your Loxone system without new wiring.
+
+![Presence zones in the config tool](img/tool_presence_zones.png)
+
+[Set up Shelly](07-shelly.md)
+
+## Quiet when you don't need it
+
+After a time without use that you choose, the display switches to a screensaver with a large, easy-to-read clock
+and date – readable from across the room. One tap and the page is back.
+
+| Square | 8 inch |
+|---|---|
+| ![Screensaver](img/display_screensaver.png) | ![Screensaver 8 inch](img/display_screensaver_8inch.png) |
+
+## Night mode – easy on the eyes in the bedroom
+
+In the evening the whole display turns dark and warm: pages, tiles and clock appear in a subdued colour of your
+choice, e.g. amber, with their own, very low brightness. No glaring white light in the bedroom or children's room –
+and everything stays readable and usable.
+
+Your Miniserver switches night mode: with a timer, with "good night" or when the lights go off – over Modbus,
+without extra wiring. You set colour, colour brightness and brightness on the display; **Preview (10 s)** shows the
+result immediately. [Settings on the display](09-display-settings.md) · [Modbus](05-modbus.md)
+
+| Day | Night |
+|---|---|
+| ![Page by day](img/display_page_8inch.png) | ![The same page in night mode](img/display_night_8inch.png) |
+
+## Alarm clock – woken gently, with the house thinking along
+
+The Loxone alarm clock becomes a tile on the bedside display: a large clock with the date and the next wake time.
+The gear opens wake times, wake-up sound and snooze.
+
+- **Default alarm with one tap** – the button at the top right switches the default alarm (Touch Nightlight) on or
+  off and shows its time.
+- **Your own wake-up sound** – your own MP3 or WAV files through the config tool.
+- **Reliable** – if the Miniserver does not wake you, the display can ring by itself.
+- **In view** – the next wake time is also shown in the screensaver, all night long.
+- **More than an alarm clock** – because it is a Loxone block, your Loxone programming can let the alarm also open
+  the blinds, dim the light up slowly or preheat the bathroom.
+
+| Large clock | In night mode | Settings |
+|---|---|---|
+| ![Alarm clock with the large clock](img/display_alarmclock.png) | ![Alarm clock in night mode](img/display_alarmclock_night.png) | ![Alarm clock settings](img/blocks/AlarmClock_window.png) |
+
+[Alarm clock](09-display-settings.md#alarm-clock)
+
+## Always informed
+
+The heart icon in the status bar shows Miniserver messages (e.g. "window open") and the state of all devices:
+battery low, device offline. You notice problems before they get in the way.
+
+![Messages](img/display_status.png)
+
+## Works hand in hand with the Miniserver
+
+Everything the display knows and does – Nuki, Shelly, calendar, weather, brightness, night mode – is available to
+the Miniserver over **Modbus TCP**, in both directions. If you like, the config tool enters the inputs and outputs
+**into your Miniserver program automatically**. No typing in addresses.
+
+![Modbus overview](img/tool_modbus_overview.png)
+
+[Modbus and Miniserver](05-modbus.md)
+
+## One program for all displays
+
+The config tool finds the displays on the network by itself. Several displays, updates for all of them at once,
+backup and restore – all in one place.
+
+![Device management](img/tool_device_manager.png)
+
+[Device management](02-device-management.md) · [Designing pages](04-designing-pages.md)
+
+## Security – down to every tap
+
+Secured blocks such as the alarm system or the access control (NFC Code Touch) ask for the Miniserver's
+visualisation password before they switch. Nothing gets armed or disarmed by accident or by unauthorised people.
+
+You choose how to enter it: a large **digit keypad**, like a classic alarm panel, or the full **keyboard** for
+passwords with letters. "ABC" switches from the keypad to the keyboard at any time.
+[Settings on the display](09-display-settings.md)
+
+| Alarm system | Keypad | Keyboard |
+|---|---|---|
+| ![Alarm system](img/blocks/Alarm.png) | ![Keypad](img/display_password_keypad.png) | ![Keyboard](img/display_password_keyboard.png) |
+
+The display itself is protected too: access only with a password, display settings protected by a PIN, encrypted
+and signed updates, a firewall that allows only what is needed. Control runs locally on your home network – no cloud
+account.
+
+## Key facts
+
+| | |
+|---|---|
+| **Displays** | 480 × 480 (square) and 8 inch 1280 × 800 (landscape or portrait) |
+| **Miniserver** | Loxone Miniserver Gen 1 and Gen 2, local or via Remote Connect |
+| **Blocks** | more than 50 Loxone block types as tiles – light, shading, climate, energy, alarm, audio, intercom … ([list with pictures](13-blocks.md)) |
+| **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
+| **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
+| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors and Shelly Wi-Fi plugs/presence sensors, Bambu Lab 3D printers |
+| **Internet services** | weather forecast (Open-Meteo), calendar (Google, Outlook, iCloud …) |
+| **Miniserver connection** | Modbus TCP in both directions; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
+| **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
+| **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |
+| **Languages** | German and English (automatically like the Miniserver) |
+
+## What is not possible (yet)
+
+- No remote access to the config tool from outside the home network (only via a VPN into the home network).
+- At most 4 Nuki locks per display.
+- Calendar is read-only (no creating appointments).

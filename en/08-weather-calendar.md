@@ -1,0 +1,69 @@
+# 8. Weather forecast and calendar
+
+[← Overview](README.md) · [Deutsch](../de/08-wetter-kalender.md)
+
+Services fetch data from the internet – the display loads them itself, the PC does not need to run. They are added
+in the config tool on the left in the tab **Plug-ins** with **Add ▾**:
+
+![Add menu](img/tool_add_menu.png)
+
+## Weather forecast
+
+1. **Add ▾ → Services → Weather forecast …**
+2. Search for the place (e.g. “Graz”), choose it from the list, **OK**.
+3. Drag the new tile from the plug-in list onto a page, **Transfer to display**.
+
+Tapping the tile opens the forecast with 48 hours and 7 days. There **Change place** changes the place directly on
+the display, too. The data comes from Open-Meteo (free for private use, no account).
+
+| Tile | Whole page | Forecast |
+|---|---|---|
+| <img src="img/blocks/PluginForecast.png" alt="Weather tile" width="180"> | <img src="img/blocks/PluginForecast_full.png" alt="Weather whole page" width="220"> | <img src="img/blocks/PluginForecast_window.png" alt="Weather window" width="200"> |
+
+## Calendar
+
+### Get the link
+
+The display reads calendars through an **iCal link** (read only, no sign-in):
+
+- **Google Calendar:** on the PC in the settings of the calendar → copy “Secret address in iCal format”.
+- **Outlook / Microsoft 365:** Settings → Calendar → Shared calendars → Publish a calendar → ICS link.
+- **iCloud:** share the calendar publicly and copy the link.
+
+The link is a secret – whoever has it sees the dates. The tool therefore shows it as dots only.
+
+### Create the calendar
+
+![Calendar setup](img/tool_calendar.png)
+
+1. **Add ▾ → Services → Calendar …**
+2. Enter a name, **Add link**, choose name and colour, paste the link. Up to 6 links.
+3. **Check** loads the selected link once from the PC and shows how many dates were found.
+4. **OK**, drag the tile onto a page, **Transfer to display**.
+
+### On the display
+
+![Calendar on the 8-inch display](img/display_calendar_8inch.png)
+
+- The tile shows the next dates; the button **i** opens the month.
+- Tapping a day opens a small window with all dates of that day; tapping a date shows its details.
+
+![Dates of a day](img/display_calendar_day.png)
+
+- The screensaver shows the next or running date of today (e.g. “📅 14:00 Dentist”). Switch off: on the display
+  Settings → **Device** → “Show today's calendar dates in the screensaver”.
+
+### Calendar in the home automation (rules)
+
+A **rule** is on while a date with one of its keywords is running (searched in title, place and category).
+Examples:
+
+| Rule | Keywords | Lead time | In the Miniserver |
+|---|---|---|---|
+| Holiday | holiday, vacation | 0 | Operating mode “absent”, alarm system armed |
+| Guests | guests, visit | 120 min | Pre-heat the guest room |
+| Home office | home office (only calendar “Work”) | 30 min | Office to comfort temperature |
+
+Each rule gives the Miniserver two inputs over **Modbus**: *on/off* and *minutes until the next date*. The Modbus IOs
+are listed on the right of the window. After the transfer to the display, **Modbus in the Miniserver program …**
+(menu Miniserver) writes the inputs straight into the program of the Miniserver – then use them in Loxone Config.

@@ -1,0 +1,127 @@
+# 13. Unterstützte Bausteine
+
+[← Übersicht](README.md) · [English](../en/13-blocks.md)
+
+Diese Loxone-Bausteine zeigt das Display als Kachel und bedient sie. Die Bilder stammen aus dem simulierten Miniserver (Beispielnamen, ohne Loxone-Symbole); am echten Display stehen Ihre Namen und Symbole. Die Spalte **Einstellungen / Info** zeigt das Fenster eines Bausteins; darunter steht, wie es sich öffnet: über das **Zahnrad** (Einstellungen), den **Knopf i** (Info) oder durch **Antippen** der Kachel. Jede Kachel kann auch die ganze Seite füllen (Vorlage „1 Kachel“ oder im Editor größer ziehen) – sie zeigt dann mehr Bedienelemente.
+
+- [Licht und Schalter](#licht-und-schalter)
+- [Beschattung, Fenster und Tore](#beschattung-fenster-und-tore)
+- [Heizung, Klima und Lüftung](#heizung-klima-und-lüftung)
+- [Energie](#energie)
+- [Sicherheit und Zutritt](#sicherheit-und-zutritt)
+- [Audio und Medien](#audio-und-medien)
+- [Werte und Anzeigen](#werte-und-anzeigen)
+- [Zeit und Abläufe](#zeit-und-abläufe)
+- [Sonstiges](#sonstiges)
+- [Plug-ins und Dienste des Displays](#plug-ins-und-dienste-des-displays)
+
+## Licht und Schalter
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Schalter**<br>`Switch`<br>Ein/Aus mit großem Symbol und Schiebeschalter. Antippen schaltet um. | <img src="img/blocks/Switch.png" alt="Schalter" width="180"> | <img src="img/blocks/Switch_full.png" alt="Schalter" width="220"> | – (Antippen schaltet direkt) |
+| **Taster**<br>`Pushbutton`<br>Runder Taster: gedrückt halten = ein, loslassen = aus (z. B. Klingel, Impuls). | <img src="img/blocks/Pushbutton.png" alt="Taster" width="180"> | <img src="img/blocks/Pushbutton_full.png" alt="Taster" width="220"> | – (Antippen schaltet direkt) |
+| **Dimmer**<br>`Dimmer`<br>Helligkeit in % mit Balken. Antippen schaltet ein/aus, lange drücken zeigt den Schieber. | <img src="img/blocks/Dimmer.png" alt="Dimmer" width="180"> | <img src="img/blocks/Dimmer_full.png" alt="Dimmer" width="220"> | – (Antippen schaltet direkt) |
+| **Lichtsteuerung**<br>`LightControllerV2`<br>Lichtsteuerung mit Stimmungen als Knöpfe, Helligkeit und Ein/Aus. Zahnrad: alle Lichtkreise, Favoriten, Farben. | <img src="img/blocks/LightControllerV2.png" alt="Lichtsteuerung" width="180"> | <img src="img/blocks/LightControllerV2_full.png" alt="Lichtsteuerung" width="220"> | <img src="img/blocks/LightControllerV2_window.png" alt="Lichtsteuerung" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Zentral-Licht**<br>`CentralLightController`<br>Alle Lichtsteuerungen: „2 von 5 ein“, Knöpfe „Alle ein“ / „Alle aus“. Knopf i: jede Lichtsteuerung einzeln. | <img src="img/blocks/CentralLightController.png" alt="Zentral-Licht" width="180"> | <img src="img/blocks/CentralLightController_full.png" alt="Zentral-Licht" width="220"> | <img src="img/blocks/CentralLightController_window.png" alt="Zentral-Licht" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Treppenlichtschalter**<br>`StairwayLS`<br>Treppenlicht mit Restzeit und Balken. Antippen verlängert, Knöpfe ein/aus. | <img src="img/blocks/StairwayLS.png" alt="Treppenlichtschalter" width="180"> | <img src="img/blocks/StairwayLS_full.png" alt="Treppenlichtschalter" width="220"> | <img src="img/blocks/StairwayLS_window.png" alt="Treppenlichtschalter" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Multifunktionsschalter**<br>`MultifunctionSW`<br>Multifunktionsschalter wie das Treppenlicht: Restzeit, dauerhaft ein oder aus. | <img src="img/blocks/MultifunctionSW.png" alt="Multifunktionsschalter" width="180"> | <img src="img/blocks/MultifunctionSW_full.png" alt="Multifunktionsschalter" width="220"> | <img src="img/blocks/MultifunctionSW_window.png" alt="Multifunktionsschalter" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Slider**<br>`Slider`<br>Wert groß mit − / + und Schieber über die ganze Breite (z. B. Farbtemperatur). | <img src="img/blocks/Slider.png" alt="Slider" width="180"> | <img src="img/blocks/Slider_full.png" alt="Slider" width="220"> | – (Antippen schaltet direkt) |
+
+## Beschattung, Fenster und Tore
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Jalousie**<br>`Jalousie`<br>Fenster mit Jalousie, Rollladen, Vorhang oder Markise, Position in %. ▲ / ▼, Automatik, Beschatten. ▲ / ▼ antippen fährt ganz auf/zu (während der Fahrt: Stopp), halten fährt, solange gedrückt. | <img src="img/blocks/Jalousie.png" alt="Jalousie" width="180"> | <img src="img/blocks/Jalousie_full.png" alt="Jalousie" width="220"> | – (Antippen schaltet direkt) |
+| **Zentral-Beschattung**<br>`CentralJalousie`<br>Alle Beschattungen auf einen Blick mit kleinen Fenstern, ▲ Auto ▼ für alle. | <img src="img/blocks/CentralJalousie.png" alt="Zentral-Beschattung" width="180"> | <img src="img/blocks/CentralJalousie_full.png" alt="Zentral-Beschattung" width="220"> | <img src="img/blocks/CentralJalousie_window.png" alt="Zentral-Beschattung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Fenster**<br>`Window`<br>Fensterantrieb mit Öffnungsweite. ▲ / ▼ ganz auf/zu, halten = fahren solange gedrückt. | <img src="img/blocks/Window.png" alt="Fenster" width="180"> | <img src="img/blocks/Window_full.png" alt="Fenster" width="220"> | <img src="img/blocks/Window_window.png" alt="Fenster" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Zentral Fenster**<br>`CentralWindow`<br>Alle Fenster: „Alle geschlossen“ / „n offen“, alle öffnen/schließen. | <img src="img/blocks/CentralWindow.png" alt="Zentral Fenster" width="180"> | <img src="img/blocks/CentralWindow_full.png" alt="Zentral Fenster" width="220"> | <img src="img/blocks/CentralWindow_window.png" alt="Zentral Fenster" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Tor**<br>`Gate`<br>Tor mit Öffnung in %, ▲ / ▼, während der Fahrt ■ Stopp. | <img src="img/blocks/Gate.png" alt="Tor" width="180"> | <img src="img/blocks/Gate_full.png" alt="Tor" width="220"> | <img src="img/blocks/Gate_window.png" alt="Tor" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Zentral Tor**<br>`CentralGate`<br>Alle Tore: Zustand und alle öffnen/schließen/stoppen. | <img src="img/blocks/CentralGate.png" alt="Zentral Tor" width="180"> | <img src="img/blocks/CentralGate_full.png" alt="Zentral Tor" width="220"> | <img src="img/blocks/CentralGate_window.png" alt="Zentral Tor" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Fensterüberwachung**<br>`WindowMonitor`<br>Fensterüberwachung: „Alle geschlossen“ oder „2 offen · 1 gekippt“. Knopf i: Liste aller Fenster und Türen. | <img src="img/blocks/WindowMonitor.png" alt="Fensterüberwachung" width="180"> | <img src="img/blocks/WindowMonitor_full.png" alt="Fensterüberwachung" width="220"> | <img src="img/blocks/WindowMonitor_window.png" alt="Fensterüberwachung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Heizung, Klima und Lüftung
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Raumregelung**<br>`IRoomControllerV2`<br>Raumregelung: Betriebsart, Soll-Temperatur am Bogen mit − / +, Ist-Temperatur. Zahnrad: Zeitplan, Betriebsart, Temperaturen. | <img src="img/blocks/IRoomControllerV2.png" alt="Raumregelung" width="180"> | <img src="img/blocks/IRoomControllerV2_full.png" alt="Raumregelung" width="220"> | <img src="img/blocks/IRoomControllerV2_window.png" alt="Raumregelung" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Klimaanlage**<br>`AcControl`<br>Klimaanlage mit Betriebsart in Farbe (kühlen blau, heizen orange), Soll-Temperatur, Ein/Aus. | <img src="img/blocks/AcControl.png" alt="Klimaanlage" width="180"> | <img src="img/blocks/AcControl_full.png" alt="Klimaanlage" width="220"> | <img src="img/blocks/AcControl_window.png" alt="Klimaanlage" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Klimaregler (US)**<br>`ClimateControllerUS`<br>Klimaregler (US): Heizen/Kühlen/Auto/Aus, Lüfter, Räume mit Bedarf. | <img src="img/blocks/ClimateControllerUS.png" alt="Klimaregler (US)" width="180"> | <img src="img/blocks/ClimateControllerUS_full.png" alt="Klimaregler (US)" width="220"> | <img src="img/blocks/ClimateControllerUS_window.png" alt="Klimaregler (US)" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Lüftung**<br>`Ventilation`<br>Lüftung: Stufe in %, Grund (Feuchte, CO₂, Timer). Knopf i: Werte und Timer. | <img src="img/blocks/Ventilation.png" alt="Lüftung" width="180"> | <img src="img/blocks/Ventilation_full.png" alt="Lüftung" width="220"> | <img src="img/blocks/Ventilation_window.png" alt="Lüftung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Sauna**<br>`Sauna`<br>Sauna: Temperatur, Feuchte, Status. Einschalten, Timer, Ausschalten. | <img src="img/blocks/Sauna.png" alt="Sauna" width="180"> | <img src="img/blocks/Sauna_full.png" alt="Sauna" width="220"> | <img src="img/blocks/Sauna_window.png" alt="Sauna" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Pool**<br>`PoolController`<br>Pool: Wassertemperatur, laufender Zyklus, Restzeit. Knopf i: Soll-Temperatur, Abdeckung, Zyklen. | <img src="img/blocks/PoolController.png" alt="Pool" width="180"> | <img src="img/blocks/PoolController_full.png" alt="Pool" width="220"> | <img src="img/blocks/PoolController_window.png" alt="Pool" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Energie
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Zähler**<br>`Meter`<br>Zähler: Leistung groß, „Heute x kWh“, Einspeisung grün, Speicher mit Ladestand. Knopf i: Tag, Woche, Monat, Jahr; Diagramm-Knopf: Verlauf. | <img src="img/blocks/Meter.png" alt="Zähler" width="180"> | <img src="img/blocks/Meter_full.png" alt="Zähler" width="220"> | <img src="img/blocks/Meter_window.png" alt="Zähler" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Energiefluss-Monitor**<br>`EFM`<br>Energiefluss-Monitor: Netz, PV, Speicher und Verbraucher als Kreise mit Leistung. | <img src="img/blocks/EFM.png" alt="Energiefluss-Monitor" width="180"> | <img src="img/blocks/EFM_full.png" alt="Energiefluss-Monitor" width="220"> | <img src="img/blocks/EFM_window.png" alt="Energiefluss-Monitor" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Energiemonitor**<br>`Fronius`<br>Energiemonitor: Produktion, Verbrauch, Netz, Batterie. Knopf i: Werte und Erträge. | <img src="img/blocks/Fronius.png" alt="Energiemonitor" width="180"> | <img src="img/blocks/Fronius_full.png" alt="Energiemonitor" width="220"> | <img src="img/blocks/Fronius_window.png" alt="Energiemonitor" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Energiemanager**<br>`EnergyManager2`<br>Energiemanager: Eigenverbrauch in %. Knopf i: Verbraucher mit Auto/Ein/Aus und Priorität. | <img src="img/blocks/EnergyManager2.png" alt="Energiemanager" width="180"> | <img src="img/blocks/EnergyManager2_full.png" alt="Energiemanager" width="220"> | <img src="img/blocks/EnergyManager2_window.png" alt="Energiemanager" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **PV-Prognose**<br>`PvProductionForecast`<br>PV-Prognose für heute und morgen in kWh, Knopf i: Balkendiagramm. | <img src="img/blocks/PvProductionForecast.png" alt="PV-Prognose" width="180"> | <img src="img/blocks/PvProductionForecast_full.png" alt="PV-Prognose" width="220"> | <img src="img/blocks/PvProductionForecast_window.png" alt="PV-Prognose" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Spotpreis-Optimierer**<br>`SpotPriceOptimizer`<br>Spotpreis: aktueller Strompreis in Farbe, Optimierung läuft bis …; Knopf i: Preisverlauf heute. | <img src="img/blocks/SpotPriceOptimizer.png" alt="Spotpreis-Optimierer" width="180"> | <img src="img/blocks/SpotPriceOptimizer_full.png" alt="Spotpreis-Optimierer" width="220"> | <img src="img/blocks/SpotPriceOptimizer_window.png" alt="Spotpreis-Optimierer" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Wallbox**<br>`Wallbox2`<br>Wallbox: Ladestatus, Laden/Pause. Knopf i: Ladevorgang, Lademodus, letzte Ladungen. | <img src="img/blocks/Wallbox2.png" alt="Wallbox" width="180"> | <img src="img/blocks/Wallbox2_full.png" alt="Wallbox" width="220"> | <img src="img/blocks/Wallbox2_window.png" alt="Wallbox" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Wallbox-Manager**<br>`WallboxManager`<br>Wallbox-Manager: zugeteilte Leistung mit Balken, Grund der Begrenzung. | <img src="img/blocks/WallboxManager.png" alt="Wallbox-Manager" width="180"> | <img src="img/blocks/WallboxManager_full.png" alt="Wallbox-Manager" width="220"> | <img src="img/blocks/WallboxManager_window.png" alt="Wallbox-Manager" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Lastmanager**<br>`LoadManager`<br>Lastmanager: Leistung, „Verfügbar x kW“ oder gesperrte Verbraucher (rot). | <img src="img/blocks/LoadManager.png" alt="Lastmanager" width="180"> | <img src="img/blocks/LoadManager_full.png" alt="Lastmanager" width="220"> | <img src="img/blocks/LoadManager_window.png" alt="Lastmanager" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Betriebsstunden**<br>`Hourcounter`<br>Betriebsstunden: Laufzeit, läuft (grün), Wartung fällig (rot). | <img src="img/blocks/Hourcounter.png" alt="Betriebsstunden" width="180"> | <img src="img/blocks/Hourcounter_full.png" alt="Betriebsstunden" width="220"> | <img src="img/blocks/Hourcounter_window.png" alt="Betriebsstunden" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Sicherheit und Zutritt
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Alarmanlage**<br>`Alarm`<br>Alarmanlage: Unscharf / Scharf / ALARM. Knöpfe „Scharf stellen“, „Verzögert scharf stellen“, Unscharf (mit Passwort, wenn geschützt). | <img src="img/blocks/Alarm.png" alt="Alarmanlage" width="180"> | <img src="img/blocks/Alarm_full.png" alt="Alarmanlage" width="220"> | <img src="img/blocks/Alarm_window.png" alt="Alarmanlage" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Zentral Alarm**<br>`CentralAlarm`<br>Alle Alarmanlagen: „2 von 3 scharf“, gemeinsam scharf/unscharf. | <img src="img/blocks/CentralAlarm.png" alt="Zentral Alarm" width="180"> | <img src="img/blocks/CentralAlarm_full.png" alt="Zentral Alarm" width="220"> | <img src="img/blocks/CentralAlarm_window.png" alt="Zentral Alarm" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Brand- und Wassermelder**<br>`SmokeAlarm`<br>Brand- und Wassermelder: „Alles OK“ oder Alarm mit Meldern; stummschalten, quittieren. Bei Alarm Vollbild. | <img src="img/blocks/SmokeAlarm.png" alt="Brand- und Wassermelder" width="180"> | <img src="img/blocks/SmokeAlarm_full.png" alt="Brand- und Wassermelder" width="220"> | <img src="img/blocks/SmokeAlarm_window.png" alt="Brand- und Wassermelder" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Zutritt**<br>`NfcCodeTouch`<br>Zutritt (NFC Code Touch): Knopf z. B. „Tür öffnen“, Verlauf der Zutritte. | <img src="img/blocks/NfcCodeTouch.png" alt="Zutritt" width="180"> | <img src="img/blocks/NfcCodeTouch_full.png" alt="Zutritt" width="220"> | <img src="img/blocks/NfcCodeTouch_window.png" alt="Zutritt" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Türsteuerung**<br>`Intercom`<br>Türsprechanlage: Klingeln, Türöffner. Beim Klingeln Vollbild mit Live-Bild. | <img src="img/blocks/Intercom.png" alt="Türsteuerung" width="180"> | <img src="img/blocks/Intercom_full.png" alt="Türsteuerung" width="220"> | – |
+| **Türsteuerung**<br>`IntercomV2`<br>Intercom Gen 2: Live-Video, Sprechen und Hören, Türöffner, Verlauf. | <img src="img/blocks/IntercomV2.png" alt="Türsteuerung" width="180"> | <img src="img/blocks/IntercomV2_full.png" alt="Türsteuerung" width="220"> | <img src="img/blocks/IntercomV2_window.png" alt="Türsteuerung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Anwesenheit**<br>`PresenceDetector`<br>Anwesenheit: anwesend / keine Anwesenheit / gesperrt. Knopf i: Anwesenheit für 15 min/1 h/4 h, deaktivieren. | <img src="img/blocks/PresenceDetector.png" alt="Anwesenheit" width="180"> | <img src="img/blocks/PresenceDetector_full.png" alt="Anwesenheit" width="220"> | <img src="img/blocks/PresenceDetector_window.png" alt="Anwesenheit" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Zentral Präsenz**<br>`CentralPresence`<br>Alle Präsenzmelder: „n aktiv“, Antippen öffnet den einzelnen Melder. | <img src="img/blocks/CentralPresence.png" alt="Zentral Präsenz" width="180"> | <img src="img/blocks/CentralPresence_full.png" alt="Zentral Präsenz" width="220"> | <img src="img/blocks/CentralPresence_window.png" alt="Zentral Präsenz" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Notruf**<br>`AalEmergency`<br>Notruf: bereit / Alarm. Hilfe rufen, quittieren, deaktivieren. | <img src="img/blocks/AalEmergency.png" alt="Notruf" width="180"> | <img src="img/blocks/AalEmergency_full.png" alt="Notruf" width="220"> | <img src="img/blocks/AalEmergency_window.png" alt="Notruf" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Smart Alarm**<br>`AalSmartAlarm`<br>Smart Alarm: wie Notruf, mit Voralarm und Testalarm. | <img src="img/blocks/AalSmartAlarm.png" alt="Smart Alarm" width="180"> | <img src="img/blocks/AalSmartAlarm_full.png" alt="Smart Alarm" width="220"> | <img src="img/blocks/AalSmartAlarm_window.png" alt="Smart Alarm" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Audio und Medien
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Audio Player**<br>`AudioZoneV2`<br>Audio Player: Cover, Titel, ⏮ ⏯ ⏭, Lautstärke. Knopf „★ Favoriten“: Sender und Listen. | <img src="img/blocks/AudioZoneV2.png" alt="Audio Player" width="180"> | <img src="img/blocks/AudioZoneV2_full.png" alt="Audio Player" width="220"> | – |
+| **Zentral-Audio**<br>`CentralAudioZone`<br>Alle Audio Player: „1 von 4 spielt“, alle abspielen/pausieren. | <img src="img/blocks/CentralAudioZone.png" alt="Zentral-Audio" width="180"> | <img src="img/blocks/CentralAudioZone_full.png" alt="Zentral-Audio" width="220"> | <img src="img/blocks/CentralAudioZone_window.png" alt="Zentral-Audio" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Mediensteuerung**<br>`Remote`<br>Mediensteuerung: aktiver Modus, Lautstärke. Knopf i: Modi, Tastenfeld. | <img src="img/blocks/Remote.png" alt="Mediensteuerung" width="180"> | <img src="img/blocks/Remote_full.png" alt="Mediensteuerung" width="220"> | <img src="img/blocks/Remote_window.png" alt="Mediensteuerung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Werte und Anzeigen
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Analogwert**<br>`InfoOnlyAnalog`<br>Wert mit Einheit aus Loxone (z. B. 21,4 °C). Mit Statistik: Diagramm-Knopf. | <img src="img/blocks/InfoOnlyAnalog.png" alt="Analogwert" width="180"> | <img src="img/blocks/InfoOnlyAnalog_full.png" alt="Analogwert" width="220"> | <img src="img/blocks/InfoOnlyAnalog_window.png" alt="Analogwert" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Digitalwert**<br>`InfoOnlyDigital`<br>Zustand mit Text und Farbe aus Loxone (z. B. Fenster offen/zu). | <img src="img/blocks/InfoOnlyDigital.png" alt="Digitalwert" width="180"> | <img src="img/blocks/InfoOnlyDigital_full.png" alt="Digitalwert" width="220"> | <img src="img/blocks/InfoOnlyDigital_window.png" alt="Digitalwert" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Statusanzeige**<br>`TextState`<br>Text des Bausteins groß (z. B. „Waschmaschine fertig“), nur Anzeige. | <img src="img/blocks/TextState.png" alt="Statusanzeige" width="180"> | <img src="img/blocks/TextState_full.png" alt="Statusanzeige" width="220"> | – (Antippen schaltet direkt) |
+| **Texteingabe**<br>`TextInput`<br>Text antippen, mit der Bildschirmtastatur ändern, „Senden“. | <img src="img/blocks/TextInput.png" alt="Texteingabe" width="180"> | <img src="img/blocks/TextInput_full.png" alt="Texteingabe" width="220"> | <img src="img/blocks/TextInput_window.png" alt="Texteingabe" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Auswahltaste**<br>`ValueSelector`<br>Wert groß mit − / + (z. B. Lüftungsstufe, Szene). | <img src="img/blocks/ValueSelector.png" alt="Auswahltaste" width="180"> | <img src="img/blocks/ValueSelector_full.png" alt="Auswahltaste" width="220"> | – (Antippen schaltet direkt) |
+| **Radiotasten**<br>`Radio`<br>Radiotasten / Stufenauswahl: aktive Stufe, Knöpfe direkt auf der Kachel. | <img src="img/blocks/Radio.png" alt="Radiotasten" width="180"> | <img src="img/blocks/Radio_full.png" alt="Radiotasten" width="220"> | – (Antippen schaltet direkt) |
+
+## Zeit und Abläufe
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Schaltuhr**<br>`Daytimer`<br>Schaltuhr: „aktiv“ / „inaktiv“. Zahnrad: Schaltzeiten pro Tag ansehen und ändern. | <img src="img/blocks/Daytimer.png" alt="Schaltuhr" width="180"> | <img src="img/blocks/Daytimer_full.png" alt="Schaltuhr" width="220"> | <img src="img/blocks/Daytimer_window.png" alt="Schaltuhr" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Wecker**<br>`AlarmClock`<br>Wecker: nächste Weckzeit oder große Uhr. Zahnrad: Weckzeiten, Ton, Schlummern. | <img src="img/blocks/AlarmClock.png" alt="Wecker" width="180"> | <img src="img/blocks/AlarmClock_full.png" alt="Wecker" width="220"> | <img src="img/blocks/AlarmClock_window.png" alt="Wecker" width="200"><br><sub>öffnet mit ⚙ Zahnrad</sub> |
+| **Impuls zu Zeitpunkt**<br>`PulseAt`<br>Impuls zu Zeitpunkt: „Täglich 22:00“, „Jetzt auslösen“, Zeit ändern. | <img src="img/blocks/PulseAt.png" alt="Impuls zu Zeitpunkt" width="180"> | <img src="img/blocks/PulseAt_full.png" alt="Impuls zu Zeitpunkt" width="220"> | <img src="img/blocks/PulseAt_window.png" alt="Impuls zu Zeitpunkt" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Bewässerung**<br>`Irrigation`<br>Bewässerung: Zonen starten/stoppen, Dauer je Zone. | <img src="img/blocks/Irrigation.png" alt="Bewässerung" width="180"> | <img src="img/blocks/Irrigation_full.png" alt="Bewässerung" width="220"> | <img src="img/blocks/Irrigation_window.png" alt="Bewässerung" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Sonstiges
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Touch-Display**<br>`TouchDisplayController`<br>Touch Pure: Display ein/aus, Nachtmodus, Helligkeit, Lautstärke. | <img src="img/blocks/TouchDisplayController.png" alt="Touch-Display" width="180"> | <img src="img/blocks/TouchDisplayController_full.png" alt="Touch-Display" width="220"> | <img src="img/blocks/TouchDisplayController_window.png" alt="Touch-Display" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Wanddisplay**<br>`WallDisplayController`<br>Wanddisplay: Nicht stören, Nachtmodus, Helligkeit, Lautstärken. | <img src="img/blocks/WallDisplayController.png" alt="Wanddisplay" width="180"> | <img src="img/blocks/WallDisplayController_full.png" alt="Wanddisplay" width="220"> | <img src="img/blocks/WallDisplayController_window.png" alt="Wanddisplay" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+
+## Plug-ins und Dienste des Displays
+
+| Baustein | Kachel | Ganze Seite | Einstellungen / Info |
+|---|---|---|---|
+| **Nuki-Schloss**<br>Nuki Smart Lock über Bluetooth (siehe [Nuki](06-nuki.md)): Zustand, Türsensor, Akku; Knöpfe Zusperren, Aufsperren, Tür öffnen. Knopf i zeigt Verbindung und Signalstärke. | <img src="img/blocks/PluginNuki.png" alt="Nuki-Schloss" width="180"> | <img src="img/blocks/PluginNuki_full.png" alt="Nuki-Schloss" width="220"> | <img src="img/blocks/PluginNuki_window.png" alt="Nuki-Schloss" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Nuki Opener**<br>Nuki Opener an der Gegensprechanlage (siehe [Nuki](06-nuki.md#nuki-opener-gegensprechanlage)): Zustand und wann es zuletzt geläutet hat; Knöpfe Tür öffnen, Ring to Open, Dauermodus. Knopf i zeigt Läuten, Verbindung und Signalstärke. | <img src="img/blocks/PluginNukiOpener.png" alt="Nuki Opener" width="180"> | <img src="img/blocks/PluginNukiOpener_full.png" alt="Nuki Opener" width="220"> | <img src="img/blocks/PluginNukiOpener_window.png" alt="Nuki Opener" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Wettervorhersage**<br>Wetter für einen Ort (Open-Meteo, siehe [Wetter und Kalender](08-wetter-kalender.md)): jetzt, nächste Stunden, nächste Tage. Antippen öffnet die Vorhersage für 48 Stunden und 7 Tage. | <img src="img/blocks/PluginForecast.png" alt="Wettervorhersage" width="180"> | <img src="img/blocks/PluginForecast_full.png" alt="Wettervorhersage" width="220"> | <img src="img/blocks/PluginForecast_window.png" alt="Wettervorhersage" width="200"><br><sub>öffnet beim Antippen</sub> |
+| **Kalender**<br>Termine aus einem iCal-Kalender (Google, Outlook, Nextcloud …, siehe [Wetter und Kalender](08-wetter-kalender.md#kalender)): die nächsten Termine, heutige hervorgehoben. Ein Termin antippen zeigt Details, Knopf i öffnet den Monat mit Tagesansicht. | <img src="img/blocks/PluginCalendar.png" alt="Kalender" width="180"> | <img src="img/blocks/PluginCalendar_full.png" alt="Kalender" width="220"> | <img src="img/blocks/PluginCalendar_window.png" alt="Kalender" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |
+| **Bambu-Lab-3D-Drucker**<br>3D-Drucker von Bambu Lab im lokalen Netz: Fortschritt, Restzeit und Ende, Schicht, Düse und Bett, Filamente im AMS. Knopf i zeigt Details und die Knöpfe Pausieren, Stop, Licht und Livebild. Zum Steuern braucht der Drucker „LAN only“ und den Entwicklermodus; ohne sie zeigt die Kachel nur an. | <img src="img/blocks/PluginBambu.png" alt="Bambu-Lab-3D-Drucker" width="180"> | <img src="img/blocks/PluginBambu_full.png" alt="Bambu-Lab-3D-Drucker" width="220"> | <img src="img/blocks/PluginBambu_window.png" alt="Bambu-Lab-3D-Drucker" width="200"><br><sub>öffnet mit Knopf ⓘ</sub> |

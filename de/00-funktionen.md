@@ -1,0 +1,206 @@
+# Was kann das Home Automation Display?
+
+[← Übersicht](README.md) · [English](../en/00-features.md)
+
+**Ihr Loxone-Zuhause auf einen Blick – direkt an der Wand, ohne Handy und ohne App.**
+
+Licht, Beschattung, Heizung, Energie, Musik und Türschloss bedienen Sie mit einem Fingertipp auf einem Touch-Display.
+Was wo angezeigt wird, legen Sie selbst fest: Im Config-Tool am PC gestalten Sie Ihre Seiten per Drag & Drop, mit
+Vorschau, und übertragen sie mit einem Klick auf das Display.
+
+## Zwei Größen – eine Bedienung
+
+| Kompakt: quadratisch, 480 × 480 | Großzügig: 8 Zoll, 1280 × 800 |
+|---|---|
+| ![Quadratisches Display](img/display_page.png) | ![8-Zoll-Display](img/display_page_8inch.png) |
+| Passt an die Stelle eines Lichtschalters. Ideal für einzelne Räume: Licht, Jalousie, Raumklima immer griffbereit. | Die Schaltzentrale für das ganze Haus. Viel Platz für Kacheln, Energiefluss, Kalender und Wetter auf einer Seite – quer oder hochkant montiert. |
+
+Beide Varianten verwenden dieselbe Software und dasselbe Config-Tool. Ihre Seiten passen sich der Größe an.
+
+## Gestalten Sie Ihr Display, wie es Ihnen gefällt
+
+Keine starre Vorlage: Sie entscheiden, was wo steht und wie es aussieht.
+
+- **Tabs nach Ihrer Ordnung** – nach Räumen, Etagen oder Themen wie „Energie“ und „Garten“, jeder mit eigenem Namen
+  und Icon. Am Display wischen Sie zwischen den Tabs.
+- **Kacheln frei anordnen** – per Drag & Drop an jede Stelle, in jeder Größe, mit Einrasten an halben, drittel und
+  viertel Größen. Eine Kachel darf auch die ganze Seite füllen.
+- **Eigene Beschriftung** – jede Kachel bekommt den Namen, den Sie möchten, statt der Bezeichnung aus Loxone Config;
+  auf Wunsch nur das Icon ohne Text.
+- **Eigene Icons und Farben** – Icons aus der Bibliothek oder eigene SVG-Dateien, Kachelfarben automatisch nach
+  Funktion oder individuell gewählt. Auch Lichtstimmungen und Auswahltasten lassen sich umbenennen und mit Icons
+  versehen.
+- **Ihr Stil** – helles oder dunkles Design, Seiten länger als der Bildschirm (einfach weiterwischen).
+
+Die **Vorschau** im Config-Tool zeigt jede Änderung so, wie sie am Display aussehen wird – erst wenn alles passt,
+übertragen Sie mit einem Klick.
+
+![Seiten gestalten im Config-Tool](img/tool_main.png)
+
+[Seiten gestalten](04-seiten-gestalten.md)
+
+## Alle Ihre Loxone-Bausteine – schön als Kachel
+
+Über 50 Loxone-Bausteintypen erkennt das Display automatisch und zeigt sie als passende Kachel: ein Dimmer als
+Schieberegler, die Raumregelung als Drehregler, die Jalousie mit Fensterbild, der Energiefluss als lebendige Grafik.
+Ein Tipp bedient, ein **Zahnrad** oder **Knopf i** öffnet alle Details.
+
+| Licht | Beschattung | Klima | Energie |
+|---|---|---|---|
+| ![Lichtsteuerung](img/blocks/LightControllerV2.png) | ![Jalousie](img/blocks/Jalousie.png) | ![Raumregelung](img/blocks/IRoomControllerV2.png) | ![Energiefluss](img/blocks/EFM.png) |
+
+Jede Kachel darf auch eine ganze Seite füllen – zum Beispiel der Energiefluss als großes Dashboard.
+
+![Energiefluss über die ganze Seite](img/blocks/EFM_full.png)
+
+Alle Bausteine mit Bild: [Unterstützte Bausteine](13-bausteine.md)
+
+## Wetter und Kalender – der Tag auf einen Blick
+
+Die Wettervorhersage für Ihren Ort und die Termine der Familie aus Google, Outlook oder iCloud erscheinen direkt am
+Display. Farbig nach Kalender, mit Tagesansicht. Besonders praktisch: Stichwörter wie „Urlaub“ oder „Homeoffice“
+schalten im Miniserver automatisch Betriebsmodi – die Heizung weiß, dass niemand zu Hause ist.
+
+Beides passt als kleine Kachel neben andere Bausteine oder füllt eine ganze Seite – als Infobildschirm, z. B. im Vorraum.
+
+| | Kachel | Ganze Seite |
+|---|---|---|
+| **Wetter** | ![Wetter als Kachel](img/blocks/PluginForecast.png) | ![Wetter über die ganze Seite](img/blocks/PluginForecast_full.png) |
+| **Kalender** | ![Kalender als Kachel](img/blocks/PluginCalendar.png) | ![Kalender über die ganze Seite](img/blocks/PluginCalendar_full.png) |
+
+Monatsansicht am 8-Zoll-Display:
+
+![Kalender am 8-Zoll-Display](img/display_calendar_8inch.png)
+
+[Wettervorhersage und Kalender einrichten](08-wetter-kalender.md)
+
+## Die Haustür im Griff – Nuki direkt am Display
+
+Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Display – ohne Bridge. Zusperren,
+aufsperren, Tür öffnen, Akkustand sehen. Und weil der Zustand auch im Miniserver ankommt, kann z. B. „Haus
+verlassen“ automatisch prüfen, ob abgesperrt ist.
+
+| Nuki Smart Lock | Nuki Opener |
+|---|---|
+| ![Nuki](img/blocks/PluginNuki.png) | ![Nuki Opener](img/blocks/PluginNukiOpener.png) |
+
+[Nuki einrichten](06-nuki.md)
+
+## Shelly-Sensoren ohne Zusatzhardware
+
+Das Display ist gleichzeitig ein Empfänger für Shelly-Geräte: BLU-Fenster- und Bewegungssensoren, Temperatur,
+Taster, WLAN-Steckdosen mit Strommessung und Präsenzmelder mit Zonen. Alles landet als Eingang im Miniserver – so
+erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung.
+
+![Präsenzzonen im Config-Tool](img/tool_presence_zones.png)
+
+[Shelly einrichten](07-shelly.md)
+
+## Ruhig, wenn Sie es nicht brauchen
+
+Nach einer einstellbaren Zeit ohne Bedienung wechselt das Display in einen Bildschirmschoner mit großer, gut
+lesbarer Uhr und Datum – auch auf Distanz. Ein Tipp, und die Seite ist wieder da.
+
+| Quadratisch | 8 Zoll |
+|---|---|
+| ![Bildschirmschoner](img/display_screensaver.png) | ![Bildschirmschoner 8 Zoll](img/display_screensaver_8inch.png) |
+
+## Nachtmodus – angenehm im Schlafzimmer
+
+Abends wird das ganze Display dunkel und warm: Seiten, Kacheln und Uhr erscheinen in einer gedämpften Farbe Ihrer
+Wahl, z. B. Bernstein, mit eigener, sehr niedriger Helligkeit. Kein grelles Weiß im Schlaf- oder Kinderzimmer – und
+trotzdem bleibt alles lesbar und bedienbar.
+
+Den Nachtmodus schaltet Ihr Miniserver: über eine Schaltuhr, mit „Gute Nacht“ oder wenn das Licht ausgeht – per
+Modbus, ohne zusätzliche Verkabelung. Farbe, Farbhelligkeit und Helligkeit stellen Sie am Display ein; **Vorschau
+(10 s)** zeigt sofort das Ergebnis. [Einstellungen am Display](09-einstellungen-display.md) ·
+[Modbus](05-modbus.md)
+
+| Tag | Nacht |
+|---|---|
+| ![Seite am Tag](img/display_page_8inch.png) | ![Dieselbe Seite im Nachtmodus](img/display_night_8inch.png) |
+
+## Wecker – sanft geweckt, vom Haus mitgedacht
+
+Der Loxone-Wecker wird zur Kachel am Nachttisch-Display: eine große Uhr mit Datum und nächster Weckzeit. Das
+Zahnrad öffnet Weckzeiten, Weckton und Schlummern.
+
+- **Standardwecker mit einem Tipp** – der Knopf oben rechts schaltet den Standardwecker (Touch Nightlight) ein oder
+  aus und zeigt seine Uhrzeit.
+- **Ihr eigener Weckton** – eigene MP3- oder WAV-Dateien über das Config-Tool.
+- **Zuverlässig** – weckt der Miniserver nicht, klingelt das Display auf Wunsch selbst.
+- **Im Blick** – die nächste Weckzeit steht auch im Bildschirmschoner, die Nacht über.
+- **Mehr als ein Wecker** – weil es ein Loxone-Baustein ist, kann der Weckruf in Ihrer Loxone-Programmierung auch die
+  Jalousien öffnen, das Licht langsam aufdimmen oder das Bad vorheizen.
+
+| Große Uhr | Im Nachtmodus | Einstellungen |
+|---|---|---|
+| ![Wecker mit großer Uhr](img/display_alarmclock.png) | ![Wecker im Nachtmodus](img/display_alarmclock_night.png) | ![Wecker-Einstellungen](img/blocks/AlarmClock_window.png) |
+
+[Wecker](09-einstellungen-display.md#wecker)
+
+## Immer informiert
+
+Das Herz-Symbol in der Statusleiste zeigt Meldungen des Miniservers (z. B. „Fenster offen“) und den Zustand aller
+Geräte: Batterie schwach, Gerät offline. So bemerken Sie Probleme, bevor sie stören.
+
+![Meldungen](img/display_status.png)
+
+## Verbindet sich nahtlos mit dem Miniserver
+
+Alles, was das Display weiß und kann – Nuki, Shelly, Kalender, Wetter, Helligkeit, Nachtmodus – steht dem Miniserver
+über **Modbus TCP** zur Verfügung, in beide Richtungen. Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch
+**automatisch in Ihr Miniserver-Programm** ein. Kein Abtippen von Adressen.
+
+![Modbus-Übersicht](img/tool_modbus_overview.png)
+
+[Modbus und Miniserver](05-modbus.md)
+
+## Ein Programm für alle Displays
+
+Das Config-Tool findet die Displays im Netzwerk von selbst. Mehrere Displays, Updates für alle auf einmal,
+Backup und Wiederherstellung – alles an einem Ort.
+
+![Geräteverwaltung](img/tool_device_manager.png)
+
+[Geräteverwaltung](02-geraeteverwaltung.md) · [Seiten gestalten](04-seiten-gestalten.md)
+
+## Sicherheit – auch bei der Bedienung
+
+Geschützte Bausteine wie die Alarmanlage oder die Zutrittskontrolle (NFC Code Touch) fragen vor dem Schalten nach
+dem Visualisierungspasswort des Miniservers. So wird nichts aus Versehen oder von Unbefugten scharf- oder
+unscharfgeschaltet.
+
+Die Eingabe wählen Sie selbst: ein großer **Ziffernblock** wie bei einer klassischen Alarmzentrale oder die volle
+**Tastatur** für Passwörter mit Buchstaben. Mit „ABC“ wechseln Sie jederzeit vom Ziffernblock zur Tastatur.
+[Einstellungen am Display](09-einstellungen-display.md)
+
+| Alarmanlage | Ziffernblock | Tastatur |
+|---|---|---|
+| ![Alarmanlage](img/blocks/Alarm.png) | ![Ziffernblock](img/display_password_keypad.png) | ![Tastatur](img/display_password_keyboard.png) |
+
+Auch das Display selbst ist geschützt: Zugang nur mit Passwort, Einstellungen am Display mit PIN, Updates
+verschlüsselt und signiert, eine Firewall nur für das Nötigste. Die Steuerung läuft lokal in Ihrem Heimnetz – ohne
+Cloud-Konto.
+
+## Das Wichtigste auf einen Blick
+
+| | |
+|---|---|
+| **Displays** | 480 × 480 (quadratisch) und 8 Zoll 1280 × 800 (quer oder hochkant) |
+| **Miniserver** | Loxone Miniserver Gen 1 und Gen 2, lokal oder über Remote Connect |
+| **Bausteine** | über 50 Loxone-Bausteintypen als Kachel – Licht, Beschattung, Klima, Energie, Alarm, Audio, Intercom … ([Liste mit Bildern](13-bausteine.md)) |
+| **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
+| **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
+| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren und Shelly WLAN-Steckdosen/Präsenzmelder, Bambu-Lab-3D-Drucker |
+| **Dienste aus dem Internet** | Wettervorhersage (Open-Meteo), Kalender (Google, Outlook, iCloud …) |
+| **Miniserver-Anbindung** | Modbus TCP in beide Richtungen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
+| **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
+| **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
+| **Sprachen** | Deutsch und Englisch (automatisch wie der Miniserver) |
+
+## Was (noch) nicht geht
+
+- Kein Fernzugriff von außerhalb des Heimnetzes auf das Config-Tool (nur über ein VPN ins Heimnetz).
+- Höchstens 4 Nuki-Schlösser je Display.
+- Kalender nur lesen (keine Termine anlegen).

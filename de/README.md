@@ -1,0 +1,56 @@
+# Anleitungen – Home Automation Display
+
+[English](../en/README.md)
+
+Schritt-für-Schritt-Anleitungen, auch für Einsteiger. Am besten in dieser Reihenfolge – jeder Schritt baut auf dem
+vorigen auf.
+
+**Neu hier?** Zuerst [Was kann das Display?](00-funktionen.md)
+
+## Einrichten
+
+| Nr. | Anleitung | Worum es geht |
+|---|---|---|
+| 1 | [Display ins Netzwerk bringen](01-netzwerk.md) | Einschalten, LAN-Kabel oder WLAN, Adresse ablesen |
+| 2 | [Display im Config-Tool finden – Geräteverwaltung](02-geraeteverwaltung.md) | Suchen, identifizieren, zuordnen, verbinden, Passwort, alle Displays verwalten |
+| 3 | [Miniserver verbinden und erste Seite](03-erste-seite.md) | Loxone vorbereiten, Miniserver eintragen, erste Kachel |
+| 4 | [Seiten gestalten](04-seiten-gestalten.md) | Tabs, Kacheln, Größe, Bildschirme, Vorschau |
+
+## Geräte und Miniserver
+
+| Nr. | Anleitung | Worum es geht |
+|---|---|---|
+| 5 | [Modbus](05-modbus.md) | Display und Plug-ins im Miniserver nutzen, automatisch ins Miniserver-Programm übertragen |
+| 6 | [Nuki](06-nuki.md) | Smart Lock und Opener über Bluetooth koppeln |
+| 7 | [Shelly](07-shelly.md) | BLU-Sensoren, WLAN-Steckdosen und Präsenzmelder |
+| 8 | [Wettervorhersage und Kalender](08-wetter-kalender.md) | Dienste einrichten, Kalender-Regeln für die Gebäudeautomation |
+
+## Alltag
+
+| Nr. | Anleitung | Worum es geht |
+|---|---|---|
+| 9 | [Einstellungen am Display](09-einstellungen-display.md) | WLAN, Helligkeit, Bildschirmschoner, Nachtmodus, Zugang |
+| 10 | [Software-Update](10-software-update.md) | Ein Display oder alle auf einmal aktualisieren |
+| 11 | [Sichern und Wiederherstellen](11-sichern-wiederherstellen.md) | Backup, Export, Display tauschen |
+| 12 | [Fehlerbehebung](12-fehlerbehebung.md) | Häufige Probleme und ihre Lösung |
+| 13 | [Unterstützte Bausteine](13-bausteine.md) | Alle Loxone-Bausteine mit Bild und Beschreibung |
+
+## Kleines Wörterbuch
+
+| Begriff | Bedeutung |
+|---|---|
+| **Display** | das Touch-Gerät an der Wand |
+| **Config-Tool** | das Windows-Programm `HomeAutomationDisplayConfig.exe`, mit dem Sie die Displays einrichten |
+| **Gerät** (im Config-Tool) | der Eintrag für ein Display auf Ihrem PC |
+| **Miniserver** | die Loxone-Zentrale Ihres Hauses |
+| **Loxone Config** | das Programm von Loxone, mit dem der Miniserver programmiert wird |
+| **Baustein** | eine Funktion im Miniserver, z. B. Lichtsteuerung oder Jalousie |
+| **Kachel** | die Fläche am Display, die einen Baustein zeigt und bedient |
+| **Tab** | eine Seite am Display; man wischt zwischen den Tabs |
+| **Plug-in** | ein Gerät oder Dienst, mit dem das Display selbst spricht (Nuki, Shelly, Wetter, Kalender) |
+| **Modbus** | die Sprache, mit der Miniserver und Display Werte austauschen |
+| **IP-Adresse** | die Adresse eines Geräts im Netzwerk, z. B. 192.168.1.24 |
+| **LAN / WLAN** | Netzwerk mit Kabel / ohne Kabel |
+| **Übertragen** | die Einstellungen aus dem Config-Tool ans Display schicken |
+
+Die Bilder zeigen Beispieldaten. Sie werden mit `python -m tools.guide_shots --lang de` neu erzeugt.

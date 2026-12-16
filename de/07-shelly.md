@@ -1,0 +1,102 @@
+# 7. Shelly-Geräte einbinden
+
+[← Übersicht](README.md) · [English](../en/07-shelly.md)
+
+**Dauer:** 5–10 Minuten pro Gerät · **Sie brauchen:** ein verbundenes Display, das im **WLAN** oder LAN ist, und
+das Shelly-Gerät in Bluetooth-Reichweite.
+
+Shelly-Geräte haben **keine eigene Kachel**. Das Display liest und schaltet sie und gibt alles per **Modbus** an den
+Miniserver weiter ([Modbus](05-modbus.md)). In Loxone Config verwenden Sie sie dann wie jeden anderen Eingang oder
+Ausgang.
+
+Es gibt zwei Arten:
+
+| Art | Beispiele | Wie das Display sie erreicht |
+|---|---|---|
+| **Shelly BLU** (Batterie) | Tür/Fenster, Bewegung, H&T (Temperatur/Feuchte), Taster, Wall Switch, Distanz, Wetterstation | **Bluetooth** – das Display hört mit, kein Koppeln nötig |
+| **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder) | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
+
+## Gerät suchen
+
+1. Reiter **Plug-ins** → **Hinzufügen ▾ → Geräte → Shelly Gerät …**
+2. **Bluetooth-Suche starten**.
+3. **Taste am Gerät drücken**, damit es sendet (BLU-Geräte senden sonst nur selten). Es erscheint in der Liste.
+
+![Shelly hinzufügen](img/tool_shelly_add.png)
+
+*Das sehen Sie jetzt:* Modell, Bluetooth-Adresse und Signalstärke; „verschlüsselt“ oder „WLAN einrichten“ dahinter.
+
+## Shelly BLU (Sensoren und Taster)
+
+1. Gerät auswählen, Namen vergeben (z. B. „Fenster Bad“).
+2. **Verschlüsselt?** Dann den **Schlüssel** eintragen (32 Zeichen). Sie finden ihn in der Shelly-App bzw. der
+   Shelly-BLE-Debug-App, wenn Sie die Verschlüsselung dort einschalten.
+3. **OK** – fertig. Kein Koppeln, die Batterie wird nicht zusätzlich belastet.
+
+Doppelklick auf das Gerät zeigt die Einstellungen mit den Modbus-Werten (z. B. Fenster offen, Batterie, Helligkeit,
+Drehwinkel):
+
+![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png)
+
+## Shelly WLAN (Plug M Gen3, Presence Gen4)
+
+### Neues Gerät – WLAN einrichten
+
+1. Gerät mit „WLAN einrichten“ in der Liste wählen.
+2. **WLAN einrichten** – das Display gibt dem Shelly per Bluetooth **das WLAN, in dem es selbst ist** (Name und
+   Passwort; das Passwort sieht dabei niemand).
+3. Warten, bis das Gerät im WLAN ist; das Tool zeigt die neue Adresse.
+4. Empfohlen: **Feste Adresse** wählen, damit das Display das Gerät immer findet.
+5. Ein **Passwort** für das Shelly-Gerät setzen (schützt es im WLAN), **Verbindung testen**, **OK**.
+
+### Gerät ist schon im WLAN
+
+Mit der Shelly-App eingerichtet? Dann **Im WLAN suchen** – das Display findet es im Netzwerk. Auswählen, Passwort
+des Geräts eingeben (falls gesetzt), **OK**.
+
+![Shelly-Steckdose](img/tool_shelly_plug.png)
+
+Die Steckdose liefert u. a. Leistung, Spannung, Strom, Energie und Temperatur; der Ausgang **Relais** schaltet sie
+vom Miniserver aus.
+
+### Präsenzmelder (Presence Gen4)
+
+Einrichtung wie die Steckdose. Danach legen Sie die **Zonen** (z. B. „Sofa“, „Esstisch“) direkt im Config-Tool
+fest – die Shelly-App brauchen Sie dafür nicht.
+
+1. Den Präsenzmelder in der Plug-in-Liste doppelklicken und **Zonen und Sensoreinstellungen …** wählen (oder
+   Rechtsklick auf den Eintrag). Das Tool lädt die Zonen über das Display vom Sensor.
+
+   ![Zonen des Präsenzmelders](img/tool_presence_zones.png)
+
+   *Das sehen Sie jetzt:* links den Raum von oben, so wie Sie vom Raum auf den Sensor schauen (gelber Punkt oben,
+   Raster 0,5 m, bis 8 m). Die Zonen sind farbige Rechtecke, **rote Punkte** sind Personen, die der Sensor gerade
+   erkennt – live, jede Sekunde. So sehen Sie sofort, ob eine Zone richtig liegt.
+2. **Zone hinzufügen** legt eine neue Zone an. Eine Zone **ziehen** verschiebt sie, eine **gelbe Ecke** ziehen
+   ändert die Größe.
+3. **Doppelklick** auf eine Zone (oder **Zone …**): Name, Farbe, **Zone aktiv**, **Anwesenheit nach** (wie lange
+   jemand erkannt sein muss) und **Abwesenheit nach** (wie lange niemand da sein muss, bis die Zone als leer gilt).
+   **Zone löschen** entfernt sie.
+4. Rechts die Reiter für den Sensor selbst: **LED**, **Montage** (Höhe, **Neigung kalibrieren** – Sensor zuerst
+   fest montieren und ruhig halten), **Erkennung**, **Feineinstellung** und **Helligkeit**.
+5. **Übernehmen** schreibt Zonen und Einstellungen über das Display in den Sensor.
+
+**Sichern und übertragen:** **Im Tool sichern** legt die Einstellungen des Sensors in der Konfiguration ab,
+**Wiederherstellen …** schreibt sie zurück (z. B. nach einem Tausch). **Als Vorlage speichern …** und **Vorlage
+anwenden …** übertragen Zonen und Einstellungen auf einen anderen Präsenzmelder.
+
+Im Miniserver kommen die Hauptzone und bis zu 4 weitere Zonen als eigene Anwesenheits-Eingänge an (siehe *Modbus-IOs* in den Plug-in-Einstellungen).
+
+## Danach
+
+1. **Auf Display übertragen**.
+2. **Modbus im Miniserver-Programm …** – siehe [Modbus](05-modbus.md).
+
+## Probleme
+
+| Problem | Lösung |
+|---|---|
+| BLU-Gerät erscheint nicht | Taste am Gerät drücken und erneut suchen; näher ans Display |
+| Werte bleiben leer | Verschlüsselt? Schlüssel prüfen. |
+| Steckdose „nicht erreichbar“ | Ist sie im WLAN (LED)? Feste Adresse richtig? Im Fenster **Verbindung testen** |
+| „WLAN einrichten“ schlägt fehl | Das Display muss selbst im **WLAN** sein (nicht nur LAN), sonst kennt es kein WLAN-Passwort |

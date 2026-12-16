@@ -1,0 +1,70 @@
+# 8. Wettervorhersage und Kalender
+
+[← Übersicht](README.md) · [English](../en/08-weather-calendar.md)
+
+Dienste holen Daten aus dem Internet – das Display lädt sie selbst, der PC muss nicht laufen. Hinzugefügt werden sie
+im Config-Tool links im Reiter **Plug-ins** über **Hinzufügen ▾**:
+
+![Menü Hinzufügen](img/tool_add_menu.png)
+
+## Wettervorhersage
+
+1. **Hinzufügen ▾ → Dienste → Wettervorhersage …**
+2. Ort suchen (z. B. „Graz“) und aus der Liste wählen, **OK**.
+3. Die neue Kachel aus der Plug-in-Liste auf eine Seite ziehen, **Auf Display übertragen**.
+
+Kachel antippen öffnet die Vorhersage mit 48 Stunden und 7 Tagen. Dort ändert **Ort ändern** den Ort auch direkt am
+Display. Die Daten kommen von Open-Meteo (frei für private Nutzung, ohne Konto).
+
+| Kachel | Ganze Seite | Vorhersage |
+|---|---|---|
+| <img src="img/blocks/PluginForecast.png" alt="Wetter-Kachel" width="180"> | <img src="img/blocks/PluginForecast_full.png" alt="Wetter ganze Seite" width="220"> | <img src="img/blocks/PluginForecast_window.png" alt="Wetter Fenster" width="200"> |
+
+## Kalender
+
+### Link holen
+
+Das Display liest Kalender über einen **iCal-Link** (nur lesen, keine Anmeldung):
+
+- **Google Kalender:** am PC in den Einstellungen des Kalenders → „Privatadresse im iCal-Format“ kopieren.
+- **Outlook / Microsoft 365:** Einstellungen → Kalender → Freigegebene Kalender → Kalender veröffentlichen → ICS-Link.
+- **iCloud:** Kalender öffentlich freigeben und den Link kopieren.
+
+Der Link ist geheim – wer ihn hat, sieht die Termine. Das Tool zeigt ihn deshalb nur als Punkte.
+
+### Kalender anlegen
+
+![Kalender einrichten](img/tool_calendar.png)
+
+1. **Hinzufügen ▾ → Dienste → Kalender …**
+2. Namen eingeben, **Link hinzufügen**, Name und Farbe wählen, den Link einfügen. Bis zu 6 Links.
+3. **Prüfen** lädt den markierten Link einmal vom PC und zeigt, wie viele Termine gefunden wurden.
+4. **OK**, die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
+
+### Am Display
+
+![Kalender am 8-Zoll-Display](img/display_calendar_8inch.png)
+
+- Die Kachel zeigt die nächsten Termine; der Knopf **i** öffnet den Monat.
+- Einen Tag antippen öffnet ein kleines Fenster mit allen Terminen dieses Tages; einen Termin antippen zeigt die
+  Details.
+
+![Termine eines Tages](img/display_calendar_day.png)
+
+- Im Bildschirmschoner steht der nächste oder laufende Termin von heute (z. B. „📅 14:00 Zahnarzt“). Abschalten:
+  am Display Einstellungen → **Gerät** → „Heutige Termine im Bildschirmschoner zeigen“.
+
+### Kalender in der Gebäudeautomation (Regeln)
+
+Eine **Regel** ist ein, solange ein Termin mit einem ihrer Stichwörter läuft (gesucht in Titel, Ort und Kategorie).
+Beispiele:
+
+| Regel | Stichwörter | Vorlauf | Im Miniserver |
+|---|---|---|---|
+| Urlaub | Urlaub, Ferien | 0 | Betriebsmodus „Abwesend“, Alarmanlage scharf |
+| Gäste | Gäste, Besuch | 120 min | Gästezimmer vorheizen |
+| Homeoffice | Homeoffice (nur Kalender „Arbeit“) | 30 min | Büro auf Komfort-Temperatur |
+
+Jede Regel liefert dem Miniserver zwei Eingänge über **Modbus**: *ein/aus* und *Minuten bis zum nächsten Termin*.
+Rechts im Fenster stehen die Modbus-IOs. Nach dem Übertragen ans Display schreibt **Modbus im Miniserver-Programm …**
+(Menü Miniserver) die Eingänge direkt ins Programm des Miniservers – danach im Loxone Config verwenden.

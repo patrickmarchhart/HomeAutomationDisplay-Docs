@@ -1,0 +1,33 @@
+# 12. Fehlerbehebung
+
+[← Übersicht](README.md) · [English](../en/12-troubleshooting.md)
+
+| Problem | Lösung |
+|---|---|
+| Das Tool findet das Display nicht | Display und PC im selben Netz? In der **Geräteverwaltung** mit **Neu …** die IP-Adresse direkt eintragen. Die IP steht am Display unter Einstellungen → **Info**. |
+| „Nicht verbunden“ | **Verbinden** mit Benutzer `admin` und dem Passwort des Displays. |
+| Das Tool fragt bei jeder Verbindung nach dem Passwort | Beim Verbinden „Passwort merken (verschlüsselt für diesen Windows-Benutzer)“ anhaken. Gespeicherte Logins stehen in der Geräteverwaltung (Spalte *Zugangsdaten*). |
+| Passwort des Displays vergessen | Wer das Display eingerichtet hat, kann das admin-Passwort zurücksetzen (siehe technische Referenz, Abschnitt *Installation*). |
+| Display: „Anmeldung abgelehnt (Code …)“ | Der Miniserver lehnt Benutzer/Passwort ab. Das Display braucht das **Passwort** des Loxone-Benutzers, nicht den Zugangscode. Der Benutzer braucht das Recht für App/Visualisierung. |
+| Display: „der Miniserver sperrt das Display noch … min“ | Zu viele Fehlversuche. Zugangsdaten korrigieren und warten, bis die Sperre endet. |
+| Kachel zeigt „?“ / „nicht in Visualisierung“ | Den Baustein im Loxone Config für die Visualisierung freigeben und in den Miniserver speichern. |
+| Nach einem Update alte Version | Version unter Einstellungen → **Info** prüfen, Update erneut ausführen ([Software-Update](10-software-update.md)). |
+| SSH: „Schlüssel hat sich geändert“ | Nur bestätigen, wenn das Display neu aufgesetzt wurde. Sonst ist unter dieser IP vielleicht ein anderes Gerät. |
+| Display nach dem Ändern der IP-Adresse nicht mehr erreichbar | Am Display Einstellungen → **Netzwerk** → **IP-Einstellungen …** → **Automatisch (DHCP)** oder die Werte korrigieren ([Einstellungen](09-einstellungen-display.md#netzwerk)). |
+| Kein WLAN nach einer Neuinstallation | Am Display „Netzwerk einrichten“ → WLAN neu verbinden. |
+| Kalender: „Kalender nicht lesbar“ | Link im Config-Tool mit **Prüfen** testen. Bei Google die *Privatadresse* (iCal) verwenden, nicht die öffentliche Adresse eines privaten Kalenders. |
+
+## Nuki, Shelly, Modbus
+
+| Problem | Lösung |
+|---|---|
+| Nuki wird nicht gefunden / koppelt nicht | Näher ans Display, Knopf am Schloss 5 s drücken und gleich koppeln – siehe [Nuki](06-nuki.md) |
+| Nuki-Kachel „offline“ | Bluetooth-Reichweite; Signalstärke im Fenster **i** prüfen |
+| Shelly BLU zeigt keine Werte | Taste am Gerät drücken; bei verschlüsselten Geräten Schlüssel prüfen – siehe [Shelly](07-shelly.md) |
+| Shelly-Steckdose nicht erreichbar | Feste Adresse prüfen, **Verbindung testen** |
+| Präsenzmelder erkennt an der falschen Stelle | **Zonen und Sensoreinstellungen …**: Montagehöhe prüfen, **Neigung kalibrieren**, Zonen mit den roten Punkten abgleichen – siehe [Shelly](07-shelly.md#präsenzmelder-presence-gen4) |
+| Miniserver bekommt keine Modbus-Werte | Feste IP des Displays, Adresse des Modbus-Servers in Loxone Config, Port 502 – siehe [Modbus](05-modbus.md) |
+| Nach „Modbus im Miniserver-Programm“ fehlt etwas in Loxone Config | Projekt **vom Miniserver** laden, nicht die alte Datei vom PC |
+
+Weitere technische Fälle (Grafik, Protokolle, Installation per SSH) klärt der Support bzw. die technische Referenz für
+Entwickler.
