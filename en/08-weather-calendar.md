@@ -24,7 +24,7 @@ the display, too. The data comes from Open-Meteo (free for private use, no accou
 
 ### Get the link
 
-The display reads calendars through an **iCal link** (read only, no sign-in):
+The display reads calendars through an **iCal link** (ICS format, read only, no sign-in):
 
 - **Google Calendar:** on the PC in the settings of the calendar → copy “Secret address in iCal format”.
 - **Outlook / Microsoft 365:** Settings → Calendar → Shared calendars → Publish a calendar → ICS link.

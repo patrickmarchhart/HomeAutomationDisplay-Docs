@@ -57,7 +57,9 @@ All blocks with pictures: [Supported blocks](13-blocks.md)
 ## Weather and calendar – your day at a glance
 
 The weather forecast for your location and the family's appointments from Google, Outlook or iCloud appear right on
-the display, coloured by calendar, with a day view. Especially handy: keywords such as "holiday" or "home office"
+the display, coloured by calendar, with a day view. The display reads any calendar in **ICS format** (iCal link) –
+Google, Outlook/Microsoft 365, iCloud or any other service that offers an ICS link. Read-only and without signing in
+to your calendar account. Especially handy: keywords such as "holiday" or "home office"
 switch operating modes in the Miniserver automatically – the heating knows nobody is home.
 
 Both fit as a small tile next to other blocks or fill a whole page – as an information screen, e.g. in the hallway.
@@ -190,14 +192,8 @@ account.
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors and Shelly Wi-Fi plugs/presence sensors, Bambu Lab 3D printers |
-| **Internet services** | weather forecast (Open-Meteo), calendar (Google, Outlook, iCloud …) |
+| **Internet services** | weather forecast (Open-Meteo), calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
 | **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |
 | **Languages** | German and English (automatically like the Miniserver) |
-
-## What is not possible (yet)
-
-- No remote access to the config tool from outside the home network (only via a VPN into the home network).
-- At most 4 Nuki locks per display.
-- Calendar is read-only (no creating appointments).

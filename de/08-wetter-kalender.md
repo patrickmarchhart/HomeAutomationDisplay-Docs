@@ -24,7 +24,7 @@ Display. Die Daten kommen von Open-Meteo (frei für private Nutzung, ohne Konto)
 
 ### Link holen
 
-Das Display liest Kalender über einen **iCal-Link** (nur lesen, keine Anmeldung):
+Das Display liest Kalender über einen **iCal-Link** (ICS-Format, nur lesen, keine Anmeldung):
 
 - **Google Kalender:** am PC in den Einstellungen des Kalenders → „Privatadresse im iCal-Format“ kopieren.
 - **Outlook / Microsoft 365:** Einstellungen → Kalender → Freigegebene Kalender → Kalender veröffentlichen → ICS-Link.
