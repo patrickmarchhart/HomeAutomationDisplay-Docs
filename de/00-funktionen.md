@@ -154,6 +154,10 @@ Alles, was das Display weiß und kann – Nuki, Shelly, Kalender, Wetter, Hellig
 über **Modbus TCP** zur Verfügung, in beide Richtungen. Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch
 **automatisch in Ihr Miniserver-Programm** ein. Kein Abtippen von Adressen.
 
+Ändert sich ein Wert – ein Fenster geht auf, das Nuki sperrt, ein Termin beginnt –, schickt das Display ihn **sofort
+und direkt** an den Miniserver, ohne auf die nächste Abfrage zu warten. So reagiert Ihre Loxone-Programmierung ohne
+Verzögerung.
+
 ![Modbus-Übersicht](img/tool_modbus_overview.png)
 
 [Modbus und Miniserver](05-modbus.md)
@@ -196,7 +200,7 @@ Cloud-Konto.
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren und Shelly WLAN-Steckdosen/Präsenzmelder, Bambu-Lab-3D-Drucker |
 | **Dienste aus dem Internet** | Wettervorhersage (Open-Meteo), Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
-| **Miniserver-Anbindung** | Modbus TCP in beide Richtungen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
+| **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
 | **Sprachen** | Deutsch und Englisch (automatisch wie der Miniserver) |

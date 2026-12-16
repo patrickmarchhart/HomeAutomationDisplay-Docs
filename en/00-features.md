@@ -152,6 +152,10 @@ Everything the display knows and does – Nuki, Shelly, calendar, weather, brigh
 the Miniserver over **Modbus TCP**, in both directions. If you like, the config tool enters the inputs and outputs
 **into your Miniserver program automatically**. No typing in addresses.
 
+When a value changes – a window opens, the Nuki locks, an appointment starts – the display sends it to the
+Miniserver **immediately and directly**, without waiting for the next poll. Your Loxone programming reacts without
+delay.
+
 ![Modbus overview](img/tool_modbus_overview.png)
 
 [Modbus and Miniserver](05-modbus.md)
@@ -193,7 +197,7 @@ account.
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors and Shelly Wi-Fi plugs/presence sensors, Bambu Lab 3D printers |
 | **Internet services** | weather forecast (Open-Meteo), calendar in ICS format, read-only (Google, Outlook, iCloud …) |
-| **Miniserver connection** | Modbus TCP in both directions; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
+| **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
 | **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |
 | **Languages** | German and English (automatically like the Miniserver) |
