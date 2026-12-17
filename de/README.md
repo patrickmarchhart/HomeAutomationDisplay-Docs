@@ -23,7 +23,7 @@ vorigen auf.
 | 5 | [Modbus](05-modbus.md) | Display und Plug-ins im Miniserver nutzen, automatisch ins Miniserver-Programm übertragen |
 | 6 | [Nuki](06-nuki.md) | Smart Lock und Opener über Bluetooth koppeln |
 | 7 | [Shelly](07-shelly.md) | BLU-Sensoren, WLAN-Steckdosen und Präsenzmelder |
-| 8 | [Wettervorhersage, Kalender und Abfahrten](08-wetter-kalender.md) | Dienste einrichten, Kalender-Regeln für die Gebäudeautomation, Abfahrten der Wiener Linien |
+| 8 | [Wettervorhersage, Kalender und Abfahrten](08-wetter-kalender.md) | Dienste einrichten, Kalender-Regeln für die Gebäudeautomation, Abfahrten der Wiener Linien und der ÖBB |
 
 ## Alltag
 

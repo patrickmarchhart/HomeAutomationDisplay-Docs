@@ -83,27 +83,34 @@ Each rule gives the Miniserver two inputs over **Modbus**: *on/off* and *minutes
 are listed on the right of the window. After the transfer to the display, **Modbus in the Miniserver program …**
 (menu Miniserver) writes the inputs straight into the program of the Miniserver – then use them in Loxone Config.
 
-## Departures (Wiener Linien)
+## Departures (Wiener Linien, ÖBB)
 
-The next metro trains, trams and buses at your station – in real time, right next to the front door.
+The next metro trains, trams, buses and trains at your station – in real time, right next to the front door.
 
-1. **Add ▾ → Services → Departures (Wiener Linien) …**
-2. Search for the station (e.g. "Stephansplatz"), **Add station** – up to 3 stations per tile.
+1. **Add ▾ → Services → Departures (Wiener Linien, ÖBB) …**
+2. Choose the source – **Wiener Linien** or **ÖBB (unofficial)** –, search for the station (e.g. "Stephansplatz" or
+   "Wien Hbf"), **Add station**. Up to 3 stations per tile, also mixed.
 3. **Load lines** and tick the lines/directions you care about (none ticked = all).
 4. Enter the **walking time to the stop**: departures you can no longer reach on foot are hidden on the tile.
 5. Drag the tile onto a page, **Transfer to display**.
 
-The display asks every 30 seconds; in between, the minutes count down by themselves. Lines appear in their colours
+The display asks Wiener Linien every 30 seconds and the ÖBB every minute; in between, the minutes count down by
+themselves. Lines appear in their colours
 (U1 red, U2 purple, U3 orange …). If a chosen line is disrupted, the tile shows **⚠ Disruption**; tapping shows all
-departures with time, barrier-free vehicles (♿) and the disruption text. Times marked * are from the timetable,
-without real time.
+departures with time, barrier-free vehicles (♿) and the disruption text. For ÖBB trains the window also shows the
+**platform** (orange if changed) and the **delay** ("+4"); cancelled trains are struck through. Times marked * are from
+the timetable, without real time.
 
 **In the Miniserver** (Modbus): minutes until the next reachable departure, one minute value for each of the first
 four chosen lines/directions, "Disruption" and "Data current" – e.g. flash the hallway light five minutes before
 the metro.
 
-The data comes from the open data of Wiener Linien (CC BY 4.0, no account). Other operators such as ÖBB offer no
-open real-time interface and are therefore not included.
+**Data sources:**
+
+- **Wiener Linien:** open data (CC BY 4.0, no account).
+- **ÖBB:** departure board of the ÖBB timetable (Scotty). The ÖBB offer **no official interface** for it – the data
+  is for personal information only. If the ÖBB change something, the tile shows "not reachable: ÖBB" until an update
+  comes; stations of Wiener Linien keep working.
 
 | Tile | Whole page | All departures |
 |---|---|---|

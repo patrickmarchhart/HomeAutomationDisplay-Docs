@@ -89,7 +89,8 @@ Month view on the 8-inch display:
 
 ## Departures – never chase the metro again
 
-When is the next U1? The tile shows the departures of Wiener Linien in real time, in the colours of the lines – and
+When is the next U1, when the train to Wiener Neustadt? The tile shows the departures of Wiener Linien and the ÖBB in
+real time, in the colours of the lines, for trains with platform and delay – and
 only those you can still reach on foot. You see disruptions before you leave the house. And the Miniserver knows too:
 five minutes before departure, the hallway light flashes.
 
@@ -230,7 +231,7 @@ account.
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers |
-| **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien, calendar in ICS format, read-only (Google, Outlook, iCloud …) |
+| **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien and the ÖBB (unofficial), calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
 | **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |

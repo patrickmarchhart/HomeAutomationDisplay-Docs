@@ -90,7 +90,8 @@ Monatsansicht am 8-Zoll-Display:
 
 ## Abfahrten – nie wieder der U-Bahn nachlaufen
 
-Wann kommt die nächste U1? Die Kachel zeigt die Abfahrten der Wiener Linien in Echtzeit, in den Farben der Linien –
+Wann kommt die nächste U1, wann der Zug nach Wiener Neustadt? Die Kachel zeigt die Abfahrten der Wiener Linien und
+der ÖBB in Echtzeit, in den Farben der Linien, bei Zügen mit Gleis und Verspätung –
 und nur die, die Sie zu Fuß noch erreichen. Störungen sehen Sie, bevor Sie aus dem Haus gehen. Und der Miniserver
 weiß es auch: fünf Minuten vor der Abfahrt blinkt das Licht im Vorraum.
 
@@ -233,7 +234,7 @@ Cloud-Konto.
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker |
-| **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien in Echtzeit, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
+| **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
