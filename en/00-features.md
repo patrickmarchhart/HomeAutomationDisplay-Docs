@@ -34,6 +34,17 @@ No rigid template: you decide what goes where and how it looks.
 The **preview** in the config tool shows every change as it will look on the display – once everything is right,
 send it with one click.
 
+| Dark design | Light design |
+|---|---|
+| ![Dark design](img/display_page.png) | ![Light design](img/display_page_light.png) |
+
+**Every tile the way you want it:** your own title, icon and colour – or lighting moods with your own names and
+symbols, e.g. "Cinema" instead of "TV".
+
+| Label a tile, choose icon and colour | Rename lighting moods and give them icons |
+|---|---|
+| ![Tile settings](img/tool_tile_dialog.png) | ![Lighting moods](img/tool_mood_dialog.png) |
+
 ![Designing pages in the config tool](img/tool_main.png)
 
 [Designing pages](04-designing-pages.md)
@@ -90,8 +101,18 @@ example, check automatically that the door is locked.
 ## Shelly sensors without extra hardware
 
 The display is also a receiver for Shelly devices: BLU window and motion sensors, temperature, buttons, Wi-Fi plugs
-with power metering and presence sensors with zones. Everything arrives as an input in the Miniserver – an
-inexpensive way to extend your Loxone system without new wiring.
+with power metering and the radar presence sensor. Everything arrives as an input in the Miniserver – an
+inexpensive way to extend your Loxone system without new wiring. Changes arrive immediately.
+
+| Window and door sensor (Bluetooth) | Plug with power metering (Wi-Fi) |
+|---|---|
+| ![Shelly BLU door/window](img/tool_shelly_sensor.png) | ![Shelly plug](img/tool_shelly_plug.png) |
+
+**Radar presence sensor Shelly Presence Gen4:** unlike a classic motion detector, the radar also detects people
+sitting still on the sofa or working at the desk. Besides the main zone you define up to four zones of your own –
+e.g. sofa, dining table, desk – and simply draw them with the mouse in the config tool, matching the mounting
+position. The Miniserver gets presence per zone, the number of people and the brightness: lights and heating react
+exactly where someone is.
 
 ![Presence zones in the config tool](img/tool_presence_zones.png)
 
@@ -195,7 +216,7 @@ account.
 | **Blocks** | more than 50 Loxone block types as tiles – light, shading, climate, energy, alarm, audio, intercom … ([list with pictures](13-blocks.md)) |
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
-| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors and Shelly Wi-Fi plugs/presence sensors, Bambu Lab 3D printers |
+| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers |
 | **Internet services** | weather forecast (Open-Meteo), calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |

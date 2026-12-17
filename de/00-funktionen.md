@@ -35,6 +35,17 @@ Keine starre Vorlage: Sie entscheiden, was wo steht und wie es aussieht.
 Die **Vorschau** im Config-Tool zeigt jede Änderung so, wie sie am Display aussehen wird – erst wenn alles passt,
 übertragen Sie mit einem Klick.
 
+| Dunkles Design | Helles Design |
+|---|---|
+| ![Dunkles Design](img/display_page.png) | ![Helles Design](img/display_page_light.png) |
+
+**Jede Kachel nach Ihren Wünschen:** eigener Titel, eigenes Icon und eigene Farbe – oder Lichtstimmungen mit
+eigenen Namen und Symbolen, z. B. „Kino“ statt „TV“.
+
+| Kachel beschriften, Icon und Farbe wählen | Lichtstimmungen umbenennen und mit Icons versehen |
+|---|---|
+| ![Kachel-Einstellungen](img/tool_tile_dialog.png) | ![Lichtstimmungen](img/tool_mood_dialog.png) |
+
 ![Seiten gestalten im Config-Tool](img/tool_main.png)
 
 [Seiten gestalten](04-seiten-gestalten.md)
@@ -91,8 +102,18 @@ verlassen“ automatisch prüfen, ob abgesperrt ist.
 ## Shelly-Sensoren ohne Zusatzhardware
 
 Das Display ist gleichzeitig ein Empfänger für Shelly-Geräte: BLU-Fenster- und Bewegungssensoren, Temperatur,
-Taster, WLAN-Steckdosen mit Strommessung und Präsenzmelder mit Zonen. Alles landet als Eingang im Miniserver – so
-erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung.
+Taster, WLAN-Steckdosen mit Strommessung und der Radar-Präsenzmelder. Alles landet als Eingang im Miniserver – so
+erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung. Änderungen kommen sofort an.
+
+| Fenster- und Türsensor (Bluetooth) | Steckdose mit Strommessung (WLAN) |
+|---|---|
+| ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png) | ![Shelly-Steckdose](img/tool_shelly_plug.png) |
+
+**Radar-Präsenzmelder Shelly Presence Gen4:** Anders als ein klassischer Bewegungsmelder erkennt das Radar
+Personen auch, wenn sie ruhig auf dem Sofa sitzen oder am Schreibtisch arbeiten. Neben der Hauptzone legen Sie bis
+zu vier eigene Zonen fest – z. B. Sofa, Esstisch, Schreibtisch – und zeichnen sie im Config-Tool einfach mit der
+Maus ein, passend zur Montageposition. Der Miniserver erhält Anwesenheit je Zone, die Zahl der Personen und die
+Helligkeit: Licht und Heizung reagieren genau dort, wo jemand ist.
 
 ![Präsenzzonen im Config-Tool](img/tool_presence_zones.png)
 
@@ -198,7 +219,7 @@ Cloud-Konto.
 | **Bausteine** | über 50 Loxone-Bausteintypen als Kachel – Licht, Beschattung, Klima, Energie, Alarm, Audio, Intercom … ([Liste mit Bildern](13-bausteine.md)) |
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
-| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren und Shelly WLAN-Steckdosen/Präsenzmelder, Bambu-Lab-3D-Drucker |
+| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker |
 | **Dienste aus dem Internet** | Wettervorhersage (Open-Meteo), Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
