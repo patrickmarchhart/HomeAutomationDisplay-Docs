@@ -16,6 +16,21 @@ in the config tool on the left in the tab **Plug-ins** with **Add ▾**:
 Tapping the tile opens the forecast with 48 hours and 7 days. There **Change place** changes the place directly on
 the display, too. The data comes from Open-Meteo (free for private use, no account).
 
+### Pollen warning
+
+In the same window, under **Pollen warning**, tick the pollen you are allergic to: alder, birch, grass, mugwort,
+olive, ragweed. The display then shows easy levels instead of grains per m³:
+**none · low · moderate · high · very high**.
+
+- **Tile:** from "moderate" on, the warning is in the line below the name, e.g. "Sunny · Birch high".
+- **Window:** section **Pollen** with today and the next 3 days, coloured from green to dark red.
+- **Miniserver:** highest level today and tomorrow, level per pollen type and "data available" as Modbus inputs –
+  e.g. turn the ventilation down at "high" or keep the windows from opening automatically.
+
+The values come from the European CAMS model (Copernicus) via Open-Meteo and are fetched every hour. They exist only
+in Europe and during the pollen season; outside, the window shows "No pollen data". The levels are a guide, not
+medical advice.
+
 | Tile | Whole page | Forecast |
 |---|---|---|
 | <img src="img/blocks/PluginForecast.png" alt="Weather tile" width="180"> | <img src="img/blocks/PluginForecast_full.png" alt="Weather whole page" width="220"> | <img src="img/blocks/PluginForecast_window.png" alt="Weather window" width="200"> |

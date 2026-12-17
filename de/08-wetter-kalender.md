@@ -16,6 +16,21 @@ im Config-Tool links im Reiter **Plug-ins** über **Hinzufügen ▾**:
 Kachel antippen öffnet die Vorhersage mit 48 Stunden und 7 Tagen. Dort ändert **Ort ändern** den Ort auch direkt am
 Display. Die Daten kommen von Open-Meteo (frei für private Nutzung, ohne Konto).
 
+### Pollenwarnung
+
+Im selben Fenster unter **Pollenwarnung** die Pollen anhaken, auf die Sie allergisch sind: Erle, Birke, Gräser,
+Beifuß, Olive, Ragweed (Ambrosia). Das Display zeigt dann statt Pollenkörnern pro m³ verständliche Stufen:
+**keine · gering · mäßig · stark · sehr stark**.
+
+- **Kachel:** ab „mäßig“ steht die Warnung in der Zeile unter dem Namen, z. B. „Sonnig · Birke stark“.
+- **Fenster:** Abschnitt **Pollen** mit heute und den nächsten 3 Tagen, farbig von Grün bis Dunkelrot.
+- **Miniserver:** höchste Stufe heute und morgen, Stufe je Pollenart und „Daten vorhanden“ als Modbus-Eingänge –
+  z. B. bei „stark“ die Lüftung drosseln oder die Fenster nicht automatisch öffnen.
+
+Die Werte kommen aus dem europäischen CAMS-Modell (Copernicus) über Open-Meteo und werden stündlich geholt. Es gibt
+sie nur in Europa und während der Pollensaison; außerhalb zeigt das Fenster „Keine Pollendaten“. Die Stufen sind
+eine Orientierung, keine ärztliche Auskunft.
+
 | Kachel | Ganze Seite | Vorhersage |
 |---|---|---|
 | <img src="img/blocks/PluginForecast.png" alt="Wetter-Kachel" width="180"> | <img src="img/blocks/PluginForecast_full.png" alt="Wetter ganze Seite" width="220"> | <img src="img/blocks/PluginForecast_window.png" alt="Wetter Fenster" width="200"> |

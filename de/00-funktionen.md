@@ -69,7 +69,8 @@ Alle Bausteine mit Bild: [Unterstützte Bausteine](13-bausteine.md)
 ## Wetter und Kalender – der Tag auf einen Blick
 
 Die Wettervorhersage für Ihren Ort und die Termine der Familie aus Google, Outlook oder iCloud erscheinen direkt am
-Display. Farbig nach Kalender, mit Tagesansicht. Das Display liest jeden Kalender im **ICS-Format** (iCal-Link) –
+Display. Wer Heuschnupfen hat, lässt sich zusätzlich vor Birke, Gräsern & Co. warnen – in klaren Stufen
+von „gering“ bis „sehr stark“. Termine farbig nach Kalender, mit Tagesansicht. Das Display liest jeden Kalender im **ICS-Format** (iCal-Link) –
 Google, Outlook/Microsoft 365, iCloud oder jeden anderen Dienst, der einen ICS-Link anbietet. Nur lesend und ohne
 Anmeldung an Ihrem Kalenderkonto. Besonders praktisch: Stichwörter wie „Urlaub“ oder „Homeoffice“
 schalten im Miniserver automatisch Betriebsmodi – die Heizung weiß, dass niemand zu Hause ist.
@@ -220,7 +221,7 @@ Cloud-Konto.
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker |
-| **Dienste aus dem Internet** | Wettervorhersage (Open-Meteo), Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
+| **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
