@@ -22,7 +22,7 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 | 5 | [Modbus](05-modbus.md) | Use the display and plug-ins in the Miniserver, transfer them into the Miniserver program automatically |
 | 6 | [Nuki](06-nuki.md) | Pair Smart Lock and Opener over Bluetooth |
 | 7 | [Shelly](07-shelly.md) | BLU sensors, Wi-Fi plugs and presence sensors |
-| 8 | [Weather forecast and calendar](08-weather-calendar.md) | Set up services, calendar rules for the home automation |
+| 8 | [Weather forecast, calendar and departures](08-weather-calendar.md) | Set up services, calendar rules for the home automation, departures of Wiener Linien |
 
 ## Everyday use
 

@@ -30,6 +30,7 @@
  "NfcCodeTouch": "gear",
  "PluginBambu": "info",
  "PluginCalendar": "info",
+ "PluginDepartures": "tap",
  "PluginForecast": "tap",
  "PluginNuki": "info",
  "PluginNukiOpener": "info",

@@ -87,6 +87,18 @@ Month view on the 8-inch display:
 
 [Set up weather forecast and calendar](08-weather-calendar.md)
 
+## Departures – never chase the metro again
+
+When is the next U1? The tile shows the departures of Wiener Linien in real time, in the colours of the lines – and
+only those you can still reach on foot. You see disruptions before you leave the house. And the Miniserver knows too:
+five minutes before departure, the hallway light flashes.
+
+| Tile | All departures |
+|---|---|
+| ![Departures as a tile](img/blocks/PluginDepartures_full.png) | ![All departures with a disruption](img/blocks/PluginDepartures_window.png) |
+
+[Set up departures](08-weather-calendar.md#departures-wiener-linien)
+
 ## The front door under control – Nuki on the display
 
 Nuki Smart Lock and Nuki Opener connect directly to the display over Bluetooth – no bridge needed. Lock, unlock,
@@ -218,7 +230,7 @@ account.
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers |
-| **Internet services** | weather forecast with pollen warning (Open-Meteo), calendar in ICS format, read-only (Google, Outlook, iCloud …) |
+| **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien, calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
 | **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |

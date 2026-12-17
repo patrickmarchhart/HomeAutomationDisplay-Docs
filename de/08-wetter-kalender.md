@@ -1,4 +1,4 @@
-# 8. Wettervorhersage und Kalender
+# 8. Wettervorhersage, Kalender und Abfahrten
 
 [← Übersicht](README.md) · [English](../en/08-weather-calendar.md)
 
@@ -83,3 +83,29 @@ Beispiele:
 Jede Regel liefert dem Miniserver zwei Eingänge über **Modbus**: *ein/aus* und *Minuten bis zum nächsten Termin*.
 Rechts im Fenster stehen die Modbus-IOs. Nach dem Übertragen ans Display schreibt **Modbus im Miniserver-Programm …**
 (Menü Miniserver) die Eingänge direkt ins Programm des Miniservers – danach im Loxone Config verwenden.
+
+## Abfahrten (Wiener Linien)
+
+Die nächsten U-Bahnen, Straßenbahnen und Busse Ihrer Station – in Echtzeit, direkt neben der Haustür.
+
+1. **Hinzufügen ▾ → Dienste → Abfahrten (Wiener Linien) …**
+2. Station suchen (z. B. „Stephansplatz“), **Station hinzufügen** – bis zu 3 Stationen pro Kachel.
+3. **Linien laden** und die Linien/Richtungen anhaken, die Sie interessieren (nichts angehakt = alle).
+4. **Gehzeit zur Station** eintragen: Abfahrten, die Sie zu Fuß nicht mehr erreichen, blendet die Kachel aus.
+5. Die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
+
+Das Display fragt alle 30 Sekunden ab, dazwischen zählen die Minuten selbst herunter. Linien erscheinen in ihren
+Farben (U1 rot, U2 violett, U3 orange …). Bei einer Störung einer gewählten Linie steht **⚠ Störung** auf der Kachel;
+antippen zeigt alle Abfahrten mit Uhrzeit, barrierefreie Fahrzeuge (♿) und den Störungstext. Mit * markierte Zeiten
+sind laut Fahrplan, ohne Echtzeit.
+
+**Im Miniserver** (Modbus): Minuten bis zur nächsten erreichbaren Abfahrt, je eine Minutenzahl für die ersten vier
+gewählten Linien/Richtungen, „Störung“ und „Daten aktuell“ – z. B. fünf Minuten vor der U-Bahn das Licht im
+Vorraum blinken lassen.
+
+Die Daten kommen aus den offenen Daten der Wiener Linien (CC BY 4.0, ohne Konto). Andere Verkehrsbetriebe, z. B. die
+ÖBB, bieten keine offene Echtzeit-Schnittstelle an und sind deshalb nicht dabei.
+
+| Kachel | Ganze Seite | Alle Abfahrten |
+|---|---|---|
+| <img src="img/blocks/PluginDepartures.png" alt="Abfahrten-Kachel" width="180"> | <img src="img/blocks/PluginDepartures_full.png" alt="Abfahrten ganze Seite" width="220"> | <img src="img/blocks/PluginDepartures_window.png" alt="Abfahrten Fenster" width="200"> |

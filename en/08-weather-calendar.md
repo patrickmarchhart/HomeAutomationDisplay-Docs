@@ -1,4 +1,4 @@
-# 8. Weather forecast and calendar
+# 8. Weather forecast, calendar and departures
 
 [← Overview](README.md) · [Deutsch](../de/08-wetter-kalender.md)
 
@@ -82,3 +82,29 @@ Examples:
 Each rule gives the Miniserver two inputs over **Modbus**: *on/off* and *minutes until the next date*. The Modbus IOs
 are listed on the right of the window. After the transfer to the display, **Modbus in the Miniserver program …**
 (menu Miniserver) writes the inputs straight into the program of the Miniserver – then use them in Loxone Config.
+
+## Departures (Wiener Linien)
+
+The next metro trains, trams and buses at your station – in real time, right next to the front door.
+
+1. **Add ▾ → Services → Departures (Wiener Linien) …**
+2. Search for the station (e.g. "Stephansplatz"), **Add station** – up to 3 stations per tile.
+3. **Load lines** and tick the lines/directions you care about (none ticked = all).
+4. Enter the **walking time to the stop**: departures you can no longer reach on foot are hidden on the tile.
+5. Drag the tile onto a page, **Transfer to display**.
+
+The display asks every 30 seconds; in between, the minutes count down by themselves. Lines appear in their colours
+(U1 red, U2 purple, U3 orange …). If a chosen line is disrupted, the tile shows **⚠ Disruption**; tapping shows all
+departures with time, barrier-free vehicles (♿) and the disruption text. Times marked * are from the timetable,
+without real time.
+
+**In the Miniserver** (Modbus): minutes until the next reachable departure, one minute value for each of the first
+four chosen lines/directions, "Disruption" and "Data current" – e.g. flash the hallway light five minutes before
+the metro.
+
+The data comes from the open data of Wiener Linien (CC BY 4.0, no account). Other operators such as ÖBB offer no
+open real-time interface and are therefore not included.
+
+| Tile | Whole page | All departures |
+|---|---|---|
+| <img src="img/blocks/PluginDepartures.png" alt="Departures tile" width="180"> | <img src="img/blocks/PluginDepartures_full.png" alt="Departures whole page" width="220"> | <img src="img/blocks/PluginDepartures_window.png" alt="Departures window" width="200"> |
