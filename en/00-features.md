@@ -91,8 +91,8 @@ Month view on the 8-inch display:
 
 When is the next U1, when the train to Wiener Neustadt? The tile shows the departures of Wiener Linien and the ÖBB in
 real time, in the colours of the lines, for trains with platform and delay – and
-only those you can still reach on foot. You see disruptions before you leave the house. And the Miniserver knows too:
-five minutes before departure, the hallway light flashes.
+only those you can still reach on foot. You see disruptions before you leave the house. With the gear you choose
+right on the display which kinds of transport appear – only the U-Bahn, only trains or everything.
 
 | Tile | All departures |
 |---|---|

@@ -101,9 +101,13 @@ departures with time, barrier-free vehicles (♿) and the disruption text. For �
 **platform** (orange if changed) and the **delay** ("+4"); cancelled trains are struck through. Times marked * are from
 the timetable, without real time.
 
-**In the Miniserver** (Modbus): minutes until the next reachable departure, one minute value for each of the first
-four chosen lines/directions, "Disruption" and "Data current" – e.g. flash the hallway light five minutes before
-the metro.
+**Shown connections:** in the dialog or on the display with the gear of the tile you choose the kinds of transport:
+U-Bahn, tram, bus, S-Bahn and train – and whether the tile shows the departure time (e.g. "22:56") instead of the
+minutes. On the display this needs the settings PIN (if set); the config tool takes the
+change over at the next transfer.
+
+Departures are shown on the display only: the plug-in has no Modbus registers and does not appear in the Miniserver
+program.
 
 **Data sources:**
 

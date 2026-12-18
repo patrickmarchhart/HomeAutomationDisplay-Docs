@@ -92,8 +92,8 @@ Monatsansicht am 8-Zoll-Display:
 
 Wann kommt die nächste U1, wann der Zug nach Wiener Neustadt? Die Kachel zeigt die Abfahrten der Wiener Linien und
 der ÖBB in Echtzeit, in den Farben der Linien, bei Zügen mit Gleis und Verspätung –
-und nur die, die Sie zu Fuß noch erreichen. Störungen sehen Sie, bevor Sie aus dem Haus gehen. Und der Miniserver
-weiß es auch: fünf Minuten vor der Abfahrt blinkt das Licht im Vorraum.
+und nur die, die Sie zu Fuß noch erreichen. Störungen sehen Sie, bevor Sie aus dem Haus gehen. Über das Zahnrad
+wählen Sie direkt am Display, welche Verkehrsmittel erscheinen – nur U-Bahn, nur Züge oder alles.
 
 | Kachel | Alle Abfahrten |
 |---|---|
