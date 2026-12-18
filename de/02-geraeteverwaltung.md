@@ -75,7 +75,7 @@ Das Symbol neben der Lupe (oder Menü *Display → Geräteverwaltung …*) öffn
 | Spalte | Bedeutung |
 |---|---|
 | Name, Adresse | **Doppelklick** ändert sie (eine neue Adresse trennt eine offene Verbindung) |
-| Status | ● online / ○ offline; **fett** = gerade verbunden |
+| Status | ● online / ○ offline; **fett** = gerade verbunden; ein drehender Kreis und der Balken darunter zeigen, dass noch geprüft wird |
 | Version | installierte Software; **rot** = älter als die Version im Tool → [Software-Update](10-software-update.md) |
 | Zugangsdaten | ob ein Passwort gespeichert ist |
 | Letzte Übertragung | wann zuletzt an dieses Display übertragen wurde |

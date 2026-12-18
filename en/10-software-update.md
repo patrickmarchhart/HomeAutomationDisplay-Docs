@@ -21,6 +21,8 @@ brings the new display software along.
 2. The column **Version** shows which displays are older (red).
 3. **Update all …** lists every reachable, older display. Tick the ones you want – they are updated one after the
    other. An error on one display does not stop the others.
+   If you chose your own update file (.upd) under **Display → Software update**, **Update all …** uses that file
+   (until the tool is closed); the question names file and version.
 
 Notes:
 - Do not switch the display off during the update.

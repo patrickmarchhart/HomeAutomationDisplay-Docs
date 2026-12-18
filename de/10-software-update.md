@@ -21,6 +21,8 @@ auch die neue Display-Software mit.
 2. Die Spalte **Version** zeigt, welche Displays älter sind (rot).
 3. **Alle aktualisieren …** listet alle erreichbaren, älteren Displays. Die gewünschten anhaken – sie werden
    nacheinander aktualisiert. Ein Fehler bei einem Display hält die anderen nicht auf.
+   Haben Sie unter **Display → Software-Update** eine eigene Update-Datei (.upd) gewählt, nutzt **Alle
+   aktualisieren …** diese Datei (bis zum Schließen des Tools); die Rückfrage nennt Datei und Version.
 
 Hinweise:
 - Während des Updates das Display nicht ausschalten.

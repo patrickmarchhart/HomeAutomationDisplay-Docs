@@ -76,7 +76,7 @@ The symbol next to the magnifier (or menu *Display → Device management …*) o
 | Column | Meaning |
 |---|---|
 | Name, address | **double-click** to change them (a new address ends an open connection) |
-| Status | ● online / ○ offline; **bold** = connected right now |
+| Status | ● online / ○ offline; **bold** = connected right now; a turning circle and the bar below show that it is still being checked |
 | Version | installed software; **red** = older than the version in the tool → [Software update](10-software-update.md) |
 | Login | whether a password is stored |
 | Last transfer | when the display last received a transfer |
