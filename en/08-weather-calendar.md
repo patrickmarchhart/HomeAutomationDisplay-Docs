@@ -141,6 +141,18 @@ The tile shows the expected yield today large, tomorrow below and the course of 
 for now. Tap to open **Today · Tomorrow · Day after tomorrow** with hourly bars, sum, peak, rest of the day and the
 share of every roof plane. The display fetches the forecast every 30 minutes.
 
+**Read the values:** in the window tap a bar or slide your finger over the bars – a bubble shows the hour, the power
+and, with several planes, the share of every plane. On the tile itself hold your finger on the curve and drag;
+releasing hides the cursor again.
+
+**Change the roof planes on the display:** the gear of the tile opens the roof planes (settings PIN, if set). Use −
+and + for power, tilt, direction and losses, tap the name to open the keyboard; **Add plane** (up to 6), the bin
+removes a plane, at the bottom the inverter limit. The changes apply when the window closes – then the display
+computes the forecast anew. The config tool takes them over at the next transfer; the place is set in the config
+tool only.
+
+<img src="img/blocks/PluginPvForecast_settings.png" alt="Roof planes on the display" width="260">
+
 **Miniserver:** yield today, tomorrow, the day after and rest of today (kWh), expected power now, in 1 hour and
 peak today (kW) and the age of the data are Modbus inputs (see [Modbus](05-modbus.md)) – e.g. heat the boiler only
 if little sun comes tomorrow, or charge the car when the power now is enough.

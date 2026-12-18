@@ -142,6 +142,18 @@ Die Kachel zeigt den erwarteten Ertrag heute groß, morgen darunter und den Verl
 einer Markierung für jetzt. Antippen öffnet **Heute · Morgen · Übermorgen** mit Stundenbalken, Summe, Spitze,
 Rest des Tages und dem Anteil jeder Dachfläche. Das Display holt die Prognose alle 30 Minuten.
 
+**Werte ablesen:** Im Fenster einen Balken antippen oder mit dem Finger darüberfahren – eine Blase zeigt die Stunde,
+die Leistung und bei mehreren Flächen den Anteil jeder Fläche. Auf der Kachel selbst den Finger auf der Kurve
+gedrückt halten und ziehen; loslassen blendet den Cursor wieder aus.
+
+**Dachflächen am Display ändern:** Das Zahnrad der Kachel öffnet die Dachflächen (Einstellungs-PIN, falls gesetzt).
+Mit − und + stellen Sie Leistung, Neigung, Ausrichtung und Verluste ein, antippen des Namens öffnet die Tastatur;
+**Fläche hinzufügen** (bis zu 6), der Papierkorb entfernt eine Fläche, unten die Grenze des Wechselrichters.
+Die Änderungen gelten beim Schließen des Fensters – dann rechnet das Display die Prognose neu. Das Config-Tool
+übernimmt sie beim nächsten Übertragen; den Ort stellen Sie nur im Config-Tool ein.
+
+<img src="img/blocks/PluginPvForecast_settings.png" alt="Dachflächen am Display" width="260">
+
 **Miniserver:** Ertrag heute, morgen, übermorgen und Rest heute (kWh), erwartete Leistung jetzt, in 1 Stunde und
 Spitze heute (kW) sowie das Alter der Daten gibt es als Modbus-Eingänge (siehe [Modbus](05-modbus.md)) – z. B. den
 Boiler erst aufheizen, wenn morgen wenig Sonne kommt, oder das Auto laden, wenn die Leistung jetzt reicht.
