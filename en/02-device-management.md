@@ -37,6 +37,8 @@ Click the **magnifier**. The window *Search displays* lists every display in the
 | Miniserver | which Miniserver it is connected to |
 | Status | e.g. “in device list: Living room” = already assigned to a device |
 
+Displays from the device management are also asked directly at their IP address – so they appear even if the automatic search gets no answer over Wi-Fi.
+
 Not in the list? Enter the IP address at the bottom (shown on the start screen of the display) and **Check**.
 
 ## 3. Identify – which display is which?

@@ -37,6 +37,8 @@ Klicken Sie auf die **Lupe**. Das Fenster *Displays suchen* listet alle Displays
 | Miniserver | mit welchem Miniserver es verbunden ist |
 | Status | z. B. „in Geräteliste: Wohnzimmer“ = ist schon einem Gerät zugeordnet |
 
+Displays aus der Geräteverwaltung fragt die Suche zusätzlich direkt an ihrer IP-Adresse ab – so erscheinen sie auch, wenn die automatische Suche über WLAN keine Antwort bekommt.
+
 Nicht in der Liste? Unten die IP-Adresse eintragen (steht am Startbildschirm des Displays) und **Prüfen**.
 
 ## 3. Identifizieren – welches Display ist welches?
