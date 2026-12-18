@@ -93,6 +93,7 @@ Die nächsten U-Bahnen, Straßenbahnen, Busse und Züge Ihrer Station – in Ech
    „Wien Hbf“), **Station hinzufügen**. Bis zu 3 Stationen pro Kachel, auch gemischt.
 3. **Linien laden** und die Linien/Richtungen anhaken, die Sie interessieren (nichts angehakt = alle).
 4. **Gehzeit zur Station** eintragen: Abfahrten, die Sie zu Fuß nicht mehr erreichen, blendet die Kachel aus.
+   Darunter wählen Sie die **angezeigten Verbindungen** und ob die Kachel die **Abfahrtszeit statt Minuten** zeigt.
 5. Die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
 
 Das Display fragt die Wiener Linien alle 30 Sekunden ab, die ÖBB jede Minute; dazwischen zählen die Minuten selbst

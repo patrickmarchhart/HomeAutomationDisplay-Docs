@@ -92,6 +92,7 @@ The next metro trains, trams, buses and trains at your station – in real time,
    "Wien Hbf"), **Add station**. Up to 3 stations per tile, also mixed.
 3. **Load lines** and tick the lines/directions you care about (none ticked = all).
 4. Enter the **walking time to the stop**: departures you can no longer reach on foot are hidden on the tile.
+   Below, choose the **shown connections** and whether the tile shows the **departure time instead of minutes**.
 5. Drag the tile onto a page, **Transfer to display**.
 
 The display asks Wiener Linien every 30 seconds and the ÖBB every minute; in between, the minutes count down by

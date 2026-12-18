@@ -26,7 +26,8 @@ Ausgänge** – Sie verwenden sie in Loxone Config wie jeden anderen Eingang.
 
 ## Plug-ins (ab Adresse 10)
 
-Jedes Plug-in-Gerät bekommt beim Hinzufügen einen **festen Adressbereich**. Ein späteres Gerät verschiebt nie die
+Jedes Plug-in-Gerät mit Modbus bekommt beim Hinzufügen einen **festen Adressbereich** (reine Anzeigen wie
+Abfahrten oder die Wettervorhersage ohne Pollen haben keinen). Ein späteres Gerät verschiebt nie die
 Adressen der anderen. In den **Geräteeinstellungen** (Doppelklick auf das Plug-in) sehen Sie rechts die
 **Modbus-IOs**:
 
