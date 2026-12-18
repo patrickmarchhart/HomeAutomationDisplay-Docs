@@ -1,4 +1,4 @@
-# 8. Wettervorhersage, Kalender und Abfahrten
+# 8. Wettervorhersage, Kalender, Abfahrten und PV-Prognose
 
 [← Übersicht](README.md) · [English](../en/08-weather-calendar.md)
 
@@ -121,3 +121,34 @@ Miniserver-Programm.
 | Kachel | Ganze Seite | Alle Abfahrten |
 |---|---|---|
 | <img src="img/blocks/PluginDepartures.png" alt="Abfahrten-Kachel" width="180"> | <img src="img/blocks/PluginDepartures_full.png" alt="Abfahrten ganze Seite" width="220"> | <img src="img/blocks/PluginDepartures_window.png" alt="Abfahrten Fenster" width="200"> |
+
+## PV-Prognose
+
+Wie viel Strom liefert Ihre PV-Anlage heute und morgen? Das Display rechnet es aus der Strahlungsprognose von
+Open-Meteo selbst aus – ohne Wechselrichter-Anbindung, ohne Konto.
+
+1. **Hinzufügen ▾ → Dienste → PV-Prognose …**
+2. Ort suchen (z. B. „Graz“) und aus der Liste wählen.
+3. Unter **Dachflächen** jede Fläche eintragen – bis zu 6, z. B. bei einem Ost-West-Dach:
+   - **Leistung (kWp)** der Module auf dieser Fläche,
+   - **Neigung** (0° = flach, 90° = Fassade),
+   - **Ausrichtung** (Süd, Südwest, West …),
+   - **Verluste** für Kabel, Wechselrichter und Verschmutzung (Standard 14 %).
+4. Optional **Wechselrichter**: die maximale AC-Leistung; die Summe der Flächen wird darauf begrenzt.
+5. **Vorschau** zeigt sofort die erwarteten kWh für heute, morgen und übermorgen. **OK**.
+6. Die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
+
+Die Kachel zeigt den erwarteten Ertrag heute groß, morgen darunter und den Verlauf der Leistung über den Tag mit
+einer Markierung für jetzt. Antippen öffnet **Heute · Morgen · Übermorgen** mit Stundenbalken, Summe, Spitze,
+Rest des Tages und dem Anteil jeder Dachfläche. Das Display holt die Prognose alle 30 Minuten.
+
+**Miniserver:** Ertrag heute, morgen, übermorgen und Rest heute (kWh), erwartete Leistung jetzt, in 1 Stunde und
+Spitze heute (kW) sowie das Alter der Daten gibt es als Modbus-Eingänge (siehe [Modbus](05-modbus.md)) – z. B. den
+Boiler erst aufheizen, wenn morgen wenig Sonne kommt, oder das Auto laden, wenn die Leistung jetzt reicht.
+
+Die Prognose ist eine Schätzung aus Wetterdaten: Verschattung, Schnee auf den Modulen oder ein Wechselrichter,
+der abregelt, sind nicht berücksichtigt.
+
+| Kachel | Ganze Seite | Prognose |
+|---|---|---|
+| <img src="img/blocks/PluginPvForecast.png" alt="PV-Kachel" width="180"> | <img src="img/blocks/PluginPvForecast_full.png" alt="PV ganze Seite" width="220"> | <img src="img/blocks/PluginPvForecast_window.png" alt="PV Fenster" width="200"> |

@@ -1,4 +1,4 @@
-# 8. Weather forecast, calendar and departures
+# 8. Weather forecast, calendar, departures and PV forecast
 
 [← Overview](README.md) · [Deutsch](../de/08-wetter-kalender.md)
 
@@ -120,3 +120,34 @@ program.
 | Tile | Whole page | All departures |
 |---|---|---|
 | <img src="img/blocks/PluginDepartures.png" alt="Departures tile" width="180"> | <img src="img/blocks/PluginDepartures_full.png" alt="Departures whole page" width="220"> | <img src="img/blocks/PluginDepartures_window.png" alt="Departures window" width="200"> |
+
+## PV forecast
+
+How much power will your PV system deliver today and tomorrow? The display computes it itself from the irradiance
+forecast of Open-Meteo – no inverter connection, no account.
+
+1. **Add ▾ → Services → PV forecast …**
+2. Search for the place (e.g. “Graz”) and choose it from the list.
+3. Under **Roof planes** enter every plane – up to 6, e.g. for an east-west roof:
+   - **Power (kWp)** of the modules on this plane,
+   - **Tilt** (0° = flat, 90° = facade),
+   - **Direction** (south, south-west, west …),
+   - **Losses** for cables, inverter and dirt (default 14 %).
+4. Optional **Inverter**: the maximum AC power; the sum of the planes is limited to it.
+5. **Preview** shows the expected kWh for today, tomorrow and the day after at once. **OK**.
+6. Drag the tile onto a page, **Transfer to display**.
+
+The tile shows the expected yield today large, tomorrow below and the course of the power over the day with a mark
+for now. Tap to open **Today · Tomorrow · Day after tomorrow** with hourly bars, sum, peak, rest of the day and the
+share of every roof plane. The display fetches the forecast every 30 minutes.
+
+**Miniserver:** yield today, tomorrow, the day after and rest of today (kWh), expected power now, in 1 hour and
+peak today (kW) and the age of the data are Modbus inputs (see [Modbus](05-modbus.md)) – e.g. heat the boiler only
+if little sun comes tomorrow, or charge the car when the power now is enough.
+
+The forecast is an estimate from weather data: shading, snow on the modules or an inverter that curtails are not
+taken into account.
+
+| Tile | Whole page | Forecast |
+|---|---|---|
+| <img src="img/blocks/PluginPvForecast.png" alt="PV tile" width="180"> | <img src="img/blocks/PluginPvForecast_full.png" alt="PV whole page" width="220"> | <img src="img/blocks/PluginPvForecast_window.png" alt="PV window" width="200"> |

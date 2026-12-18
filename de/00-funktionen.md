@@ -101,6 +101,18 @@ wählen Sie direkt am Display, welche Verkehrsmittel erscheinen – nur U-Bahn, 
 
 [Abfahrten einrichten](08-wetter-kalender.md#abfahrten-wiener-linien)
 
+## PV-Prognose – wissen, wann die Sonne liefert
+
+Wie viel Strom liefert Ihre PV-Anlage heute, morgen und übermorgen? Das Display rechnet es aus der
+Strahlungsprognose für bis zu 6 Dachflächen aus – Ost-West-Dach inklusive – und zeigt den Verlauf über den Tag. Die
+Werte gehen auch an den Miniserver: Boiler, Wärmepumpe oder Wallbox laufen dann, wenn die Sonne scheint.
+
+| Kachel | Prognose |
+|---|---|
+| ![PV-Prognose als Kachel](img/blocks/PluginPvForecast_full.png) | ![Prognose mit Stundenbalken](img/blocks/PluginPvForecast_window.png) |
+
+[PV-Prognose einrichten](08-wetter-kalender.md#pv-prognose)
+
 ## Die Haustür im Griff – Nuki direkt am Display
 
 Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Display – ohne Bridge. Zusperren,
@@ -234,7 +246,7 @@ Cloud-Konto.
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker |
-| **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
+| **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
