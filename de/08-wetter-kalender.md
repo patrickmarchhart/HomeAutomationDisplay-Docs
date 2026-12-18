@@ -104,7 +104,7 @@ Mit * markierte Zeiten sind laut Fahrplan, ohne Echtzeit.
 
 **Angezeigte Verbindungen:** Im Dialog oder am Display über das Zahnrad der Kachel wählen Sie die Verkehrsmittel:
 U-Bahn, Straßenbahn, Bus, S-Bahn und Zug – und ob die Kachel die Abfahrtszeit (z. B. „22:56“) statt der Minuten
-zeigt. Am Display ist dafür die Einstellungs-PIN nötig (falls gesetzt); das
+zeigt. Jede Änderung gilt sofort, ein Speichern ist nicht nötig. Am Display ist dafür die Einstellungs-PIN nötig (falls gesetzt); das
 Konfigurationstool übernimmt die Änderung beim nächsten Übertragen.
 
 Die Abfahrten sind eine reine Anzeige auf dem Display: Das Plug-in hat keine Modbus-Register und erscheint nicht im

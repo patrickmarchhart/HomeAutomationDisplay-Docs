@@ -103,7 +103,7 @@ the timetable, without real time.
 
 **Shown connections:** in the dialog or on the display with the gear of the tile you choose the kinds of transport:
 U-Bahn, tram, bus, S-Bahn and train – and whether the tile shows the departure time (e.g. "22:56") instead of the
-minutes. On the display this needs the settings PIN (if set); the config tool takes the
+minutes. Every change applies at once, there is no save button. On the display this needs the settings PIN (if set); the config tool takes the
 change over at the next transfer.
 
 Departures are shown on the display only: the plug-in has no Modbus registers and does not appear in the Miniserver
