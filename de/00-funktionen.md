@@ -113,6 +113,16 @@ Werte gehen auch an den Miniserver: Boiler, Wärmepumpe oder Wallbox laufen dann
 
 [PV-Prognose einrichten](08-wetter-kalender.md#pv-prognose)
 
+## MQTT – Zigbee, Tasmota & Co. im Miniserver
+
+Zigbee-Sensoren, Tasmota-Steckdosen, ESPHome-Bastelprojekte: Das Display ist ihr MQTT-Broker und reicht die Werte
+als Eingänge an den Miniserver weiter – und schaltet die Geräte über seine Ausgänge. Die Themen findet das
+Config-Tool per „Broker durchsuchen“, bekannte Geräte bekommen den Schaltbefehl gleich dazu.
+
+![MQTT-Gerät im Config-Tool](img/tool_mqtt.png)
+
+[MQTT einrichten](14-mqtt.md)
+
 ## Die Haustür im Griff – Nuki direkt am Display
 
 Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Display – ohne Bridge. Zusperren,
@@ -245,7 +255,7 @@ Cloud-Konto.
 | **Bausteine** | über 50 Loxone-Bausteintypen als Kachel – Licht, Beschattung, Klima, Energie, Alarm, Audio, Intercom … ([Liste mit Bildern](13-bausteine.md)) |
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
-| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker |
+| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |

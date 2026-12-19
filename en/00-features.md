@@ -112,6 +112,16 @@ values go to the Miniserver as well: boiler, heat pump or wallbox run when the s
 
 [Set up the PV forecast](08-weather-calendar.md#pv-forecast)
 
+## MQTT – Zigbee, Tasmota & co. in the Miniserver
+
+Zigbee sensors, Tasmota plugs, ESPHome projects: the display is their MQTT broker and passes the values on to the
+Miniserver as inputs – and switches the devices with its outputs. The config tool finds the topics with "Search the
+broker", well-known devices get their switch command along.
+
+![MQTT device in the config tool](img/tool_mqtt.png)
+
+[Set up MQTT](14-mqtt.md)
+
 ## The front door under control – Nuki on the display
 
 Nuki Smart Lock and Nuki Opener connect directly to the display over Bluetooth – no bridge needed. Lock, unlock,
@@ -242,7 +252,7 @@ account.
 | **Blocks** | more than 50 Loxone block types as tiles – light, shading, climate, energy, alarm, audio, intercom … ([list with pictures](13-blocks.md)) |
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
-| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers |
+| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers, MQTT broker for Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien and the ÖBB (unofficial), PV yield forecast for up to 6 roof planes, calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |

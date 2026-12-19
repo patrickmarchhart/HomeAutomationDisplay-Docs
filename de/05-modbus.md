@@ -28,7 +28,7 @@ Ausgänge** – Sie verwenden sie in Loxone Config wie jeden anderen Eingang.
 
 Jedes Plug-in-Gerät mit Modbus bekommt beim Hinzufügen einen **festen Adressbereich** (reine Anzeigen wie
 Abfahrten oder die Wettervorhersage ohne Pollen haben keinen). Ein späteres Gerät verschiebt nie die
-Adressen der anderen. In den **Geräteeinstellungen** (Doppelklick auf das Plug-in) sehen Sie rechts die
+Adressen der anderen. MQTT-Geräte (Zigbee2MQTT, Tasmota …) funktionieren genauso – siehe [MQTT](14-mqtt.md). In den **Geräteeinstellungen** (Doppelklick auf das Plug-in) sehen Sie rechts die
 **Modbus-IOs**:
 
 ![Modbus-IOs einer Shelly-Steckdose](img/tool_shelly_plug.png)

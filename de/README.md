@@ -24,6 +24,7 @@ vorigen auf.
 | 6 | [Nuki](06-nuki.md) | Smart Lock und Opener über Bluetooth koppeln |
 | 7 | [Shelly](07-shelly.md) | BLU-Sensoren, WLAN-Steckdosen und Präsenzmelder |
 | 8 | [Wettervorhersage, Kalender, Abfahrten und PV-Prognose](08-wetter-kalender.md) | Dienste einrichten, Kalender-Regeln für die Gebäudeautomation, Abfahrten der Wiener Linien und der ÖBB, PV-Ertragsprognose |
+| 14 | [MQTT – Zigbee, Tasmota & Co.](14-mqtt.md) | Display als MQTT-Broker, Themen als Ein- und Ausgänge des Miniservers |
 
 ## Alltag
 

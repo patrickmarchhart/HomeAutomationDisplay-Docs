@@ -28,7 +28,7 @@ the Miniserver – you use them in Loxone Config like any other input.
 
 Every plug-in device with Modbus gets a **fixed address range** when it is added (display-only blocks such as
 departures or the weather forecast without pollen have none). A device added later never moves the
-addresses of the others. The **device settings** (double-click the plug-in) show the **Modbus IOs** on the right:
+addresses of the others. MQTT devices (Zigbee2MQTT, Tasmota …) work the same way – see [MQTT](14-mqtt.md). The **device settings** (double-click the plug-in) show the **Modbus IOs** on the right:
 
 ![Modbus IOs of a Shelly plug](img/tool_shelly_plug.png)
 

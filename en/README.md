@@ -23,6 +23,7 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 | 6 | [Nuki](06-nuki.md) | Pair Smart Lock and Opener over Bluetooth |
 | 7 | [Shelly](07-shelly.md) | BLU sensors, Wi-Fi plugs and presence sensors |
 | 8 | [Weather forecast, calendar, departures and PV forecast](08-weather-calendar.md) | Set up services, calendar rules for the home automation, departures of Wiener Linien and the ÖBB, PV yield forecast |
+| 14 | [MQTT – Zigbee, Tasmota & co.](14-mqtt.md) | Display as MQTT broker, topics as inputs and outputs of the Miniserver |
 
 ## Everyday use
 
