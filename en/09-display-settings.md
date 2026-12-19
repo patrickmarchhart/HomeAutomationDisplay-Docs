@@ -96,7 +96,8 @@ off by the Miniserver (Modbus, coil 1 – see [Modbus](05-modbus.md)), e.g. by a
 
 **Miniserver**
 - **Local network** (address in the home network) or **Remote Connect** (through the Loxone Cloud, enter the serial
-  number of the Miniserver).
+  number of the Miniserver). The display keeps **both** logins: a tap on the other button fills in the stored data,
+  **Test and save** switches without typing the password again.
 - **IP address or name**, **User**, **Password** (empty = unchanged), **HTTPS** if needed.
 - **Test and save** checks the connection; at the top it shows “Connection: connected”.
 

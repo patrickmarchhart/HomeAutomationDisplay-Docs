@@ -101,7 +101,8 @@ Schaltuhr.
 
 **Miniserver**
 - **Lokales Netz** (Adresse im Heimnetz) oder **Remote Connect** (über die Loxone Cloud, Seriennummer des
-  Miniservers eintragen).
+  Miniservers eintragen). Das Display merkt sich **beide** Zugänge: Ein Tipp auf den anderen Knopf füllt die
+  gespeicherten Daten ein, **Testen und speichern** wechselt ohne erneute Passworteingabe.
 - **IP-Adresse oder Name**, **Benutzer**, **Passwort** (leer = unverändert), **HTTPS** bei Bedarf.
 - **Testen und speichern** prüft die Verbindung; oben steht „Verbindung: verbunden“.
 
