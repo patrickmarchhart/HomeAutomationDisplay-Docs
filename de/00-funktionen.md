@@ -155,6 +155,18 @@ erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung. Änderungen komme
 |---|---|
 | ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png) | ![Shelly-Steckdose](img/tool_shelly_plug.png) |
 
+Der Miniserver liest und schaltet alles über **Modbus TCP** – das Display ist die Brücke:
+
+| Gerät | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
+|---|---|---|
+| **BLU-Sensoren** (Tür/Fenster, Bewegung, H&T, Taster) | – | Fenster offen, Bewegung, Neigung, Temperatur, Feuchte, Helligkeit, Tastendrücke, Akku, Online |
+| **WLAN-Steckdose / Relais** | Ein/Aus | Schaltzustand, Leistung, Spannung, Strom, Energie, Temperatur, Fehler |
+| **Radar-Präsenzmelder** | – | Anwesenheit gesamt und je Zone, Zahl der Personen, Helligkeitsstufe, Online |
+| **Wetterstation** | – | Temperatur, Feuchte, Luftdruck, Wind, Böen, Windrichtung, Regen, UV, Helligkeit, Taupunkt |
+
+Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Programm ein
+([Modbus](05-modbus.md)).
+
 **Radar-Präsenzmelder Shelly Presence Gen4:** Anders als ein klassischer Bewegungsmelder erkennt das Radar
 Personen auch, wenn sie ruhig auf dem Sofa sitzen oder am Schreibtisch arbeiten. Neben der Hauptzone legen Sie bis
 zu vier eigene Zonen fest – z. B. Sofa, Esstisch, Schreibtisch – und zeichnen sie im Config-Tool einfach mit der

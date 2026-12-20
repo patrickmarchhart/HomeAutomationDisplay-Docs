@@ -154,6 +154,17 @@ inexpensive way to extend your Loxone system without new wiring. Changes arrive 
 |---|---|
 | ![Shelly BLU door/window](img/tool_shelly_sensor.png) | ![Shelly plug](img/tool_shelly_plug.png) |
 
+The Miniserver reads and switches everything over **Modbus TCP** – the display is the bridge:
+
+| Device | Outputs (the Miniserver switches) | Inputs (the Miniserver reads) |
+|---|---|---|
+| **BLU sensors** (door/window, motion, H&T, button) | – | window open, motion, tilt, temperature, humidity, brightness, button presses, battery, online |
+| **Wi-Fi plug / relay** | on/off | switch state, power, voltage, current, energy, temperature, error |
+| **Radar presence sensor** | – | presence overall and per zone, number of people, brightness level, online |
+| **Weather station** | – | temperature, humidity, air pressure, wind, gusts, wind direction, rain, UV, brightness, dew point |
+
+The config tool can write the inputs and outputs straight into the Miniserver program ([Modbus](05-modbus.md)).
+
 **Radar presence sensor Shelly Presence Gen4:** unlike a classic motion detector, the radar also detects people
 sitting still on the sofa or working at the desk. Besides the main zone you define up to four zones of your own –
 e.g. sofa, dining table, desk – and simply draw them with the mouse in the config tool, matching the mounting
