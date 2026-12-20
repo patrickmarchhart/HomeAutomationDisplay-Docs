@@ -129,6 +129,16 @@ Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Disp
 aufsperren, Tür öffnen, Akkustand sehen. Und weil der Zustand auch im Miniserver ankommt, kann z. B. „Haus
 verlassen“ automatisch prüfen, ob abgesperrt ist.
 
+Auch der **Miniserver steuert Schloss und Opener über Modbus TCP** – das Display ist dabei die Brücke:
+
+| | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
+|---|---|---|
+| **Smart Lock** | Zusperren, Aufsperren, Tür öffnen | Schlosszustand, Türsensor, Akku, letzte Aktion und Auslöser, Fehler |
+| **Opener** | Ring to Open ein/aus, Tür öffnen, Daueröffnung ein/aus | Zustand, Ring to Open, Daueröffnung, Akku, letzte Aktion, Fehler |
+
+So sperrt z. B. „Haus verlassen“ die Tür automatisch zu, oder die Klingel öffnet tagsüber für den Paketdienst. Das
+Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Programm ein ([Modbus](05-modbus.md)).
+
 | Nuki Smart Lock | Nuki Opener |
 |---|---|
 | ![Nuki](img/blocks/PluginNuki.png) | ![Nuki Opener](img/blocks/PluginNukiOpener.png) |

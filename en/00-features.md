@@ -128,6 +128,16 @@ Nuki Smart Lock and Nuki Opener connect directly to the display over Bluetooth â
 open the door, see the battery level. And because the state also reaches the Miniserver, "leaving home" can, for
 example, check automatically that the door is locked.
 
+The **Miniserver also controls lock and opener over Modbus TCP** â€“ the display is the bridge:
+
+| | Outputs (the Miniserver switches) | Inputs (the Miniserver reads) |
+|---|---|---|
+| **Smart Lock** | lock, unlock, open the door | lock state, door sensor, battery, last action and trigger, error |
+| **Opener** | ring to open on/off, open the door, continuous mode on/off | state, ring to open, continuous mode, battery, last action, error |
+
+So "leaving home" can lock the door automatically, or the doorbell opens for the parcel service during the day. The
+config tool can write the inputs and outputs straight into the Miniserver program ([Modbus](05-modbus.md)).
+
 | Nuki Smart Lock | Nuki Opener |
 |---|---|
 | ![Nuki](img/blocks/PluginNuki.png) | ![Nuki Opener](img/blocks/PluginNukiOpener.png) |
