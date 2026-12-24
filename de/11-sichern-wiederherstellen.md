@@ -14,7 +14,8 @@ Gesichert wird in der **Geräteverwaltung** (Knopf neben der Lupe).
 ![Sichern](img/tool_backup_choice.png)
 
 - **Vollständiges Backup des Displays (empfohlen):** alles, was das Display braucht, auch Passwörter und Schlüssel
-  (z. B. gekoppelte Nuki-Schlösser). Die Datei (`.hdbackup`) wird mit einem **selbst gewählten Passwort**
+  (z. B. gekoppelte Nuki-Schlösser) und die [PLC](15-plc.md): Logik, gespeicherte Werte, geänderte Schaltzeiten,
+  gekoppelte Displays und auf Wunsch die Statistik. Die Datei (`.hdbackup`) wird mit einem **selbst gewählten Passwort**
   verschlüsselt – ohne dieses Passwort lässt sie sich nicht mehr öffnen, also gut aufbewahren. Braucht eine
   Verbindung zum Display.
 - **Nur Seiten und Einstellungen:** eine JSON-Datei ohne Passwörter – gut zum Weitergeben oder als Vorlage für ein

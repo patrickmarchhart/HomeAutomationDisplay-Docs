@@ -8,6 +8,9 @@ Control lights, shading, heating, energy, music and the door lock with one tap o
 appears where: in the config tool on your PC you design your pages by drag & drop, with a preview, and send them to
 the display with one click.
 
+**New:** if you want, the display also controls your home itself – with the built-in
+[PLC](#your-own-controller--even-without-a-miniserver), no Miniserver needed.
+
 ## Two sizes – one way to use it
 
 | Compact: square, 480 × 480 | Spacious: 8 inch, 1280 × 800 |
@@ -65,6 +68,38 @@ Any tile can also fill a whole page – for example the energy flow as a large d
 
 All blocks with pictures: [Supported blocks](13-blocks.md)
 
+## Your own controller – even without a Miniserver
+
+**The display is not only for operating, it is the brain as well.** With the built-in **PLC**, your own home
+automation runs right inside the display: motion detectors switch the light, the schedule controls the heating, the
+shading follows the sun, the energy manager charges the car with your solar power. You don't need a Miniserver for
+this, and if you have one, both work hand in hand.
+
+![PLC editor](img/plc_editor.png)
+
+- **Program like a pro, as easy as drawing:** drag blocks from the palette, connect them with lines, done. If you know
+  Loxone Config, you'll feel at home right away.
+- **About 170 blocks** modelled on Loxone: logic and timers, lighting controller with colour wheel and moods, shading
+  with sun position automatic, room controller, ventilation, sauna, pool, irrigation, burglar alarm, fire alarm,
+  alarm clock, meters, energy manager, PV forecast, spot price optimizer, e-mail …
+- **Test first, then switch on:** the simulation runs your logic on the PC, in fast motion if you like. Only when
+  everything fits does it go to the display with one click.
+- **Watch live and intervene:** LiveView shows every value while the logic runs in the display. Force values, change
+  parameters during operation, and every intervention is logged.
+- **Your devices are ready right away:** Shelly switches, dimmers and RGBW, BLU sensors and buttons, Nuki, Modbus
+  devices and the display itself are available as inputs and outputs, plus virtual inputs and outputs over HTTP and
+  UDP.
+- **Tile included:** lighting controller, room controller, alarm & co. appear as a tile if you want, just as
+  beautiful and easy to use as the tiles of the Miniserver.
+- **Runs and runs:** the logic works in a fixed 50 ms cycle, even when the PC is off. States and meter readings
+  survive every restart, and the backup saves everything.
+
+| Lighting controller | Settings via the gear | Simulation |
+|---|---|---|
+| ![Lighting controller](img/plc_light.png) | ![Settings window](img/plc_settings.png) | ![Simulation](img/plc_simulation.png) |
+
+[PLC guide](15-plc.md) · [All PLC blocks](16-plc-blocks.md)
+
 ## Weather and calendar – your day at a glance
 
 The weather forecast for your location and the family's appointments from Google, Outlook or iCloud appear right on
@@ -98,7 +133,7 @@ right on the display which kinds of transport appear – only the U-Bahn, only t
 |---|---|
 | ![Departures as a tile](img/blocks/PluginDepartures_full.png) | ![All departures with a disruption](img/blocks/PluginDepartures_window.png) |
 
-[Set up departures](08-weather-calendar.md#departures-wiener-linien)
+[Set up departures](08-weather-calendar.md#departures-wiener-linien-öbb)
 
 ## PV forecast – know when the sun delivers
 
@@ -271,6 +306,7 @@ account.
 | **Displays** | 480 × 480 (square) and 8 inch 1280 × 800 (landscape or portrait) |
 | **Miniserver** | Loxone Miniserver Gen 1 and Gen 2, local or via Remote Connect |
 | **Blocks** | more than 50 Loxone block types as tiles – light, shading, climate, energy, alarm, audio, intercom … ([list with pictures](13-blocks.md)) |
+| **Own controller (PLC)** | logic right in the display, with or without a Miniserver: about 170 blocks modelled on Loxone, graphical editor, simulation on the PC, LiveView with interventions, tiles for the PLC blocks, several displays ([guide](15-plc.md)) |
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers, MQTT broker for Zigbee2MQTT, Tasmota, Shelly, ESPHome … |

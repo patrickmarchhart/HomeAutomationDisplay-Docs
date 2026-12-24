@@ -36,6 +36,13 @@ vorigen auf.
 | 12 | [Fehlerbehebung](12-fehlerbehebung.md) | Häufige Probleme und ihre Lösung |
 | 13 | [Unterstützte Bausteine](13-bausteine.md) | Alle Loxone-Bausteine mit Bild und Beschreibung |
 
+## Eigene Steuerung (PLC)
+
+| Nr. | Anleitung | Worum es geht |
+|---|---|---|
+| 15 | [PLC – die eigene Steuerung im Display](15-plc.md) | Logik grafisch erstellen, simulieren, übertragen, live beobachten, Kacheln, mehrere Displays |
+| 16 | [Bausteine der PLC](16-plc-bausteine.md) | Alle Bausteine der PLC mit Kurzbeschreibung |
+
 ## Kleines Wörterbuch
 
 | Begriff | Bedeutung |
@@ -53,5 +60,10 @@ vorigen auf.
 | **IP-Adresse** | die Adresse eines Geräts im Netzwerk, z. B. 192.168.1.24 |
 | **LAN / WLAN** | Netzwerk mit Kabel / ohne Kabel |
 | **Übertragen** | die Einstellungen aus dem Config-Tool ans Display schicken |
+| **PLC** | die eingebaute Steuerung des Displays; führt Ihre eigene Logik aus, auch ohne Miniserver |
+| **PLC-Baustein** | eine Funktion der PLC, z. B. UND, Schaltuhr oder Lichtsteuerung; auf der Zeichenfläche mit Linien verbunden |
+| **Merker** | ein gespeicherter Wert, den die ganze Logik lesen und schreiben kann |
+| **Simulation** | die Logik läuft zum Testen am PC statt im Display |
+| **LiveView** | zeigt die Werte der Logik, die gerade im Display läuft |
 
 Die Bilder zeigen Beispieldaten. Sie werden mit `python -m tools.guide_shots --lang de` neu erzeugt.

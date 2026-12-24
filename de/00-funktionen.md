@@ -8,6 +8,9 @@ Licht, Beschattung, Heizung, Energie, Musik und Türschloss bedienen Sie mit ein
 Was wo angezeigt wird, legen Sie selbst fest: Im Config-Tool am PC gestalten Sie Ihre Seiten per Drag & Drop, mit
 Vorschau, und übertragen sie mit einem Klick auf das Display.
 
+**Neu:** Das Display steuert auf Wunsch auch selbst – mit der eingebauten [PLC](#ihre-eigene-steuerung--auch-ganz-ohne-miniserver),
+ganz ohne Miniserver.
+
 ## Zwei Größen – eine Bedienung
 
 | Kompakt: quadratisch, 480 × 480 | Großzügig: 8 Zoll, 1280 × 800 |
@@ -66,6 +69,38 @@ Jede Kachel darf auch eine ganze Seite füllen – zum Beispiel der Energiefluss
 
 Alle Bausteine mit Bild: [Unterstützte Bausteine](13-bausteine.md)
 
+## Ihre eigene Steuerung – auch ganz ohne Miniserver
+
+**Das Display ist nicht nur Bedienung, es ist auch die Zentrale.** Mit der eingebauten **PLC** läuft Ihre eigene
+Hausautomation direkt im Display: Bewegungsmelder schalten das Licht, die Schaltuhr regelt die Heizung, die
+Beschattung folgt der Sonne, der Energiemanager lädt das Auto mit Ihrem Solarstrom. Einen Miniserver brauchen Sie
+dafür nicht, und wenn Sie einen haben, arbeiten beide Hand in Hand.
+
+![PLC-Editor](img/plc_editor.png)
+
+- **Programmieren wie die Profis, so einfach wie Malen:** Bausteine aus der Palette ziehen, mit Linien verbinden,
+  fertig. Wer Loxone Config kennt, fühlt sich sofort zu Hause.
+- **Rund 170 Bausteine** nach dem Vorbild von Loxone: Logik und Zeitglieder, Lichtsteuerung mit Farbrad und
+  Stimmungen, Beschattung mit Sonnenstandsautomatik, Raumregelung, Lüftung, Sauna, Pool, Bewässerung, Alarmanlage,
+  Brandalarm, Wecker, Zähler, Energiemanager, PV-Vorhersage, Spotpreis-Optimierer, E-Mail-Versand …
+- **Erst testen, dann einschalten:** Die Simulation führt Ihre Logik am PC aus, auf Wunsch im Zeitraffer. Erst wenn
+  alles passt, geht sie mit einem Klick ans Display.
+- **Live zuschauen und eingreifen:** Die LiveView zeigt jeden Wert, während die Logik im Display läuft. Werte lassen
+  sich forcen, Parameter im laufenden Betrieb ändern, und jeder Eingriff wird protokolliert.
+- **Ihre Geräte sind sofort dabei:** Shelly-Schalter, -Dimmer und -RGBW, BLU-Sensoren und -Taster, Nuki,
+  Modbus-Geräte und das Display selbst stehen als Ein- und Ausgänge bereit, dazu virtuelle Ein- und Ausgänge über
+  HTTP und UDP.
+- **Gleich mit Kachel:** Lichtsteuerung, Raumregelung, Alarm & Co. erscheinen auf Wunsch als Kachel, genau so schön
+  und bedienbar wie die Kacheln des Miniservers.
+- **Läuft und läuft:** Die Logik arbeitet im festen 50-ms-Takt, auch wenn der PC aus ist. Zustände und Zählerstände
+  überstehen jeden Neustart, und das Backup sichert alles mit.
+
+| Lichtsteuerung | Einstellungen per Zahnrad | Simulation |
+|---|---|---|
+| ![Lichtsteuerung](img/plc_light.png) | ![Einstellungsfenster](img/plc_settings.png) | ![Simulation](img/plc_simulation.png) |
+
+[PLC-Anleitung](15-plc.md) · [Alle Bausteine der PLC](16-plc-bausteine.md)
+
 ## Wetter und Kalender – der Tag auf einen Blick
 
 Die Wettervorhersage für Ihren Ort und die Termine der Familie aus Google, Outlook oder iCloud erscheinen direkt am
@@ -99,7 +134,7 @@ wählen Sie direkt am Display, welche Verkehrsmittel erscheinen – nur U-Bahn, 
 |---|---|
 | ![Abfahrten als Kachel](img/blocks/PluginDepartures_full.png) | ![Alle Abfahrten mit Störung](img/blocks/PluginDepartures_window.png) |
 
-[Abfahrten einrichten](08-wetter-kalender.md#abfahrten-wiener-linien)
+[Abfahrten einrichten](08-wetter-kalender.md#abfahrten-wiener-linien-öbb)
 
 ## PV-Prognose – wissen, wann die Sonne liefert
 
@@ -275,6 +310,7 @@ Cloud-Konto.
 | **Displays** | 480 × 480 (quadratisch) und 8 Zoll 1280 × 800 (quer oder hochkant) |
 | **Miniserver** | Loxone Miniserver Gen 1 und Gen 2, lokal oder über Remote Connect |
 | **Bausteine** | über 50 Loxone-Bausteintypen als Kachel – Licht, Beschattung, Klima, Energie, Alarm, Audio, Intercom … ([Liste mit Bildern](13-bausteine.md)) |
+| **Eigene Steuerung (PLC)** | Logik direkt im Display, mit oder ohne Miniserver: rund 170 Bausteine nach dem Vorbild von Loxone, grafischer Editor, Simulation am PC, LiveView mit Eingriffen, Kacheln für die PLC-Bausteine, mehrere Displays ([Anleitung](15-plc.md)) |
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |

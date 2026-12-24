@@ -35,6 +35,13 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 | 12 | [Troubleshooting](12-troubleshooting.md) | Common problems and their solution |
 | 13 | [Supported blocks](13-blocks.md) | Every Loxone block with picture and description |
 
+## Own controller (PLC)
+
+| No. | Guide | What it covers |
+|---|---|---|
+| 15 | [PLC – your own controller inside the display](15-plc.md) | Build logic graphically, simulate, transfer, watch live, tiles, several displays |
+| 16 | [PLC blocks](16-plc-blocks.md) | Every block of the PLC with a short description |
+
 ## Small glossary
 
 | Term | Meaning |
@@ -52,5 +59,10 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 | **IP address** | the address of a device in the network, e.g. 192.168.1.24 |
 | **LAN / Wi-Fi** | network with / without a cable |
 | **Transfer** | send the settings from the config tool to the display |
+| **PLC** | the built-in controller of the display; runs your own logic, even without a Miniserver |
+| **PLC block** | a function of the PLC, e.g. AND, schedule or lighting controller; connected with lines on the drawing area |
+| **Memory flag** | a stored value that the whole logic can read and write |
+| **Simulation** | the logic runs on the PC for testing instead of in the display |
+| **LiveView** | shows the values of the logic that is running in the display |
 
 The pictures show example data. They are recreated with `python -m tools.guide_shots --lang en`.

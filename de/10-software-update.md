@@ -29,3 +29,5 @@ Hinweise:
 - Ist die Version gleich oder älter, fragt das Tool vorher (Neuinstallation bzw. Rückkehr zu einer älteren
   Version).
 - Die installierte Version steht am Display unter Einstellungen → **Info**.
+- Das Update bringt auch die [PLC](15-plc.md) mit. Ihre Logik und die gespeicherten Werte bleiben erhalten; startet die
+  neue PLC nicht, kehrt das Display von selbst zur vorigen zurück.

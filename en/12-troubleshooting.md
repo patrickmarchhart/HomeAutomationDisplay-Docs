@@ -29,5 +29,17 @@
 | The Miniserver gets no Modbus values | Fixed IP of the display, address of the Modbus server in Loxone Config, port 502 – see [Modbus](05-modbus.md) |
 | Something missing in Loxone Config after “Modbus in the Miniserver program” | Load the project **from the Miniserver**, not the old file on the PC |
 
+## PLC
+
+| Problem | Solution |
+|---|---|
+| "Transfer to the display" does not work | The editor names the reason and marks the block, e.g. a receiver without a sender or a loop without feedback. Fix it first, then transfer again. |
+| "The PLC is connected with another config tool" | Another PC has the LiveView open. End it there or wait 30 s. For watching only, use the observer access (menu PLC). |
+| The display shows "PLC does not answer" | With paired displays: is the master switched on and in the network? Otherwise restart the display. |
+| The display shows "PLC overloaded" | The logic takes longer than one cycle. Raise the cycle time in the editor (e.g. 100 ms) or simplify the logic. |
+| A schedule does not switch | The display needs the correct time (internet or time server). Without the time the schedule does not switch. |
+| A PLC tile is missing in the block list | Tick "Show on the display" in the gear window of the block and transfer the logic. |
+| The Miniserver can no longer switch a device | The PLC switches this device, so it is locked for the Miniserver. Remove the output from the logic. |
+
 More technical cases (graphics, logs, installation via SSH) are handled by support or the technical reference for
 developers.

@@ -14,7 +14,8 @@ Backups are made in the **Device management** (button next to the magnifier).
 ![Back up](img/tool_backup_choice.png)
 
 - **Complete backup of the display (recommended):** everything the display needs, including passwords and keys
-  (e.g. paired Nuki locks). The file (`.hdbackup`) is encrypted with a **password of your choice** – without it the
+  (e.g. paired Nuki locks) and the [PLC](15-plc.md): logic, retained values, changed switching times, paired
+  displays and, if you want, the statistics. The file (`.hdbackup`) is encrypted with a **password of your choice** – without it the
   file cannot be opened any more, so keep it safe. Needs a connection to the display.
 - **Only pages and settings:** a JSON file without passwords – good for passing on or as a template for a second
   display. Works without a display, too.

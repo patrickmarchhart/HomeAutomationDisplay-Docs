@@ -28,3 +28,5 @@ Notes:
 - Do not switch the display off during the update.
 - If the version is the same or older, the tool asks first (reinstallation or return to an older version).
 - The installed version is shown on the display under Settings → **Info**.
+- The update also brings the [PLC](15-plc.md). Your logic and the retained values stay; if the new PLC does not
+  start, the display returns to the previous one by itself.

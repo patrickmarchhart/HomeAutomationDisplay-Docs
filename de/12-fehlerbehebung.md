@@ -29,5 +29,17 @@
 | Miniserver bekommt keine Modbus-Werte | Feste IP des Displays, Adresse des Modbus-Servers in Loxone Config, Port 502 – siehe [Modbus](05-modbus.md) |
 | Nach „Modbus im Miniserver-Programm“ fehlt etwas in Loxone Config | Projekt **vom Miniserver** laden, nicht die alte Datei vom PC |
 
+## PLC
+
+| Problem | Lösung |
+|---|---|
+| „Auf das Display übertragen“ geht nicht | Der Editor nennt die Ursache und markiert den Baustein, z. B. einen Empfänger ohne Sender oder eine Schleife ohne Rückkopplung. Erst beheben, dann erneut übertragen. |
+| „Die PLC ist mit einem anderen Config-Tool verbunden“ | Ein anderer PC hat die LiveView offen. Dort beenden oder 30 s warten. Zum reinen Zuschauen den Beobachter-Zugang nutzen (Menü PLC). |
+| Display zeigt „PLC antwortet nicht“ | Bei gekoppelten Displays: Ist der Master eingeschaltet und im Netz? Sonst das Display neu starten. |
+| Display zeigt „PLC überlastet“ | Die Logik braucht länger als ein Zyklus. Im Editor die Zykluszeit erhöhen (z. B. 100 ms) oder die Logik vereinfachen. |
+| Schaltuhr schaltet nicht | Das Display braucht die richtige Uhrzeit (Internet bzw. Zeitserver). Ohne Uhrzeit schaltet die Schaltuhr nicht. |
+| Eine PLC-Kachel fehlt in der Bausteinliste | Im Zahnrad-Fenster des Bausteins „Am Display anzeigen“ ankreuzen und die Logik übertragen. |
+| Der Miniserver kann ein Gerät nicht mehr schalten | Die PLC schaltet dieses Gerät; es ist dann für den Miniserver gesperrt. Den Ausgang in der Logik entfernen. |
+
 Weitere technische Fälle (Grafik, Protokolle, Installation per SSH) klärt der Support bzw. die technische Referenz für
 Entwickler.
