@@ -30,7 +30,7 @@ vorigen auf.
 
 | Nr. | Anleitung | Worum es geht |
 |---|---|---|
-| 9 | [Einstellungen am Display](09-einstellungen-display.md) | WLAN, Helligkeit, Bildschirmschoner, Nachtmodus, Zugang |
+| 9 | [Einstellungen am Display](09-einstellungen-display.md) | WLAN, Helligkeit, Bildschirmschoner, Startseite, Nachtmodus, Zugang |
 | 10 | [Software-Update](10-software-update.md) | Ein Display oder alle auf einmal aktualisieren |
 | 11 | [Sichern und Wiederherstellen](11-sichern-wiederherstellen.md) | Backup, Export, Display tauschen |
 | 12 | [Fehlerbehebung](12-fehlerbehebung.md) | Häufige Probleme und ihre Lösung |

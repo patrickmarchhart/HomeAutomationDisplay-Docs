@@ -29,7 +29,7 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 
 | No. | Guide | What it covers |
 |---|---|---|
-| 9 | [Settings on the display](09-display-settings.md) | Wi-Fi, brightness, screensaver, night mode, access |
+| 9 | [Settings on the display](09-display-settings.md) | Wi-Fi, brightness, screensaver, start page, night mode, access |
 | 10 | [Software update](10-software-update.md) | Update one display or all at once |
 | 11 | [Backup and restore](11-backup-restore.md) | Backup, export, replacing a display |
 | 12 | [Troubleshooting](12-troubleshooting.md) | Common problems and their solution |
