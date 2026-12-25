@@ -215,6 +215,9 @@ exactly where someone is.
 After a time without use that you choose, the display switches to a screensaver with a large, easy-to-read clock
 and date – readable from across the room. One tap and the page is back.
 
+If you like, the display returns to your **start page** by itself after a while – chosen with a longer press on the
+tab ([Start page](09-display-settings.md#start-page)).
+
 | Square | 8 inch |
 |---|---|
 | ![Screensaver](img/display_screensaver.png) | ![Screensaver 8 inch](img/display_screensaver_8inch.png) |

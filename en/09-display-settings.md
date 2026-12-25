@@ -130,6 +130,25 @@ So that nobody (e.g. children) changes the settings: in the config tool tab **Se
 **settings PIN** and transfer it. The display then asks for it before the settings. The PIN cannot be changed on
 the display itself.
 
+## Start page
+
+If you like, the display returns to a **start page** by itself after a time without use – handy when the display
+hangs in the hall and should always show the most important page.
+
+![Start page](img/display_home_page.png)
+
+- Press the **tab** of the page you want a little longer (almost 1 second). If a settings PIN is set, the display
+  asks for it first.
+- Switch on **… as start page**. If the tab is scrolled down at that moment, the display also remembers this
+  position (“from this position”) and scrolls back there when it returns.
+- **Return after** – time without touch from 10 seconds to 60 minutes (default 30 seconds).
+- The start page shows a small house on its tab. To switch off: press the same tab for a moment again and switch
+  the switch off.
+
+When it returns, the display closes open windows of tiles. Alarm, alarm clock and door intercom stay untouched; while
+the settings are open the display does not jump. After a restart it shows the start page at once. In the config
+tool the same is found under **Settings** → *Display*: “Return to the start page”, start page and time.
+
 ## Alarm clock
 
 A Loxone alarm clock block as a tile shows the next wake-up time (or a large clock). The gear opens the wake-up times

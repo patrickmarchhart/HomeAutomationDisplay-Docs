@@ -134,6 +134,26 @@ Damit niemand (z. B. Kinder) die Einstellungen ändert: Im Config-Tool Reiter **
 **Einstellungs-PIN** vergeben und übertragen. Das Display fragt dann vor den Einstellungen danach. Am Display
 selbst kann man die PIN nicht ändern.
 
+## Startseite
+
+Auf Wunsch kehrt das Display nach einer Zeit ohne Bedienung von selbst auf eine **Startseite** zurück – praktisch,
+wenn das Display im Flur hängt und immer die wichtigste Seite zeigen soll.
+
+![Startseite](img/display_home_page.png)
+
+- Den **Tab** der gewünschten Seite etwas länger drücken (knapp 1 Sekunde). Ist eine Einstellungs-PIN vergeben,
+  fragt das Display zuerst danach.
+- **… als Startseite** einschalten. Ist der Tab gerade nach unten gescrollt, merkt sich das Display auch diese
+  Stelle („ab dieser Stelle“) und scrollt beim Zurückkehren wieder dorthin.
+- **Zurück nach** – Zeit ohne Berührung von 10 Sekunden bis 60 Minuten (Voreinstellung 30 Sekunden).
+- Die Startseite trägt am Tab ein kleines Haus. Ausschalten: denselben Tab lange drücken und den Schalter
+  ausschalten.
+
+Beim Zurückkehren schließt das Display offene Fenster von Kacheln. Alarm, Wecker und Türsprechstelle bleiben
+unberührt; sind gerade die Einstellungen offen, springt das Display nicht. Nach einem Neustart zeigt es gleich die
+Startseite. Im Config-Tool steht dasselbe unter **Einstellungen** → *Display*: „Zur Startseite zurückkehren“,
+Startseite und Zeit.
+
 ## Wecker
 
 Ein Loxone-Wecker-Baustein als Kachel zeigt die nächste Weckzeit (oder eine große Uhr). Das Zahnrad öffnet die

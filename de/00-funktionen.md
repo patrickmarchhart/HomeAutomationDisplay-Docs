@@ -217,6 +217,9 @@ Helligkeit: Licht und Heizung reagieren genau dort, wo jemand ist.
 Nach einer einstellbaren Zeit ohne Bedienung wechselt das Display in einen Bildschirmschoner mit großer, gut
 lesbarer Uhr und Datum – auch auf Distanz. Ein Tipp, und die Seite ist wieder da.
 
+Auf Wunsch kehrt das Display nach einer Weile von selbst zu Ihrer **Startseite** zurück – festgelegt mit einem
+längeren Druck auf den Tab ([Startseite](09-einstellungen-display.md#startseite)).
+
 | Quadratisch | 8 Zoll |
 |---|---|
 | ![Bildschirmschoner](img/display_screensaver.png) | ![Bildschirmschoner 8 Zoll](img/display_screensaver_8inch.png) |
