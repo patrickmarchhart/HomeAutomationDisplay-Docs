@@ -14,7 +14,8 @@ Es gibt zwei Arten:
 | Art | Beispiele | Wie das Display sie erreicht |
 |---|---|---|
 | **Shelly BLU** (Batterie) | Tür/Fenster, Bewegung, H&T (Temperatur/Feuchte), Taster, Wall Switch, Distanz, Wetterstation | **Bluetooth** – das Display hört mit, kein Koppeln nötig |
-| **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder) | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
+| **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder), Dimmer und RGBW (Gen3, Plus, Pro), Bulbs | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
+| **Shelly Gen1** (ältere Geräte) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **WLAN** – mit der Shelly-App eingerichtet, das Display findet sie im Netzwerk |
 
 ## Gerät suchen
 
@@ -58,6 +59,20 @@ des Geräts eingeben (falls gesetzt), **OK**.
 
 Die Steckdose liefert u. a. Leistung, Spannung, Strom, Energie und Temperatur; der Ausgang **Relais** schaltet sie
 vom Miniserver aus.
+
+### Ältere Shelly-Geräte (Gen1)
+
+Ältere Shelly-Geräte (erste Generation, z. B. **Dimmer 2**, **Shelly 1PM**, **Plug S**, **RGBW2**, **Duo**) haben
+kein Bluetooth. Sie werden mit der Shelly-App ins WLAN gebracht und erscheinen dann bei **Im WLAN suchen** mit dem
+Zusatz **(Gen1)**, z. B. „Dimmer 2 (Gen1)“. Auswählen, Passwort eingeben, falls am Gerät ein Login gesetzt ist
+(Benutzer ist immer „admin“), **OK**.
+
+- Dimmer, RGBW2 und Bulbs werden wie die neueren Lichtgeräte gesteuert (Helligkeit, Farbe, Farbtemperatur, Dimmzeit).
+  Beim RGBW2 und beim Bulb zählt der Modus, der am Gerät eingestellt ist: Farbe oder Weiß (RGBW2: 4 Weiß-Kanäle).
+- Beim Shelly 2.5 wird der erste Kanal geschaltet.
+- **Das Display ist der Master:** Es kennt den Zustand aus seinen eigenen Befehlen. Schaltet oder dimmt jemand
+  direkt am Gerät (Taster, Shelly-App), sieht das Display das erst beim nächsten Befehl oder spätestens nach einer
+  Minute.
 
 ### Präsenzmelder (Presence Gen4)
 

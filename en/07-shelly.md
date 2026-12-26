@@ -14,7 +14,8 @@ There are two kinds:
 | Kind | Examples | How the display reaches them |
 |---|---|---|
 | **Shelly BLU** (battery) | door/window, motion, H&T (temperature/humidity), button, wall switch, distance, weather station | **Bluetooth** – the display listens, no pairing needed |
-| **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor) | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
+| **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor), dimmers and RGBW (Gen3, Plus, Pro), bulbs | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
+| **Shelly Gen1** (older devices) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **Wi-Fi** – set up with the Shelly app, the display finds them in the network |
 
 ## Search for the device
 
@@ -59,6 +60,20 @@ password of the device (if set), **OK**.
 
 The plug delivers power, voltage, current, energy and temperature among others; the output **Relay** switches it from
 the Miniserver.
+
+### Older Shelly devices (Gen1)
+
+Older Shelly devices (first generation, e.g. **Dimmer 2**, **Shelly 1PM**, **Plug S**, **RGBW2**, **Duo**) have no
+Bluetooth. Bring them into the Wi-Fi with the Shelly app; **Search in the Wi-Fi** then lists them with **(Gen1)**,
+e.g. “Dimmer 2 (Gen1)”. Select, enter the password if a login is set on the device (the user is always “admin”),
+**OK**.
+
+- Dimmers, RGBW2 and bulbs are controlled like the newer light devices (brightness, colour, colour temperature,
+  fading time). For the RGBW2 and the bulb the mode set on the device counts: colour or white (RGBW2: 4 white
+  channels).
+- On the Shelly 2.5 the first channel is switched.
+- **The display is the master:** it knows the state from its own commands. If somebody switches or dims directly at
+  the device (button, Shelly app), the display sees it only with its next command or after one minute at the latest.
 
 ### Presence sensor (Presence Gen4)
 
