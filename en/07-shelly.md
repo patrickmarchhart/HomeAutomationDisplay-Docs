@@ -14,7 +14,7 @@ There are two kinds:
 | Kind | Examples | How the display reaches them |
 |---|---|---|
 | **Shelly BLU** (battery) | door/window, motion, H&T (temperature/humidity), button, wall switch, distance, weather station | **Bluetooth** – the display listens, no pairing needed |
-| **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor), dimmers and RGBW (Gen3, Plus, Pro), bulbs | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
+| **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor), dimmers and RGBW (Gen3, Plus, Pro), bulbs, and any other Gen2/Gen3/Gen4 relay, plug or light device (e.g. Shelly 1PM Gen4, Plug S Gen4) | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
 | **Shelly Gen1** (older devices) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **Wi-Fi** – set up with the Shelly app, the display finds them in the network |
 
 ## Search for the device
@@ -57,6 +57,8 @@ Set up with the Shelly app? Then **Search in the Wi-Fi** – the display finds i
 password of the device (if set), **OK**.
 
 ![Shelly plug](img/tool_shelly_plug.png)
+
+Devices without their own entry (e.g. new Gen4 models) are recognised as Shelly devices from Gen2 on; whether a device switches a relay or controls lights, the display reads from the device itself. With several relays, the first one is switched.
 
 The plug delivers power, voltage, current, energy and temperature among others; the output **Relay** switches it from
 the Miniserver.

@@ -14,7 +14,7 @@ Es gibt zwei Arten:
 | Art | Beispiele | Wie das Display sie erreicht |
 |---|---|---|
 | **Shelly BLU** (Batterie) | Tür/Fenster, Bewegung, H&T (Temperatur/Feuchte), Taster, Wall Switch, Distanz, Wetterstation | **Bluetooth** – das Display hört mit, kein Koppeln nötig |
-| **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder), Dimmer und RGBW (Gen3, Plus, Pro), Bulbs | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
+| **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder), Dimmer und RGBW (Gen3, Plus, Pro), Bulbs sowie alle anderen Relais-, Steckdosen- und Lichtgeräte ab Gen2 (z. B. Shelly 1PM Gen4, Plug S Gen4) | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
 | **Shelly Gen1** (ältere Geräte) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **WLAN** – mit der Shelly-App eingerichtet, das Display findet sie im Netzwerk |
 
 ## Gerät suchen
@@ -59,6 +59,8 @@ des Geräts eingeben (falls gesetzt), **OK**.
 
 Die Steckdose liefert u. a. Leistung, Spannung, Strom, Energie und Temperatur; der Ausgang **Relais** schaltet sie
 vom Miniserver aus.
+
+Geräte ohne eigenen Eintrag (z. B. neue Gen4-Modelle) werden ab Gen2 allgemein als Shelly-Gerät erkannt; ob ein Gerät ein Relais schaltet oder Licht steuert, liest das Display aus dem Gerät selbst. Bei mehreren Relais wird das erste geschaltet.
 
 ### Ältere Shelly-Geräte (Gen1)
 
