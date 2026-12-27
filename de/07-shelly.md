@@ -55,6 +55,11 @@ Drehwinkel):
 Mit der Shelly-App eingerichtet? Dann **Im WLAN suchen** – das Display findet es im Netzwerk. Auswählen, Passwort
 des Geräts eingeben (falls gesetzt), **OK**.
 
+![Im WLAN suchen](img/tool_shelly_wifi_search.png)
+
+*Das sehen Sie jetzt:* jedes gefundene Gerät einmal, mit seinem Namen aus der Shelly-App, dem Modell und der
+Adresse; ältere Geräte mit dem Zusatz **(Gen1)**.
+
 ![Shelly-Steckdose](img/tool_shelly_plug.png)
 
 Die Steckdose liefert u. a. Leistung, Spannung, Strom, Energie und Temperatur; der Ausgang **Relais** schaltet sie
@@ -82,6 +87,8 @@ Zusatz **(Gen1)**, z. B. „Dimmer 2 (Gen1)“. Auswählen, Passwort eingeben, f
 
 Für jedes Lichtgerät (Dimmer, RGB, RGBW, Tunable White, Bulbs; auch Gen1) legt **Modbus-Konfiguration speichern**
 je Kanal zwei Aktoren im Miniserver-Programm an:
+
+![Shelly-Dimmer mit Modbus-IOs](img/tool_shelly_light.png)
 
 | Aktor | Wofür | Anschließen |
 |---|---|---|

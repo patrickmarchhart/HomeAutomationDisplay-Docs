@@ -56,6 +56,11 @@ rotation):
 Set up with the Shelly app? Then **Search in the Wi-Fi** – the display finds it in the network. Select it, enter the
 password of the device (if set), **OK**.
 
+![Search in the Wi-Fi](img/tool_shelly_wifi_search.png)
+
+*What you see now:* every device found once, with its name from the Shelly app, the model and the address;
+older devices with the addition **(Gen1)**.
+
 ![Shelly plug](img/tool_shelly_plug.png)
 
 Devices without their own entry (e.g. new Gen4 models) are recognised as Shelly devices from Gen2 on; whether a
@@ -83,6 +88,8 @@ e.g. “Dimmer 2 (Gen1)”. Select, enter the password if a login is set on the 
 
 For every light device (dimmer, RGB, RGBW, tunable white, bulbs; Gen1 too) **save Modbus configuration** creates
 two actuators per channel in the Miniserver program:
+
+![Shelly dimmer with Modbus IOs](img/tool_shelly_light.png)
 
 | Actuator | Purpose | Connect to |
 |---|---|---|
