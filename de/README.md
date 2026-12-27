@@ -7,6 +7,8 @@ vorigen auf.
 
 **Neu hier?** Zuerst [Was kann das Display?](00-funktionen.md)
 
+Alle Anleitungen in einer Datei: [Handbuch als PDF](../pdf/Handbuch-Home-Automation-Display-DE.pdf)
+
 ## Einrichten
 
 | Nr. | Anleitung | Worum es geht |

@@ -11,5 +11,6 @@ pages. It can also run its own logic, with or without a Miniserver (PLC).
 |---|---|---|
 | **Was kann das Display? / Features** | [Funktionen](de/00-funktionen.md) | [Features](en/00-features.md) |
 | **Alle Anleitungen / All guides** | [Anleitungen](de/README.md) | [Guides](en/README.md) |
+| **Handbuch als PDF / Manual as PDF** | [Handbuch (PDF)](pdf/Handbuch-Home-Automation-Display-DE.pdf) | [Manual (PDF)](pdf/Manual-Home-Automation-Display-EN.pdf) |
 | **Unterstützte Bausteine / Supported blocks** | [Bausteine](de/13-bausteine.md) | [Blocks](en/13-blocks.md) |
 | **Eigene Steuerung / Own controller (PLC)** | [PLC](de/15-plc.md) · [Bausteine](de/16-plc-bausteine.md) | [PLC](en/15-plc.md) · [Blocks](en/16-plc-blocks.md) |
