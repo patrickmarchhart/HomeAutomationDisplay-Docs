@@ -74,6 +74,34 @@ Zusatz **(Gen1)**, z. B. „Dimmer 2 (Gen1)“. Auswählen, Passwort eingeben, f
   direkt am Gerät (Taster, Shelly-App), sieht das Display das erst beim nächsten Befehl oder spätestens nach einer
   Minute.
 
+### Lichtgeräte vom Miniserver steuern
+
+Für jedes Lichtgerät (Dimmer, RGB, RGBW, Tunable White, Bulbs; auch Gen1) legt **Modbus-Konfiguration speichern**
+je Kanal zwei Aktoren im Miniserver-Programm an:
+
+| Aktor | Wofür | Anschließen |
+|---|---|---|
+| **Helligkeit** | einfaches Dimmen 0–100 % | Analogausgang einer Lichtsteuerung oder eines Dimmer-Bausteins. Den Ausgang auf **0–100 %** stellen, sonst kommt nur 0–10 an |
+| **SMART** | Smart-Wert: Helligkeit, Farbe bzw. Farbtemperatur und **Überblendzeit** | über einen **Merker** an den Ausgang `AQ` der Lichtsteuerung (siehe unten) |
+
+Den SMART-Aktor schließen Sie in Loxone Config so an:
+
+1. Einen **Merker** anlegen und als Typ den passenden Smartaktor wählen:
+
+   | Shelly-Gerät | Typ des Merkers |
+   |---|---|
+   | Dimmer (ein Kanal) | **Smartaktor Einzelkanal** |
+   | Tunable White (CCT) | **Smartaktor Tunable White** |
+   | RGBW | **Smartaktor RGBW** |
+   | RGB | **Smartaktor RGBW** (der Weiß-Kanal bleibt ungenutzt) |
+
+2. Den Merker in der Lichtsteuerung als Ausgang verwenden: Ausgang `AQ` der Lichtsteuerung → Merker.
+3. Den Merker mit dem Aktor **SMART** des Shelly-Geräts verbinden und das Programm speichern.
+
+Ohne Merker schickt der Miniserver nur Ein/Aus (0 oder 1). Der SMART-Aktor muss den Datentyp **64-Bit Double**
+haben – das Config-Tool legt ihn so an. Die Überblendzeit kommt aus der Lichtsteuerung (z. B. 1 s beim Schalten,
+0,2 s beim Dimmen) und wird an den Shelly weitergegeben. Die Hinweise stehen auch im Hinweistext des Aktors.
+
 ### Präsenzmelder (Presence Gen4)
 
 Einrichtung wie die Steckdose. Danach legen Sie die **Zonen** (z. B. „Sofa“, „Esstisch“) direkt im Config-Tool

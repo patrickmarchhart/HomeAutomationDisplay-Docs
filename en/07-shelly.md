@@ -75,6 +75,34 @@ e.g. “Dimmer 2 (Gen1)”. Select, enter the password if a login is set on the 
 - **The display is the master:** it knows the state from its own commands. If somebody switches or dims directly at
   the device (button, Shelly app), the display sees it only with its next command or after one minute at the latest.
 
+### Controlling light devices from the Miniserver
+
+For every light device (dimmer, RGB, RGBW, tunable white, bulbs; Gen1 too) **save Modbus configuration** creates
+two actuators per channel in the Miniserver program:
+
+| Actuator | Purpose | Connect to |
+|---|---|---|
+| **Brightness** | simple dimming 0–100 % | analog output of a light controller or dimmer block. Set the output to **0–100 %**, otherwise only 0–10 arrives |
+| **SMART** | smart value: brightness, colour or colour temperature and **fading time** | through a **memory flag** to output `AQ` of the light controller (see below) |
+
+Connect the SMART actuator in Loxone Config like this:
+
+1. Create a **memory flag** and choose the matching smart actuator as its type:
+
+   | Shelly device | Type of the memory flag |
+   |---|---|
+   | Dimmer (one channel) | **Smart actuator single channel** |
+   | Tunable white (CCT) | **Smart actuator tunable white** |
+   | RGBW | **Smart actuator RGBW** |
+   | RGB | **Smart actuator RGBW** (the white channel stays unused) |
+
+2. Use the memory flag as output of the light controller: output `AQ` of the light controller → memory flag.
+3. Connect the memory flag to the **SMART** actuator of the Shelly device and save the program.
+
+Without the memory flag the Miniserver sends only on/off (0 or 1). The SMART actuator needs the data type
+**64-bit double** – the config tool creates it that way. The fading time comes from the light controller (e.g. 1 s
+when switching, 0.2 s when dimming) and is passed on to the Shelly. The hint text of the actuator says the same.
+
 ### Presence sensor (Presence Gen4)
 
 Set up like the plug. Then you define the **zones** (e.g. “Sofa”, “Dining table”) directly in the config tool – you
