@@ -25,6 +25,8 @@
 | Nuki-Kachel „offline“ | Bluetooth-Reichweite; Signalstärke im Fenster **i** prüfen |
 | Shelly BLU zeigt keine Werte | Taste am Gerät drücken; bei verschlüsselten Geräten Schlüssel prüfen – siehe [Shelly](07-shelly.md) |
 | Shelly-Steckdose nicht erreichbar | Feste Adresse prüfen, **Verbindung testen** |
+| Älteres Shelly-Gerät (Gen1) wird nicht gefunden | Zuerst mit der Shelly-App ins WLAN bringen, dann **Im WLAN suchen** – siehe [Shelly](07-shelly.md#ältere-shelly-geräte-gen1) |
+| Shelly-Licht geht nur ein/aus | SMART-Aktor über einen Merker (Smartaktor) anschließen – siehe [Shelly](07-shelly.md#lichtgeräte-vom-miniserver-steuern) |
 | Präsenzmelder erkennt an der falschen Stelle | **Zonen und Sensoreinstellungen …**: Montagehöhe prüfen, **Neigung kalibrieren**, Zonen mit den roten Punkten abgleichen – siehe [Shelly](07-shelly.md#präsenzmelder-presence-gen4) |
 | Miniserver bekommt keine Modbus-Werte | Feste IP des Displays, Adresse des Modbus-Servers in Loxone Config, Port 502 – siehe [Modbus](05-modbus.md) |
 | Nach „Modbus im Miniserver-Programm“ fehlt etwas in Loxone Config | Projekt **vom Miniserver** laden, nicht die alte Datei vom PC |

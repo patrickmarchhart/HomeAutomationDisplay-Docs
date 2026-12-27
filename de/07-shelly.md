@@ -9,11 +9,11 @@ Shelly-Geräte haben **keine eigene Kachel**. Das Display liest und schaltet sie
 Miniserver weiter ([Modbus](05-modbus.md)). In Loxone Config verwenden Sie sie dann wie jeden anderen Eingang oder
 Ausgang.
 
-Es gibt zwei Arten:
+Es gibt drei Arten:
 
 | Art | Beispiele | Wie das Display sie erreicht |
 |---|---|---|
-| **Shelly BLU** (Batterie) | Tür/Fenster, Bewegung, H&T (Temperatur/Feuchte), Taster, Wall Switch, Distanz, Wetterstation | **Bluetooth** – das Display hört mit, kein Koppeln nötig |
+| **Shelly BLU** (Batterie) | Tür/Fenster, Bewegung, H&T (Temperatur/Feuchte), Taster, RC Button 4, Wall Switch 4, Distanz, TRV (Heizkörperthermostat), Wetterstation | **Bluetooth** – das Display hört mit, kein Koppeln nötig |
 | **Shelly WLAN** | Plug M Gen3 (Steckdose mit Messung), Presence Gen4 (Präsenzmelder), Dimmer und RGBW (Gen3, Plus, Pro), Bulbs sowie alle anderen Relais-, Steckdosen- und Lichtgeräte ab Gen2 (z. B. Shelly 1PM Gen4, Plug S Gen4) | **WLAN** – einmal per Bluetooth ins WLAN des Displays gebracht |
 | **Shelly Gen1** (ältere Geräte) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **WLAN** – mit der Shelly-App eingerichtet, das Display findet sie im Netzwerk |
 
@@ -39,7 +39,7 @@ Drehwinkel):
 
 ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png)
 
-## Shelly WLAN (Plug M Gen3, Presence Gen4)
+## Shelly WLAN (Steckdosen, Relais, Dimmer, RGBW, Bulbs, Presence Gen4)
 
 ### Neues Gerät – WLAN einrichten
 
@@ -60,7 +60,9 @@ des Geräts eingeben (falls gesetzt), **OK**.
 Die Steckdose liefert u. a. Leistung, Spannung, Strom, Energie und Temperatur; der Ausgang **Relais** schaltet sie
 vom Miniserver aus.
 
-Geräte ohne eigenen Eintrag (z. B. neue Gen4-Modelle) werden ab Gen2 allgemein als Shelly-Gerät erkannt; ob ein Gerät ein Relais schaltet oder Licht steuert, liest das Display aus dem Gerät selbst. Bei mehreren Relais wird das erste geschaltet.
+Geräte ohne eigenen Eintrag (z. B. neue Gen4-Modelle) werden ab Gen2 allgemein als Shelly-Gerät erkannt; ob ein
+Gerät ein Relais schaltet oder Licht steuert, liest das Display aus dem Gerät selbst. Bei mehreren Relais wird das
+erste geschaltet.
 
 ### Ältere Shelly-Geräte (Gen1)
 
@@ -144,4 +146,7 @@ Im Miniserver kommen die Hauptzone und bis zu 4 weitere Zonen als eigene Anwesen
 | BLU-Gerät erscheint nicht | Taste am Gerät drücken und erneut suchen; näher ans Display |
 | Werte bleiben leer | Verschlüsselt? Schlüssel prüfen. |
 | Steckdose „nicht erreichbar“ | Ist sie im WLAN (LED)? Feste Adresse richtig? Im Fenster **Verbindung testen** |
+| Gen1-Gerät erscheint nicht bei **Im WLAN suchen** | Gen1-Geräte haben kein Bluetooth: zuerst mit der Shelly-App ins WLAN bringen; bei Login am Gerät Benutzer „admin“ und dessen Passwort |
+| Licht geht nur ein/aus, keine Farbe oder Überblendung | SMART-Aktor über einen **Merker** vom passenden Smartaktor-Typ anschließen – siehe [Lichtgeräte](#lichtgeräte-vom-miniserver-steuern) |
+| Helligkeit kommt nur bis 10 % an | Ausgang der Lichtsteuerung auf **0–100 %** stellen |
 | „WLAN einrichten“ schlägt fehl | Das Display muss selbst im **WLAN** sein (nicht nur LAN), sonst kennt es kein WLAN-Passwort |

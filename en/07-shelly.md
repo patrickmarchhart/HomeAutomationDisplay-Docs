@@ -9,11 +9,11 @@ Shelly devices have **no tile of their own**. The display reads and switches the
 Miniserver over **Modbus** ([Modbus](05-modbus.md)). In Loxone Config you then use them like any other input or
 output.
 
-There are two kinds:
+There are three kinds:
 
 | Kind | Examples | How the display reaches them |
 |---|---|---|
-| **Shelly BLU** (battery) | door/window, motion, H&T (temperature/humidity), button, wall switch, distance, weather station | **Bluetooth** – the display listens, no pairing needed |
+| **Shelly BLU** (battery) | door/window, motion, H&T (temperature/humidity), button, RC Button 4, Wall Switch 4, distance, TRV (radiator thermostat), weather station | **Bluetooth** – the display listens, no pairing needed |
 | **Shelly Wi-Fi** | Plug M Gen3 (plug with metering), Presence Gen4 (presence sensor), dimmers and RGBW (Gen3, Plus, Pro), bulbs, and any other Gen2/Gen3/Gen4 relay, plug or light device (e.g. Shelly 1PM Gen4, Plug S Gen4) | **Wi-Fi** – brought into the display's Wi-Fi once over Bluetooth |
 | **Shelly Gen1** (older devices) | Dimmer 1/2, Shelly 1/1PM/1L/2.5, Plug/Plug S, RGBW2, Bulb, Duo, Vintage | **Wi-Fi** – set up with the Shelly app, the display finds them in the network |
 
@@ -40,7 +40,7 @@ rotation):
 
 ![Shelly BLU door/window](img/tool_shelly_sensor.png)
 
-## Shelly Wi-Fi (Plug M Gen3, Presence Gen4)
+## Shelly Wi-Fi (plugs, relays, dimmers, RGBW, bulbs, Presence Gen4)
 
 ### New device – set up Wi-Fi
 
@@ -58,7 +58,9 @@ password of the device (if set), **OK**.
 
 ![Shelly plug](img/tool_shelly_plug.png)
 
-Devices without their own entry (e.g. new Gen4 models) are recognised as Shelly devices from Gen2 on; whether a device switches a relay or controls lights, the display reads from the device itself. With several relays, the first one is switched.
+Devices without their own entry (e.g. new Gen4 models) are recognised as Shelly devices from Gen2 on; whether a
+device switches a relay or controls lights, the display reads from the device itself. With several relays, the first
+one is switched.
 
 The plug delivers power, voltage, current, energy and temperature among others; the output **Relay** switches it from
 the Miniserver.
@@ -144,4 +146,7 @@ In the Miniserver the main zone and up to 4 further zones arrive as their own pr
 | A BLU device does not appear | Press the button of the device and search again; closer to the display |
 | Values stay empty | Encrypted? Check the key. |
 | Plug “not reachable” | Is it in the Wi-Fi (LED)? Fixed address right? **Test connection** in the window |
+| Gen1 device does not appear in **Search in the Wi-Fi** | Gen1 devices have no Bluetooth: bring them into the Wi-Fi with the Shelly app first; with a login on the device, user “admin” and its password |
+| Light only switches on/off, no colour or fading | Connect the SMART actuator through a **memory flag** of the matching smart actuator type – see [light devices](#controlling-light-devices-from-the-miniserver) |
+| Brightness arrives only up to 10 % | Set the output of the light controller to **0–100 %** |
 | “Set up Wi-Fi” fails | The display itself must be in the **Wi-Fi** (not only LAN), otherwise it knows no Wi-Fi password |

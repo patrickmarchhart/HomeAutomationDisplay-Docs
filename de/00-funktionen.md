@@ -183,7 +183,8 @@ Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Progr
 ## Shelly-Sensoren ohne Zusatzhardware
 
 Das Display ist gleichzeitig ein Empfänger für Shelly-Geräte: BLU-Fenster- und Bewegungssensoren, Temperatur,
-Taster, WLAN-Steckdosen mit Strommessung und der Radar-Präsenzmelder. Alles landet als Eingang im Miniserver – so
+Taster, WLAN-Steckdosen und Relais mit Strommessung, Dimmer, RGBW-Geräte und Lampen sowie der
+Radar-Präsenzmelder – ältere Gen1-Geräte ebenso wie Gen2 bis Gen4. Alles landet als Eingang im Miniserver – so
 erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung. Änderungen kommen sofort an.
 
 | Fenster- und Türsensor (Bluetooth) | Steckdose mit Strommessung (WLAN) |
@@ -196,6 +197,7 @@ Der Miniserver liest und schaltet alles über **Modbus TCP** – das Display ist
 |---|---|---|
 | **BLU-Sensoren** (Tür/Fenster, Bewegung, H&T, Taster) | – | Fenster offen, Bewegung, Neigung, Temperatur, Feuchte, Helligkeit, Tastendrücke, Akku, Online |
 | **WLAN-Steckdose / Relais** | Ein/Aus | Schaltzustand, Leistung, Spannung, Strom, Energie, Temperatur, Fehler |
+| **Lichtgeräte** (Dimmer, RGB, RGBW, Tunable White, Bulbs) | Helligkeit 0–100 %, SMART-Wert der Lichtsteuerung (Farbe, Farbtemperatur, Überblendzeit) | Zustand, Helligkeit, Online |
 | **Radar-Präsenzmelder** | – | Anwesenheit gesamt und je Zone, Zahl der Personen, Helligkeitsstufe, Online |
 | **Wetterstation** | – | Temperatur, Feuchte, Luftdruck, Wind, Böen, Windrichtung, Regen, UV, Helligkeit, Taupunkt |
 
@@ -316,7 +318,7 @@ Cloud-Konto.
 | **Eigene Steuerung (PLC)** | Logik direkt im Display, mit oder ohne Miniserver: rund 170 Bausteine nach dem Vorbild von Loxone, grafischer Editor, Simulation am PC, LiveView mit Eingriffen, Kacheln für die PLC-Bausteine, mehrere Displays ([Anleitung](15-plc.md)) |
 | **Gestaltung** | freie Anordnung der Kacheln, beliebig viele Tabs, Seiten länger als der Bildschirm, eigene Symbole, Farben, hell/dunkel |
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
-| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
+| **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen, -Relais, -Dimmer, -RGBW und -Lampen (Gen1 bis Gen4) und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |

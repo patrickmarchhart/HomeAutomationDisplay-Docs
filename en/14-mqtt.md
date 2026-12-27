@@ -34,10 +34,10 @@ Enter address, user and password in the device:
 |---|---|
 | Zigbee2MQTT | `configuration.yaml` → `mqtt: server: mqtt://<IP of the display>:1883`, `user`, `password` |
 | Tasmota | Configuration → Configure MQTT → host, port 1883, user, password |
-| Shelly (Gen2/Gen3) | Settings → MQTT → enable, server `<IP>:1883`, user, password |
+| Shelly (Gen2–Gen4) | Settings → MQTT → enable, server `<IP>:1883`, user, password |
 | ESPHome | `mqtt:` → `broker`, `username`, `password` |
 
-Tip: for Shelly Wi-Fi plugs there is also the own [Shelly plug-in](07-shelly.md) without MQTT.
+Tip: for Shelly Wi-Fi devices (plugs, relays, dimmers, RGBW, Gen1 too) there is also the own [Shelly plug-in](07-shelly.md) without MQTT.
 
 ## 3. Search the broker and pick values
 

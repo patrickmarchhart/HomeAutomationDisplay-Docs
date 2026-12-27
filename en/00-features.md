@@ -182,7 +182,8 @@ config tool can write the inputs and outputs straight into the Miniserver progra
 ## Shelly sensors without extra hardware
 
 The display is also a receiver for Shelly devices: BLU window and motion sensors, temperature, buttons, Wi-Fi plugs
-with power metering and the radar presence sensor. Everything arrives as an input in the Miniserver – an
+and relays with power metering, dimmers, RGBW devices and bulbs, and the radar presence sensor – older Gen1
+devices as well as Gen2 to Gen4. Everything arrives as an input in the Miniserver – an
 inexpensive way to extend your Loxone system without new wiring. Changes arrive immediately.
 
 | Window and door sensor (Bluetooth) | Plug with power metering (Wi-Fi) |
@@ -195,6 +196,7 @@ The Miniserver reads and switches everything over **Modbus TCP** – the display
 |---|---|---|
 | **BLU sensors** (door/window, motion, H&T, button) | – | window open, motion, tilt, temperature, humidity, brightness, button presses, battery, online |
 | **Wi-Fi plug / relay** | on/off | switch state, power, voltage, current, energy, temperature, error |
+| **Light devices** (dimmer, RGB, RGBW, tunable white, bulbs) | brightness 0–100 %, SMART value of the light controller (colour, colour temperature, fading time) | state, brightness, online |
 | **Radar presence sensor** | – | presence overall and per zone, number of people, brightness level, online |
 | **Weather station** | – | temperature, humidity, air pressure, wind, gusts, wind direction, rain, UV, brightness, dew point |
 
@@ -312,7 +314,7 @@ account.
 | **Own controller (PLC)** | logic right in the display, with or without a Miniserver: about 170 blocks modelled on Loxone, graphical editor, simulation on the PC, LiveView with interventions, tiles for the PLC blocks, several displays ([guide](15-plc.md)) |
 | **Design** | free arrangement of tiles, any number of tabs, pages longer than the screen, own icons, colours, light/dark |
 | **On the display** | screensaver with a large clock, night mode, alarm clock, doorbell, Miniserver messages |
-| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs and radar presence sensors (Presence Gen4), Bambu Lab 3D printers, MQTT broker for Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
+| **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs, relays, dimmers, RGBW devices and bulbs (Gen1 to Gen4) and radar presence sensors (Presence Gen4), Bambu Lab 3D printers, MQTT broker for Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien and the ÖBB (unofficial), PV yield forecast for up to 6 roof planes, calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
 | **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
