@@ -12,7 +12,8 @@ unten). Änderungen werden sofort gespeichert; **‹ Zurück** führt wieder zu 
 |---|---|
 | [**WLAN**](#wlan) | Funknetz suchen, verbinden, vergessen, verborgenes Netz |
 | [**Netzwerk**](#netzwerk) | Zustand von WLAN und LAN, IP-Adresse automatisch oder fest |
-| [**Gerät**](#gerät) | Sprache, Farben, Helligkeit, Bildschirmschoner, Nachtmodus, Klingel, Mikrofon |
+| [**Anzeige**](#anzeige) | Helligkeit, Bildschirmschoner, Aussehen, Passworteingabe, Nachtmodus, Sprache |
+| [**Ton**](#ton) | Klingel (Ton, Lautstärke), Mikrofon testen |
 | [**Zeit**](#zeit) | Zeitzone, Sommerzeit, Uhrzeit automatisch oder von Hand |
 | [**Zugang**](#zugang) | Verbindung zum Miniserver, Passwort des Displays |
 | [**Info**](#info) | Version, Seriennummer, Systemwerte, Neustart, Werksreset |
@@ -44,44 +45,65 @@ Für **WLAN** und **LAN** stehen hier Verbindung, IP-Adresse, Gateway (Router), 
 > Achtung: Mit falschen Werten ist das Display danach im Netzwerk nicht mehr erreichbar. Zurückstellen können Sie
 > es immer hier am Display (wieder **Automatisch (DHCP)**). Einfacher ist meist eine feste Adresse im Router.
 
-## Gerät
+## Anzeige
 
-![Gerät, oberer Teil](img/display_settings_device.png)
+![Anzeige, oberer Teil](img/display_settings_display.png)
 
-Dieser Reiter ist lang – nach unten wischen zeigt die weiteren Abschnitte.
+Dieser Reiter ist lang – nach oben wischen zeigt die weiteren Abschnitte.
 
-**Anzeige**
-- **Sprache** – Deutsch oder Englisch; „automatisch“ übernimmt die Sprache des Miniservers.
-- **Farbschema** – Dunkel, Hell oder Pastell.
-- **Kachelfarben** – farbige Kacheln (nach Kategorie) oder grau.
-- **Bedienelemente** – Deckkraft der Knöpfe und Schieber auf den Kacheln (Symbole bleiben sichtbar).
-- **Ausrichtung** – Bild drehen, wenn das Display anders montiert ist.
-- **Passworteingabe (geschützte Bausteine)** – Ziffernblock oder volle Tastatur, wenn ein Baustein ein Passwort
-  verlangt.
+**Helligkeit**
+- **Helligkeit kommt aus** – **Einstellungen**: Sie stellen sie hier mit dem Schieber ein. **Modbus TCP**: der
+  Miniserver gibt sie vor (z. B. abhängig vom Tageslicht), der Schieber ist dann gesperrt.
+- **Helligkeit** – wie hell das Display im Betrieb ist.
 
-**Helligkeit und Bildschirm**
-- **Helligkeit** und **Helligkeit Bildschirmschoner** mit den Schiebern.
-- **Helligkeit kommt aus** – vom Display (Schieber) oder vom Miniserver über **Modbus TCP**.
-- **Bildschirmschoner (große Uhr) nach** – Zeit ohne Berührung bis zur großen Uhr (oder „nie“).
-- **Datum im Bildschirmschoner anzeigen**, **Heutige Termine im Bildschirmschoner zeigen** – ein/aus.
-- **Display aus nach** – nach dieser Zeit wird der Bildschirm ganz dunkel; Berühren weckt ihn.
+**Bildschirmschoner**
+Nach einer Zeit ohne Berührung zeigt das Display gedimmt eine große Uhr; eine Berührung holt die Kacheln zurück.
+- **Helligkeit Bildschirmschoner** – wie hell die Uhr ist.
+- **Bildschirmschoner (große Uhr) nach** – Zeit ohne Berührung, „nie“ schaltet ihn aus.
+- **Datum im Bildschirmschoner anzeigen**, **Heutige Termine im Bildschirmschoner zeigen** – ein/aus (Termine aus
+  dem [Kalender](08-wetter-kalender.md)).
+- **Display aus nach** – danach wird der Bildschirm ganz dunkel; eine Berührung weckt ihn.
 
-![Gerät, unterer Teil](img/display_settings_device2.png)
+**Aussehen**
+- **Farbschema** – **Dunkel** oder **Hell**.
+- **Kachelfarben** – **Pastell** (Kacheln farbig nach Kategorie) oder **Aus (grau)**.
+- **Bedienelemente** – Deckkraft der Knöpfe und Schieber auf den Kacheln; 100 % ist die Voreinstellung, Symbole
+  bleiben immer sichtbar.
+- **Ausrichtung** – Bild um 0°, 90°, 180° oder 270° drehen, wenn das Display anders montiert ist; das Display startet
+  danach neu.
+
+**Passworteingabe (geschützte Bausteine)**
+Verlangt ein Baustein ein Passwort (z. B. ein geschütztes Tor), erscheint **Tastatur** oder **Ziffernblock**. Am
+Ziffernblock wechselt „ABC“ zur Tastatur, falls das Passwort Buchstaben enthält.
+
+![Anzeige, unterer Teil](img/display_settings_display2.png)
 
 **Nachtmodus**
-Im Nachtmodus wird alles dunkel und in einer warmen Farbe gezeichnet – angenehm im Schlafzimmer. Einstellbar sind
-**Farbe**, **Farbhelligkeit** und **Helligkeit im Nachtmodus**; **Vorschau (10 s)** zeigt ihn kurz. Ein- und
-ausgeschaltet wird er vom Miniserver (Modbus, Coil 1 – siehe [Modbus](05-modbus.md)), z. B. abends über eine
-Schaltuhr.
+Im Nachtmodus wird alles dunkel und in einer warmen Farbe gezeichnet – angenehm im Schlafzimmer.
+- **Farbe** – Farbton des Nachtmodus.
+- **Farbhelligkeit** – wie kräftig die Farbe ist (links = dunkler).
+- **Helligkeit im Nachtmodus** – Helligkeit des Bildschirms in der Nacht.
+- **Vorschau (10 s)** – zeigt den Nachtmodus kurz.
+
+Ein- und ausgeschaltet wird er vom Miniserver: Modbus-Ausgang **Nachtmodus**, z. B. mit einer Schaltuhr (siehe
+[Modbus](05-modbus.md)).
+
+**Sprache**
+Steht hier nur zur Information. Eingestellt wird sie im Config-Tool unter **Ansicht → Sprache** – sie gilt für das
+Config-Tool und alle Displays; „automatisch“ übernimmt die Sprache des Miniservers.
+
+## Ton
+
+![Ton](img/display_settings_sound.png)
 
 **Klingel**
-- **Ton** – Klingelton auswählen; eigene Töne (MP3/WAV) laden Sie im Config-Tool unter
-  *Display → Wartung → Wecktöne (eigene MP3/WAV) …* hoch.
-- **Lautstärke** mit dem Schieber, oder **Lautstärke kommt aus** Modbus TCP.
-- **▶ Test** spielt den Ton.
-- Läuten lässt der Miniserver über Modbus (Coil 0).
+Läuten lässt sie der Miniserver: Modbus-Ausgang **Klingel**, ein kurzer Impuls (siehe [Modbus](05-modbus.md)).
+- **Lautstärke kommt aus** – **Einstellungen** (Schieber) oder **Modbus TCP** (der Miniserver gibt sie vor).
+- **Ton** – der Knopf zeigt den gewählten Klingelton; antippen klappt die Liste auf. Einen Ton antippen wählt und
+  spielt ihn, die Liste klappt wieder zu. **▶ Test** spielt den Ton noch einmal.
+- Eigene Töne (MP3/WAV) laden Sie im Config-Tool unter *Display → Wartung → Wecktöne (eigene MP3/WAV) …* hoch.
 
-**Mikrofon** (bei Displays mit Mikrofon, für die Gegensprechanlage)
+**Mikrofon** (bei Displays mit Mikrofon, für das Gegensprechen mit der Loxone Intercom)
 - **Mikrofon testen (5 s)** nimmt kurz auf und zeigt den Pegel, **Aufnahme abspielen** spielt sie ab.
 
 ## Zeit

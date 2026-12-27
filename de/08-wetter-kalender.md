@@ -67,7 +67,7 @@ Der Link ist geheim – wer ihn hat, sieht die Termine. Das Tool zeigt ihn desha
 ![Termine eines Tages](img/display_calendar_day.png)
 
 - Im Bildschirmschoner steht der nächste oder laufende Termin von heute (z. B. „📅 14:00 Zahnarzt“). Abschalten:
-  am Display Einstellungen → **Gerät** → „Heutige Termine im Bildschirmschoner zeigen“.
+  am Display Einstellungen → **Anzeige** → „Heutige Termine im Bildschirmschoner zeigen“.
 
 ### Kalender in der Gebäudeautomation (Regeln)
 

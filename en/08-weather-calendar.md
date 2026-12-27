@@ -66,7 +66,7 @@ The link is a secret – whoever has it sees the dates. The tool therefore shows
 ![Dates of a day](img/display_calendar_day.png)
 
 - The screensaver shows the next or running date of today (e.g. “📅 14:00 Dentist”). Switch off: on the display
-  Settings → **Device** → “Show today's calendar dates in the screensaver”.
+  Settings → **Display** → “Show today's calendar dates in the screensaver”.
 
 ### Calendar in the home automation (rules)
 

@@ -12,7 +12,8 @@ to the tiles.
 |---|---|
 | [**Wi-Fi**](#wi-fi) | Search, connect, forget networks, hidden network |
 | [**Network**](#network) | State of Wi-Fi and LAN, IP address automatic or static |
-| [**Device**](#device) | Language, colours, brightness, screensaver, night mode, bell, microphone |
+| [**Display**](#display) | Brightness, screensaver, appearance, password input, night mode, language |
+| [**Sound**](#sound) | Bell (sound, volume), microphone test |
 | [**Time**](#time) | Time zone, summer time, time automatic or by hand |
 | [**Access**](#access) | Connection to the Miniserver, password of the display |
 | [**Info**](#info) | Version, serial number, system values, reboot, factory reset |
@@ -41,42 +42,63 @@ For **Wi-Fi** and **LAN** you see the connection, IP address, gateway (router), 
 > Caution: with wrong values the display can no longer be reached over the network. You can always change it back
 > here on the display (**Automatic (DHCP)** again). A fixed address in the router is usually simpler.
 
-## Device
+## Display
 
-![Device, upper part](img/display_settings_device.png)
+![Display, upper part](img/display_settings_display.png)
 
 This tab is long – swipe up to see the further sections.
 
-**Display**
-- **Language** – German or English; “automatic” takes the language of the Miniserver.
-- **Colour scheme** – Dark, Light or Pastel.
-- **Tile colours** – coloured tiles (by category) or grey.
-- **Controls** – opacity of buttons and sliders on the tiles (symbols stay visible).
-- **Orientation** – turn the picture when the display is mounted differently.
-- **Password input (protected blocks)** – keypad or full keyboard when a block asks for a password.
+**Brightness**
+- **Brightness comes from** – **Settings**: you set it here with the slider. **Modbus TCP**: the Miniserver sets it
+  (e.g. depending on daylight); the slider is locked then.
+- **Brightness** – how bright the display is in operation.
 
-**Brightness and screen**
-- **Brightness** and **Screensaver brightness** with the sliders.
-- **Brightness comes from** – the display (slider) or the Miniserver over **Modbus TCP**.
-- **Screensaver (large clock) after** – time without touch until the large clock (or “never”).
-- **Show date in the screensaver**, **Show today's calendar dates in the screensaver** – on/off.
-- **Display off after** – after this time the screen goes fully dark; a touch wakes it.
+**Screensaver**
+After a time without touch the display shows a large clock, dimmed; a touch brings back the tiles.
+- **Screensaver brightness** – how bright the clock is.
+- **Screensaver (large clock) after** – time without touch, “never” switches it off.
+- **Show date in the screensaver**, **Show today's calendar dates in the screensaver** – on/off (dates from the
+  [calendar](08-weather-calendar.md)).
+- **Display off after** – then the screen turns completely dark; a touch wakes it.
 
-![Device, lower part](img/display_settings_device2.png)
+**Appearance**
+- **Colour scheme** – **Dark** or **Light**.
+- **Tile colours** – **Pastel** (tiles coloured by category) or **Off (grey)**.
+- **Controls** – opacity of the buttons and sliders on the tiles; 100 % is the default, symbols always stay visible.
+- **Orientation** – turn the picture by 0°, 90°, 180° or 270° when the display is mounted differently; the display
+  restarts afterwards.
+
+**Password input (protected blocks)**
+When a block asks for a password (e.g. a protected gate), the **Keyboard** or the **Keypad** appears. On the keypad
+“ABC” switches to the keyboard if the password contains letters.
+
+![Display, lower part](img/display_settings_display2.png)
 
 **Night mode**
-In night mode everything is drawn dark and in a warm colour – pleasant in the bedroom. You can set **Colour**,
-**Colour brightness** and **Brightness in night mode**; **Preview (10 s)** shows it briefly. It is switched on and
-off by the Miniserver (Modbus, coil 1 – see [Modbus](05-modbus.md)), e.g. by a timer in the evening.
+In night mode everything is drawn dark and in a warm colour – pleasant in the bedroom.
+- **Colour** – tint of the night mode.
+- **Colour brightness** – how strong the colour is (left = darker).
+- **Brightness in night mode** – brightness of the screen at night.
+- **Preview (10 s)** – shows the night mode briefly.
+
+The Miniserver switches it on and off: Modbus output **Night mode**, e.g. with a timer (see [Modbus](05-modbus.md)).
+
+**Language**
+Shown here for information only. It is set in the config tool under **View → Language** – it applies to the config
+tool and all displays; “automatic” takes the language of the Miniserver.
+
+## Sound
+
+![Sound](img/display_settings_sound.png)
 
 **Bell**
-- **Sound** – choose the bell sound; upload own sounds (MP3/WAV) in the config tool under
-  *Display → Maintenance → Alarm sounds (own MP3/WAV) …*.
-- **Volume** with the slider, or **Volume comes from** Modbus TCP.
-- **▶ Test** plays the sound.
-- The Miniserver rings it over Modbus (coil 0).
+The Miniserver rings it: Modbus output **Bell**, a short pulse (see [Modbus](05-modbus.md)).
+- **Volume comes from** – **Settings** (slider) or **Modbus TCP** (the Miniserver sets it).
+- **Sound** – the button shows the chosen bell sound; a tap opens the list. Tapping a sound chooses and plays it,
+  the list closes again. **▶ Test** plays the sound once more.
+- Upload own sounds (MP3/WAV) in the config tool under *Display → Maintenance → Alarm sounds (own MP3/WAV) …*.
 
-**Microphone** (displays with a microphone, for the intercom)
+**Microphone** (displays with a microphone, for talking with the Loxone Intercom)
 - **Test microphone (5 s)** records briefly and shows the level, **Play recording** plays it back.
 
 ## Time
