@@ -178,13 +178,21 @@ Besuch da? Antippen, mit der Handykamera scannen, verbunden – ohne Abtippen de
 
 ![Gäste-WLAN einrichten](img/tool_wifiqr.png)
 
+**Oder ohne Eintippen: WLAN des Displays verwenden.** Mit diesem Häkchen zeigt der Code das WLAN, mit dem das Display
+gerade verbunden ist. Name und Passwort liest das Display bei jedem Antippen neu; nach einer Änderung am Router müssen Sie
+hier nichts nachtragen. Besucher kommen damit in dasselbe Netz wie das Display, meist also auch zum Miniserver. Mit
+**Geschützt** fragt das Display vorher nach dem Passwort.
+
+Das geht nicht, wenn das Display nur am LAN-Kabel hängt oder das WLAN eine Benutzeranmeldung verlangt (Firmen-WLAN). Die
+Kachel zeigt dann den Grund. Tool **und** Display brauchen Version 0.129.0 oder neuer.
+
 Antippen der Kachel zeigt den Code groß, immer schwarz auf weiß. Das Fenster schließt nach einer Minute von selbst.
 Bis zu 4 WLANs sind möglich.
 
 > **Tipp:** Verwenden Sie ein eigenes **Gäste-WLAN** Ihres Routers. Jeder, der vor dem Display steht, kann den Code
 > scannen – und das Passwort weitergeben.
 
-**Wo liegt das Passwort?** Nur am Display. Es steht nicht in der Konfiguration, nicht in einer Sicherung und nicht im
+**Wo liegt das eingegebene Passwort?** Nur am Display. Es steht nicht in der Konfiguration, nicht in einer Sicherung und nicht im
 Protokoll. Nach dem Tausch des Displays zeigt die Kachel deshalb **Passwort fehlt** – dann im Config-Tool die
 Einstellungen des Gäste-WLANs öffnen und es einmal neu eingeben.
 

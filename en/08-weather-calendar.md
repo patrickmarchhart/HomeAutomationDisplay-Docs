@@ -177,13 +177,21 @@ Visitors? Tap, scan with the camera of the phone, connected – without typing t
 
 ![Set up the guest Wi-Fi](img/tool_wifiqr.png)
 
+**Or without typing: use the Wi-Fi of the display.** With this tick the code shows the Wi-Fi the display is connected to
+right now. The display reads name and password anew with every tap; after a change on the router there is nothing to enter
+here. Visitors then join the same network as the display, usually also the one of the Miniserver. With **Protected** the
+display asks for the password first.
+
+This is not possible if the display only has a LAN cable or the Wi-Fi asks for a user login (company Wi-Fi). The tile then
+shows the reason. The tool **and** the display need version 0.129.0 or newer.
+
 Tapping the tile shows the code large, always black on white. The window closes by itself after a minute. Up to 4
 Wi-Fis are possible.
 
 > **Tip:** use a separate **guest Wi-Fi** of your router. Anyone standing in front of the display can scan the code –
 > and pass the password on.
 
-**Where is the password?** Only on the display. It is not in the configuration, not in a backup and not in the log.
+**Where is the entered password?** Only on the display. It is not in the configuration, not in a backup and not in the log.
 After replacing the display the tile therefore shows **Password missing** – open the settings of the guest Wi-Fi in
 the config tool and enter it once more.
 
