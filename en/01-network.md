@@ -27,7 +27,7 @@ Nothing else is needed.
 ## 2b. With Wi-Fi
 
 1. On the start screen tap **Set up network**. The settings open at the tab **Network**.
-2. Swipe up to **Available networks** and tap **Search**. The networks nearby appear with their signal strength.
+2. At the top under **Available networks** tap **Search**. The networks nearby appear with their signal strength.
 3. Tap your Wi-Fi and enter the password with the on-screen keyboard.
 
 ![Wi-Fi networks on the display](img/display_settings_network2.png)
