@@ -6,7 +6,7 @@ Step-by-step guides, also for beginners. Best followed in this order – each st
 
 **New here?** Start with [What can the display do?](00-features.md)
 
-All guides in one file: [manual as PDF](../pdf/Manual-Home-Automation-Display-EN.pdf)
+All guides in one file: [manual as PDF](../../../releases/download/aktuell/Manual-Home-Automation-Display-EN.pdf) · Windows program: [download the config tool](../../../releases/download/aktuell/HomeAutomationDisplayConfig.exe)
 
 ## Setting up
 

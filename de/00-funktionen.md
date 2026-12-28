@@ -284,11 +284,12 @@ Verzögerung.
 ## Ein Programm für alle Displays
 
 Das Config-Tool findet die Displays im Netzwerk von selbst. Mehrere Displays, Updates für alle auf einmal,
-Backup und Wiederherstellung – alles an einem Ort.
+Backup und Wiederherstellung – alles an einem Ort. Neue Versionen findet das Programm selbst und aktualisiert sich auf
+Wunsch mit einem Klick.
 
 ![Geräteverwaltung](img/tool_device_manager.png)
 
-[Geräteverwaltung](02-geraeteverwaltung.md) · [Seiten gestalten](04-seiten-gestalten.md)
+[Geräteverwaltung](02-geraeteverwaltung.md) · [Seiten gestalten](04-seiten-gestalten.md) · [Software-Update](10-software-update.md)
 
 ## Sicherheit – auch bei der Bedienung
 
@@ -321,6 +322,6 @@ Cloud-Konto.
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen, -Relais, -Dimmer, -RGBW und -Lampen (Gen1 bis Gen4) und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
 | **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
-| **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Backup und Wiederherstellung |
+| **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Config-Tool aktualisiert sich selbst, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
 | **Sprachen** | Deutsch und Englisch (automatisch wie der Miniserver) |

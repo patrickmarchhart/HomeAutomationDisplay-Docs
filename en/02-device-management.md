@@ -3,7 +3,8 @@
 [← Overview](README.md) · [Deutsch](../de/02-geraeteverwaltung.md)
 
 **Time:** 10 minutes · **You need:** a Windows PC in the same network as the display,
-`HomeAutomationDisplayConfig.exe` (runs without installation – just double-click it).
+`HomeAutomationDisplayConfig.exe` ([download](../../../releases/download/aktuell/HomeAutomationDisplayConfig.exe); runs without installation – just double-click it).
+Later the tool reports new versions by itself ([Software update](10-software-update.md)).
 
 ## Two terms first
 

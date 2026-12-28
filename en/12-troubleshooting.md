@@ -12,6 +12,10 @@
 | Display: “the Miniserver still blocks the display … min” | Too many failed logins. Correct the login and wait until the block ends. |
 | Tile shows “?” / “not in visualization” | Enable the block for the visualization in Loxone Config and save to the Miniserver. |
 | Old version after an update | Check the version under Settings → **Info**, run the update again ([Software update](10-software-update.md)). |
+| Config tool: “The update server cannot be reached” | Does the PC have internet? A firewall or a company network can block `github.com`. The tool works without the update too. |
+| Config tool: “The tool may not write to its folder” | The file is e.g. in *Program Files*. Move it to a folder of your own (e.g. *Documents*) or load the new version from the [download page](../../../releases/tag/aktuell). |
+| Config tool: “The downloaded file is incomplete or changed” | Nothing was installed. Try again later – a new version may just have been published. |
+| Config tool has no menu **Help** | The version is older than 0.125: download it once by hand ([Software update](10-software-update.md)). |
 | SSH: “Key has changed” | Only confirm if the display was reinstalled. Otherwise another device may be at this IP. |
 | Display not reachable after changing the IP address | On the display Settings → **Network** → **IP settings …** → **Automatic (DHCP)** or correct the values ([Settings](09-display-settings.md#network)). |
 | No Wi-Fi after a reinstallation | On the display “Set up network” → connect the Wi-Fi again. |

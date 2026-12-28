@@ -7,7 +7,7 @@ vorigen auf.
 
 **Neu hier?** Zuerst [Was kann das Display?](00-funktionen.md)
 
-Alle Anleitungen in einer Datei: [Handbuch als PDF](../pdf/Handbuch-Home-Automation-Display-DE.pdf)
+Alle Anleitungen in einer Datei: [Handbuch als PDF](../../../releases/download/aktuell/Handbuch-Home-Automation-Display-DE.pdf) · Windows-Programm: [Config-Tool herunterladen](../../../releases/download/aktuell/HomeAutomationDisplayConfig.exe)
 
 ## Einrichten
 

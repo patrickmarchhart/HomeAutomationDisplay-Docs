@@ -281,11 +281,12 @@ delay.
 ## One program for all displays
 
 The config tool finds the displays on the network by itself. Several displays, updates for all of them at once,
-backup and restore – all in one place.
+backup and restore – all in one place. The program finds new versions by itself and updates itself with one click if you
+want.
 
 ![Device management](img/tool_device_manager.png)
 
-[Device management](02-device-management.md) · [Designing pages](04-designing-pages.md)
+[Device management](02-device-management.md) · [Designing pages](04-designing-pages.md) · [Software update](10-software-update.md)
 
 ## Security – down to every tap
 
@@ -317,6 +318,6 @@ account.
 | **Devices directly on the display** | Nuki Smart Lock and Opener (Bluetooth), Shelly BLU sensors, Shelly Wi-Fi plugs, relays, dimmers, RGBW devices and bulbs (Gen1 to Gen4) and radar presence sensors (Presence Gen4), Bambu Lab 3D printers, MQTT broker for Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Internet services** | weather forecast with pollen warning (Open-Meteo), real-time departures of Wiener Linien and the ÖBB (unofficial), PV yield forecast for up to 6 roof planes, calendar in ICS format, read-only (Google, Outlook, iCloud …) |
 | **Miniserver connection** | Modbus TCP in both directions, changes are sent immediately; the config tool writes the inputs/outputs **into the Miniserver program automatically** |
-| **Management** | find and identify displays on the network, several displays, updates for all at once, backup and restore |
+| **Management** | find and identify displays on the network, several displays, updates for all at once, config tool updates itself, backup and restore |
 | **Security** | visualisation password for alarm & co. via keypad or keyboard, password for access, settings PIN, encrypted and signed updates, firewall |
 | **Languages** | German and English (automatically like the Miniserver) |

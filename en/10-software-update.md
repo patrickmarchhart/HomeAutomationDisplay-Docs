@@ -5,6 +5,26 @@
 The config tool always contains the matching update package for the displays. A new version of the tool therefore
 brings the new display software along.
 
+**Order:** first the config tool, then the displays.
+
+## Update the config tool
+
+![Update of the config tool](img/tool_self_update.png)
+
+When it starts, the tool looks for a new version, at most once a day. If there is one, it shows what is new in
+all versions since the installed one. It is only installed if you agree:
+
+- **Update now**: the tool downloads the new version, checks it, closes and starts again. Your displays, pages and
+  settings stay.
+- **Later**: the tool asks again on one of the next days.
+- **Skip this version**: the tool stays quiet until the version after that.
+
+You can look for yourself at any time with **Help → Search for updates …**. Switch the automatic search off in the same
+menu with **Search for updates at start**. Without internet the tool simply works as usual.
+
+Versions before 0.125 cannot update themselves yet. Load the new version once from the
+[download page](../../../releases/tag/aktuell) and replace the old file with it.
+
 ## Update one display
 
 1. Choose the display at the top and **Connect**.

@@ -12,6 +12,10 @@
 | Display: „der Miniserver sperrt das Display noch … min“ | Zu viele Fehlversuche. Zugangsdaten korrigieren und warten, bis die Sperre endet. |
 | Kachel zeigt „?“ / „nicht in Visualisierung“ | Den Baustein im Loxone Config für die Visualisierung freigeben und in den Miniserver speichern. |
 | Nach einem Update alte Version | Version unter Einstellungen → **Info** prüfen, Update erneut ausführen ([Software-Update](10-software-update.md)). |
+| Config-Tool: „Der Update-Server ist nicht erreichbar“ | Hat der PC Internet? Eine Firewall oder ein Firmennetz kann `github.com` sperren. Das Tool arbeitet auch ohne Update weiter. |
+| Config-Tool: „… darf in seinem Ordner nicht schreiben“ | Die Datei liegt z. B. unter *Programme*. In einen eigenen Ordner verschieben (z. B. *Dokumente*) oder die neue Version von der [Download-Seite](../../../releases/tag/aktuell) laden. |
+| Config-Tool: „Die heruntergeladene Datei ist unvollständig oder verändert“ | Es wurde nichts installiert. Später noch einmal versuchen – vielleicht wurde gerade eine neue Version veröffentlicht. |
+| Config-Tool hat kein Menü **Hilfe** | Die Version ist älter als 0.125: einmal von Hand herunterladen ([Software-Update](10-software-update.md)). |
 | SSH: „Schlüssel hat sich geändert“ | Nur bestätigen, wenn das Display neu aufgesetzt wurde. Sonst ist unter dieser IP vielleicht ein anderes Gerät. |
 | Display nach dem Ändern der IP-Adresse nicht mehr erreichbar | Am Display Einstellungen → **Netzwerk** → **IP-Einstellungen …** → **Automatisch (DHCP)** oder die Werte korrigieren ([Einstellungen](09-einstellungen-display.md#netzwerk)). |
 | Kein WLAN nach einer Neuinstallation | Am Display „Netzwerk einrichten“ → WLAN neu verbinden. |

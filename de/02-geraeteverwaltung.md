@@ -3,7 +3,8 @@
 [← Übersicht](README.md) · [English](../en/02-device-management.md)
 
 **Dauer:** 10 Minuten · **Sie brauchen:** einen Windows-PC im selben Netzwerk wie das Display,
-`HomeAutomationDisplayConfig.exe` (läuft ohne Installation – einfach doppelklicken).
+`HomeAutomationDisplayConfig.exe` ([herunterladen](../../../releases/download/aktuell/HomeAutomationDisplayConfig.exe); läuft ohne Installation – einfach doppelklicken).
+Neue Versionen meldet das Tool später selbst ([Software-Update](10-software-update.md)).
 
 ## Zuerst zwei Begriffe
 

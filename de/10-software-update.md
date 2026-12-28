@@ -5,6 +5,27 @@
 Das Config-Tool enthält immer das passende Update-Paket für die Displays. Eine neue Version des Tools bringt also
 auch die neue Display-Software mit.
 
+**Reihenfolge:** zuerst das Config-Tool, danach die Displays.
+
+## Config-Tool aktualisieren
+
+![Update des Config-Tools](img/tool_self_update.png)
+
+Das Tool sucht beim Start höchstens einmal am Tag nach einer neuen Version. Gibt es eine, zeigt es die
+Neuerungen aller Versionen seit Ihrer installierten an.
+Installiert wird nur, wenn Sie zustimmen:
+
+- **Jetzt aktualisieren**: Das Tool lädt die neue Version herunter, prüft sie, schließt sich und startet neu. Ihre
+  Displays, Seiten und Einstellungen bleiben erhalten.
+- **Später**: Das Tool fragt an einem der nächsten Tage wieder.
+- **Diese Version überspringen**: Das Tool meldet sich erst bei der nächsten Version.
+
+Selbst nachsehen können Sie jederzeit mit **Hilfe → Nach Updates suchen …**. Die automatische Suche schalten Sie im
+selben Menü mit **Beim Start nach Updates suchen** aus. Ohne Internet arbeitet das Tool ganz normal weiter.
+
+Versionen vor 0.125 können sich noch nicht selbst aktualisieren. Laden Sie die neue Version einmal von der
+[Download-Seite](../../../releases/tag/aktuell) und ersetzen Sie damit die alte Datei.
+
 ## Ein Display aktualisieren
 
 1. Display oben auswählen und **Verbinden**.
