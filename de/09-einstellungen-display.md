@@ -203,7 +203,7 @@ Damit beim Abwischen nichts schaltet, lässt sich das Display gegen Berührungen
 **Entsperren:** mit *einem* Finger von ganz oben fast bis ganz nach unten wischen und mit **Entsperren** bestätigen. So
 hebt ein Putztuch die Sperre nicht aus Versehen auf.
 
-Wecker, Türklingel sowie Feuer-, Wasser- und Einbruchalarm erscheinen auch bei gesperrtem Display und lassen sich
+Wecker, Timer, Türklingel sowie Feuer-, Wasser- und Einbruchalarm erscheinen auch bei gesperrtem Display und lassen sich
 bedienen. Nach einem Neustart ist das Display nicht gesperrt. Die Sperre schützt vor versehentlichen Berührungen, nicht vor
 Personen – dafür gibt es die [Einstellungs-PIN](#einstellungs-pin) und das Visualisierungspasswort der Bausteine.
 

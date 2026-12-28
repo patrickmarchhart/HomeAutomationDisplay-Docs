@@ -135,6 +135,17 @@ right on the display which kinds of transport appear – only the U-Bahn, only t
 
 [Set up departures](08-weather-calendar.md#departures-wiener-linien-öbb)
 
+## Timer – the kitchen timer on the wall
+
+One tap with wet hands and the time is running. Your own times such as “Soft-boiled eggs” or “Pasta” start with one tap.
+When the time is up, the display switches on and rings – and if you like, the Miniserver flashes the light, too.
+
+| Tile | Quick choice | Time is up |
+|---|---|---|
+| ![Timer as a tile](img/blocks/PluginTimer_full.png) | ![Timer with quick choice](img/blocks/PluginTimer_window.png) | ![Time is up](img/display_timer_ring.png) |
+
+[Set up a timer](08-weather-calendar.md#timer-kitchen-timer)
+
 ## Guest Wi-Fi – scan instead of typing
 
 Visitors ask for the Wi-Fi? Tap the tile, hold up the phone, done. The password lies only on the display.

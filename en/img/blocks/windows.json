@@ -35,6 +35,7 @@
  "PluginNuki": "info",
  "PluginNukiOpener": "info",
  "PluginPvForecast": "tap",
+ "PluginTimer": "info",
  "PluginWifiQr": "tap",
  "PoolController": "gear",
  "PresenceDetector": "gear",

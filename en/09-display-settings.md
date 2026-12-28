@@ -197,8 +197,8 @@ So that nothing switches while you wipe the screen, the display can be locked ag
 **Unlock:** wipe with *one* finger from the very top almost to the bottom and confirm with **Unlock**. This way a cloth
 does not end the lock by accident.
 
-Alarm clock, door intercom and fire, water and intrusion alarms appear on a locked display too and can be used. After a
-restart the display is not locked. The lock protects against accidental touches, not against people – for that there are
+Alarm clock, timer, door intercom and fire, water and intrusion alarms appear on a locked display too and can be used.
+After a restart the display is not locked. The lock protects against accidental touches, not against people – for that there are
 the [settings PIN](#settings-pin) and the visualization password of the blocks.
 
 ## Alarm clock

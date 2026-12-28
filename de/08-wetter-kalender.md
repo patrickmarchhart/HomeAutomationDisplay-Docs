@@ -191,3 +191,46 @@ Einstellungen des Gäste-WLANs öffnen und es einmal neu eingeben.
 | Kachel | Ganze Seite | QR-Code |
 |---|---|---|
 | <img src="img/blocks/PluginWifiQr.png" alt="Kachel Gäste-WLAN" width="180"> | <img src="img/blocks/PluginWifiQr_full.png" alt="Gäste-WLAN ganze Seite" width="220"> | <img src="img/blocks/PluginWifiQr_window.png" alt="QR-Code des Gäste-WLANs" width="200"> |
+
+## Timer (Eieruhr)
+
+Nudeln, Eier, Tee: Antippen, fertig. Ist die Zeit um, meldet sich das Display – auch wenn es gerade dunkel ist.
+
+1. **Hinzufügen ▾ → Dienste → Timer (Eieruhr) …**
+2. **Zeit beim Antippen** einstellen: Mit dieser Zeit startet ein Tipp auf die Kachel.
+3. Unter **Schnellwahl** eigene Zeiten mit Namen anlegen, z. B. „Eier weich 5:00“ (bis zu 12).
+4. **OK**, die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
+
+![Timer einrichten](img/tool_timer.png)
+
+Für mehrere Timer gleichzeitig fügen Sie einfach mehrere hinzu (bis zu 8), jeder bekommt seine eigene Kachel.
+
+**Bedienen:** Antippen der Kachel startet den Timer, noch einmal hält ihn an, noch einmal setzt ihn fort. Der Knopf
+**i** öffnet das Fenster:
+
+- Minuten und Sekunden mit − und + einstellen und **Start**,
+- während der Timer läuft: **Pausieren**, **Stopp**, **+1 min**, **+5 min**,
+- **Schnellwahl** – ein Tipp startet sofort,
+- **Ton und Lautstärke …** – ein Klang aus der Liste, auch „Kein Ton“. Das gilt nur für diesen Timer und bleibt am
+  Display gespeichert.
+
+**Wenn die Zeit um ist,** geht das Display an, läutet und zeigt groß den Namen, dazu **+1 Minute** und **Stopp**. Das
+klappt auch bei [gesperrtem Display](09-einstellungen-display.md#display-sperren-und-putzen). Nach 3 Minuten hört es von
+selbst auf; die Kachel zeigt dann, wie lange der Timer schon abgelaufen ist. Wecker, Alarme und die Türklingel haben
+Vorrang: Solange sie läuten, schweigt der Timer.
+
+Im Bildschirmschoner steht unter der Uhr der Timer, der als Nächstes abläuft.
+
+| Zeit ist um | Bildschirmschoner |
+|---|---|
+| <img src="img/display_timer_ring.png" alt="Timer abgelaufen" width="260"> | <img src="img/display_timer_saver.png" alt="Timer im Bildschirmschoner" width="260"> |
+
+**Miniserver:** Als [Modbus-Eingänge](05-modbus.md) gibt es „Timer läuft“, „Timer abgelaufen“ (1, solange er läutet) und
+die Restzeit in Sekunden, als Ausgänge Start, Stopp und Pause. So blinkt zum Beispiel das Licht im Garten, wenn die
+Nudeln fertig sind, oder ein Taster startet den Timer.
+
+Ein Update oder Neustart der Display-App unterbricht laufende Timer nicht. Nach einem Stromausfall sind sie gelöscht.
+
+| Kachel | Ganze Seite | Fenster |
+|---|---|---|
+| <img src="img/blocks/PluginTimer.png" alt="Timer-Kachel" width="180"> | <img src="img/blocks/PluginTimer_full.png" alt="Timer ganze Seite" width="220"> | <img src="img/blocks/PluginTimer_window.png" alt="Timer-Fenster" width="200"> |

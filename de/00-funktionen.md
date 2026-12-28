@@ -136,6 +136,17 @@ wählen Sie direkt am Display, welche Verkehrsmittel erscheinen – nur U-Bahn, 
 
 [Abfahrten einrichten](08-wetter-kalender.md#abfahrten-wiener-linien-öbb)
 
+## Timer – die Eieruhr an der Wand
+
+Mit nassen Händen einmal antippen, und die Zeit läuft. Eigene Zeiten wie „Eier weich“ oder „Nudeln“ starten mit einem
+Tipp. Ist die Zeit um, geht das Display an und läutet – und auf Wunsch blinkt über den Miniserver auch das Licht.
+
+| Kachel | Schnellwahl | Zeit ist um |
+|---|---|---|
+| ![Timer als Kachel](img/blocks/PluginTimer_full.png) | ![Timer mit Schnellwahl](img/blocks/PluginTimer_window.png) | ![Zeit ist um](img/display_timer_ring.png) |
+
+[Timer einrichten](08-wetter-kalender.md#timer-eieruhr)
+
 ## Gäste-WLAN – scannen statt abtippen
 
 Besuch fragt nach dem WLAN? Die Kachel antippen, das Handy hinhalten, fertig. Das Passwort liegt nur am Display.

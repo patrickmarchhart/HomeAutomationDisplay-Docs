@@ -190,3 +190,46 @@ the config tool and enter it once more.
 | Tile | Whole page | QR code |
 |---|---|---|
 | <img src="img/blocks/PluginWifiQr.png" alt="Guest Wi-Fi tile" width="180"> | <img src="img/blocks/PluginWifiQr_full.png" alt="Guest Wi-Fi whole page" width="220"> | <img src="img/blocks/PluginWifiQr_window.png" alt="QR code of the guest Wi-Fi" width="200"> |
+
+## Timer (kitchen timer)
+
+Pasta, eggs, tea: tap, done. When the time is up, the display lets you know – even if it is dark at the moment.
+
+1. **Add ▾ → Services → Timer (kitchen timer) …**
+2. Set the **time when tapping**: a tap on the tile starts with this time.
+3. Under **Quick choice** add your own times with a name, e.g. “Soft-boiled eggs 5:00” (up to 12).
+4. **OK**, drag the tile onto a page, **Transfer to display**.
+
+![Set up a timer](img/tool_timer.png)
+
+For several timers at the same time simply add several (up to 8), each gets its own tile.
+
+**Use:** tapping the tile starts the timer, tapping again pauses it, once more continues it. The button **i** opens the
+window:
+
+- set minutes and seconds with − and + and press **Start**,
+- while the timer is running: **Pause**, **Stop**, **+1 min**, **+5 min**,
+- **quick choice** – a tap starts at once,
+- **Sound and volume …** – a sound from the list, also “No sound”. This applies to this timer only and is stored on the
+  display.
+
+**When the time is up,** the display switches on, rings and shows the name large, with **+1 minute** and **Stop**. This
+also works while the [display is locked](09-display-settings.md#locking-and-cleaning-the-display). After 3 minutes it stops
+by itself; the tile then shows how long ago the timer expired. Alarm clock, alarms and the door bell take precedence:
+while they ring, the timer is silent.
+
+The screensaver shows the timer that ends next below the clock.
+
+| Time is up | Screensaver |
+|---|---|
+| <img src="img/display_timer_ring.png" alt="Timer expired" width="260"> | <img src="img/display_timer_saver.png" alt="Timer in the screensaver" width="260"> |
+
+**Miniserver:** as [Modbus inputs](05-modbus.md) there are “Timer running”, “Timer expired” (1 while it rings) and the
+remaining time in seconds, as outputs start, stop and pause. So the light in the garden can flash when the pasta is ready,
+or a push button starts the timer.
+
+An update or restart of the display app does not interrupt running timers. After a power failure they are gone.
+
+| Tile | Whole page | Window |
+|---|---|---|
+| <img src="img/blocks/PluginTimer.png" alt="Timer tile" width="180"> | <img src="img/blocks/PluginTimer_full.png" alt="Timer whole page" width="220"> | <img src="img/blocks/PluginTimer_window.png" alt="Timer window" width="200"> |
