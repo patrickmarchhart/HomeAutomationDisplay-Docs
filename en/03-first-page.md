@@ -24,7 +24,7 @@ Config.
 *What you see now:* after a few seconds the display shows a **green dot** at the top right – it is connected to the
 Miniserver. A red dot or a red note: check the login ([Troubleshooting](12-troubleshooting.md)).
 
-The Miniserver can also be entered right on the display: Settings → **Access** → Miniserver → “Test and save”.
+The Miniserver can also be entered right on the display: Settings → **Access** → Miniserver → **Change …** → “Test and save”.
 
 ## 3. Load the blocks
 

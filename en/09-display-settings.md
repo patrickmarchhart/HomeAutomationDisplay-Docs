@@ -115,20 +115,31 @@ The Miniserver rings it: Modbus output **Bell**, a short pulse (see [Modbus](05-
 
 ![Access](img/display_settings_access.png)
 
+One page with two cards; the input fields only appear when you want to change something.
+
 **Miniserver**
-- **Local network** (address in the home network) or **Remote Connect** (through the Loxone Cloud, enter the serial
-  number of the Miniserver). The display keeps **both** logins: a tap on the other button fills in the stored data,
-  **Test and save** switches without typing the password again.
-- **IP address or name**, **User**, **Password** (empty = unchanged), **HTTPS** if needed.
-- **Test and save** checks the connection; at the top it shows “Connection: connected”.
+- The card shows the state (“connected”), the address – **Local network** with IP or name, or **Remote Connect**
+  with the serial number – and the user.
+
+![Access – change the Miniserver](img/display_settings_access2.png)
+
+- **Change …** opens the form: **Local network** (address in the home network) or **Remote Connect** (through the
+  Loxone Cloud), **IP address or name** or serial number, **HTTPS** if needed, **User**, **Password**
+  (empty = unchanged).
+- **Test and save** checks the connection and saves only if it works; then the form closes and the card shows the
+  new data. **Cancel** discards the input.
+- The display keeps **both** logins: a tap on the other button fills in the stored data.
+- If no Miniserver is set up yet, the form is open right away.
 
 You usually set this up in the config tool ([The first page](03-first-page.md)); here on the display it also works
-without a PC.
+without a PC. With another Miniserver, set up the pages again in the config tool.
 
 **Display password**
-Changes the password of a user of the display (it also applies to SSH login): choose the user, current password, new
-password (at least 6 characters) twice → **Change password**. The config tool asks for this password when connecting,
-and protected blocks (e.g. a protected Nuki lock) ask for it too.
+The config tool connects to the display with this password, and protected blocks (e.g. a protected Nuki lock) ask
+for it. **Change password …** opens the form: current password, new password (at least 8 characters) twice →
+**Change password**.
+
+Without a settings PIN anyone at the display can change these data – you set the PIN in the config tool.
 
 ## Info
 

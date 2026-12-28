@@ -25,7 +25,7 @@ zu Loxone Config.
 Miniserver verbunden. Ein roter Punkt oder ein roter Hinweis: Zugangsdaten prüfen
 ([Fehlerbehebung](12-fehlerbehebung.md)).
 
-Den Miniserver kann man auch direkt am Display eintragen: Einstellungen → **Zugang** → Miniserver → „Testen und
+Den Miniserver kann man auch direkt am Display eintragen: Einstellungen → **Zugang** → Miniserver → **Ändern …** → „Testen und
 speichern“.
 
 ## 3. Bausteine laden

@@ -120,19 +120,31 @@ Läuten lässt sie der Miniserver: Modbus-Ausgang **Klingel**, ein kurzer Impuls
 
 ![Zugang](img/display_settings_access.png)
 
+Eine Seite mit zwei Karten; die Eingabefelder erscheinen erst, wenn Sie etwas ändern möchten.
+
 **Miniserver**
-- **Lokales Netz** (Adresse im Heimnetz) oder **Remote Connect** (über die Loxone Cloud, Seriennummer des
-  Miniservers eintragen). Das Display merkt sich **beide** Zugänge: Ein Tipp auf den anderen Knopf füllt die
-  gespeicherten Daten ein, **Testen und speichern** wechselt ohne erneute Passworteingabe.
-- **IP-Adresse oder Name**, **Benutzer**, **Passwort** (leer = unverändert), **HTTPS** bei Bedarf.
-- **Testen und speichern** prüft die Verbindung; oben steht „Verbindung: verbunden“.
+- Die Karte zeigt den Zustand („verbunden“), die Adresse – **Lokales Netz** mit IP oder Name bzw. **Remote Connect**
+  mit Seriennummer – und den Benutzer.
+
+![Zugang – Miniserver ändern](img/display_settings_access2.png)
+
+- **Ändern …** klappt das Formular auf: **Lokales Netz** (Adresse im Heimnetz) oder **Remote Connect** (über die
+  Loxone Cloud), **IP-Adresse oder Name** bzw. Seriennummer, **HTTPS** bei Bedarf, **Benutzer**, **Passwort**
+  (leer = unverändert).
+- **Testen und speichern** prüft die Verbindung und speichert nur, wenn sie klappt; danach klappt das Formular zu
+  und die Karte zeigt die neuen Daten. **Abbrechen** verwirft die Eingaben.
+- Das Display merkt sich **beide** Zugänge: Ein Tipp auf den anderen Knopf füllt die gespeicherten Daten ein.
+- Ist noch kein Miniserver eingetragen, ist das Formular gleich offen.
 
 Meist richten Sie das im Config-Tool ein ([Die erste Seite](03-erste-seite.md)); hier am Display geht es auch ohne PC.
+Bei einem anderen Miniserver richten Sie die Seiten im Config-Tool neu ein.
 
 **Display-Passwort**
-Ändert das Passwort eines Benutzers des Displays (gilt auch für die SSH-Anmeldung): Benutzer wählen, aktuelles
-Passwort, neues Passwort (mindestens 6 Zeichen) zweimal → **Passwort ändern**. Dieses Passwort fragt auch das
-Config-Tool beim Verbinden ab, und geschützte Bausteine (z. B. ein geschütztes Nuki-Schloss) verlangen es.
+Mit diesem Passwort verbindet sich das Config-Tool mit dem Display, und geschützte Bausteine (z. B. ein geschütztes
+Nuki-Schloss) fragen es ab. **Passwort ändern …** klappt das Formular auf: aktuelles Passwort, neues Passwort
+(mindestens 8 Zeichen) zweimal → **Passwort ändern**.
+
+Ohne Einstellungs-PIN kann jeder am Display diese Daten ändern – die PIN legen Sie im Config-Tool fest.
 
 ## Info
 
