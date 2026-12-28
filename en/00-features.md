@@ -220,6 +220,9 @@ and date – readable from across the room. One tap and the page is back.
 If you like, the display returns to your **start page** by itself after a while – chosen with a longer press on the
 tab ([Start page](09-display-settings.md#start-page)).
 
+For wiping the screen there is the **cleaning mode**: wipe from the top down and the display ignores touches for two
+minutes ([Locking and cleaning the display](09-display-settings.md#locking-and-cleaning-the-display)).
+
 | Square | 8 inch |
 |---|---|
 | ![Screensaver](img/display_screensaver.png) | ![Screensaver 8 inch](img/display_screensaver_8inch.png) |

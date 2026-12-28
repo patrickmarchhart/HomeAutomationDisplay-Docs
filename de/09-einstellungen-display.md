@@ -187,6 +187,26 @@ unberührt; sind gerade die Einstellungen offen, springt das Display nicht. Nach
 Startseite. Im Config-Tool steht dasselbe unter **Einstellungen** → *Display*: „Zur Startseite zurückkehren“,
 Startseite und Zeit.
 
+## Display sperren und putzen
+
+Damit beim Abwischen nichts schaltet, lässt sich das Display gegen Berührungen sperren.
+
+| Von oben nach unten wischen | Gesperrt |
+|---|---|
+| ![Sperren](img/display_lock.png) | ![Putzmodus](img/display_lock_clean.png) |
+
+1. Den Finger ganz oben in der **Statusleiste** ansetzen und nach unten wischen, etwa ein Drittel des Bildschirms.
+2. Auswählen:
+   - **Putzmodus (2 Minuten)** – endet von selbst, die Restzeit steht oben.
+   - **Sperren bis zum Entsperren** – bleibt, bis Sie es aufheben.
+
+**Entsperren:** mit *einem* Finger von ganz oben fast bis ganz nach unten wischen und mit **Entsperren** bestätigen. So
+hebt ein Putztuch die Sperre nicht aus Versehen auf.
+
+Wecker, Türklingel sowie Feuer-, Wasser- und Einbruchalarm erscheinen auch bei gesperrtem Display und lassen sich
+bedienen. Nach einem Neustart ist das Display nicht gesperrt. Die Sperre schützt vor versehentlichen Berührungen, nicht vor
+Personen – dafür gibt es die [Einstellungs-PIN](#einstellungs-pin) und das Visualisierungspasswort der Bausteine.
+
 ## Wecker
 
 Ein Loxone-Wecker-Baustein als Kachel zeigt die nächste Weckzeit (oder eine große Uhr). Das Zahnrad öffnet die

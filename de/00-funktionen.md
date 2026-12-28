@@ -222,6 +222,9 @@ lesbarer Uhr und Datum – auch auf Distanz. Ein Tipp, und die Seite ist wieder 
 Auf Wunsch kehrt das Display nach einer Weile von selbst zu Ihrer **Startseite** zurück – festgelegt mit einem
 längeren Druck auf den Tab ([Startseite](09-einstellungen-display.md#startseite)).
 
+Zum Abwischen gibt es den **Putzmodus**: von oben nach unten wischen, und das Display reagiert zwei Minuten lang nicht auf
+Berührungen ([Display sperren und putzen](09-einstellungen-display.md#display-sperren-und-putzen)).
+
 | Quadratisch | 8 Zoll |
 |---|---|
 | ![Bildschirmschoner](img/display_screensaver.png) | ![Bildschirmschoner 8 Zoll](img/display_screensaver_8inch.png) |

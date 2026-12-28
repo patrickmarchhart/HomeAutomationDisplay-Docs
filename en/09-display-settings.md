@@ -181,6 +181,26 @@ When it returns, the display closes open windows of tiles. Alarm, alarm clock an
 the settings are open the display does not jump. After a restart it shows the start page at once. In the config
 tool the same is found under **Settings** → *Display*: “Return to the start page”, start page and time.
 
+## Locking and cleaning the display
+
+So that nothing switches while you wipe the screen, the display can be locked against touches.
+
+| Wipe from the top down | Locked |
+|---|---|
+| ![Lock](img/display_lock.png) | ![Cleaning mode](img/display_lock_clean.png) |
+
+1. Put your finger on the **status bar** at the very top and wipe down, about a third of the screen.
+2. Choose:
+   - **Cleaning mode (2 minutes)** – ends by itself, the remaining time is shown at the top.
+   - **Lock until unlocked** – stays until you end it.
+
+**Unlock:** wipe with *one* finger from the very top almost to the bottom and confirm with **Unlock**. This way a cloth
+does not end the lock by accident.
+
+Alarm clock, door intercom and fire, water and intrusion alarms appear on a locked display too and can be used. After a
+restart the display is not locked. The lock protects against accidental touches, not against people – for that there are
+the [settings PIN](#settings-pin) and the visualization password of the blocks.
+
 ## Alarm clock
 
 A Loxone alarm clock block as a tile shows the next wake-up time (or a large clock). The gear opens the wake-up times
