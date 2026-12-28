@@ -136,6 +136,16 @@ wählen Sie direkt am Display, welche Verkehrsmittel erscheinen – nur U-Bahn, 
 
 [Abfahrten einrichten](08-wetter-kalender.md#abfahrten-wiener-linien-öbb)
 
+## Gäste-WLAN – scannen statt abtippen
+
+Besuch fragt nach dem WLAN? Die Kachel antippen, das Handy hinhalten, fertig. Das Passwort liegt nur am Display.
+
+| Kachel | QR-Code |
+|---|---|
+| ![Gäste-WLAN als Kachel](img/blocks/PluginWifiQr_full.png) | ![QR-Code des Gäste-WLANs](img/blocks/PluginWifiQr_window.png) |
+
+[Gäste-WLAN einrichten](08-wetter-kalender.md#gäste-wlan-qr-code)
+
 ## PV-Prognose – wissen, wann die Sonne liefert
 
 Wie viel Strom liefert Ihre PV-Anlage heute, morgen und übermorgen? Das Display rechnet es aus der

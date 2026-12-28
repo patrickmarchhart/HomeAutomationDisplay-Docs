@@ -1,8 +1,8 @@
-# 8. Wettervorhersage, Kalender, Abfahrten und PV-Prognose
+# 8. Wetter, Kalender und weitere Dienste
 
 [← Übersicht](README.md) · [English](../en/08-weather-calendar.md)
 
-Dienste holen Daten aus dem Internet – das Display lädt sie selbst, der PC muss nicht laufen. Hinzugefügt werden sie
+Die meisten Dienste holen Daten aus dem Internet – das Display lädt sie selbst, der PC muss nicht laufen. Hinzugefügt werden sie
 im Config-Tool links im Reiter **Plug-ins** über **Hinzufügen ▾**:
 
 ![Menü Hinzufügen](img/tool_add_menu.png)
@@ -164,3 +164,30 @@ der abregelt, sind nicht berücksichtigt.
 | Kachel | Ganze Seite | Prognose |
 |---|---|---|
 | <img src="img/blocks/PluginPvForecast.png" alt="PV-Kachel" width="180"> | <img src="img/blocks/PluginPvForecast_full.png" alt="PV ganze Seite" width="220"> | <img src="img/blocks/PluginPvForecast_window.png" alt="PV Fenster" width="200"> |
+
+## Gäste-WLAN (QR-Code)
+
+Besuch da? Antippen, mit der Handykamera scannen, verbunden – ohne Abtippen des Passworts.
+
+1. **Hinzufügen ▾ → Dienste → Gäste-WLAN (QR-Code) …** (das Config-Tool muss mit dem Display verbunden sein)
+2. **WLAN-Name (SSID)** genau wie am Router eintragen, auch Groß-/Kleinschreibung und Leerzeichen.
+3. **Verschlüsselung** wählen (WPA/WPA2/WPA3 oder offen) und das **Passwort** eingeben.
+4. Wenn nötig: **Verstecktes Netz**, **Passwort auch als Text beim Code anzeigen** (für Laptops ohne Kamera) und
+   **Geschützt** – dann fragt das Display vor dem Anzeigen nach dem Passwort des Display-Benutzers.
+5. **OK**, die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
+
+![Gäste-WLAN einrichten](img/tool_wifiqr.png)
+
+Antippen der Kachel zeigt den Code groß, immer schwarz auf weiß. Das Fenster schließt nach einer Minute von selbst.
+Bis zu 4 WLANs sind möglich.
+
+> **Tipp:** Verwenden Sie ein eigenes **Gäste-WLAN** Ihres Routers. Jeder, der vor dem Display steht, kann den Code
+> scannen – und das Passwort weitergeben.
+
+**Wo liegt das Passwort?** Nur am Display. Es steht nicht in der Konfiguration, nicht in einer Sicherung und nicht im
+Protokoll. Nach dem Tausch des Displays zeigt die Kachel deshalb **Passwort fehlt** – dann im Config-Tool die
+Einstellungen des Gäste-WLANs öffnen und es einmal neu eingeben.
+
+| Kachel | Ganze Seite | QR-Code |
+|---|---|---|
+| <img src="img/blocks/PluginWifiQr.png" alt="Kachel Gäste-WLAN" width="180"> | <img src="img/blocks/PluginWifiQr_full.png" alt="Gäste-WLAN ganze Seite" width="220"> | <img src="img/blocks/PluginWifiQr_window.png" alt="QR-Code des Gäste-WLANs" width="200"> |

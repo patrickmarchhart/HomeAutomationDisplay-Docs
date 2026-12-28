@@ -1,8 +1,8 @@
-# 8. Weather forecast, calendar, departures and PV forecast
+# 8. Weather, calendar and more services
 
 [← Overview](README.md) · [Deutsch](../de/08-wetter-kalender.md)
 
-Services fetch data from the internet – the display loads them itself, the PC does not need to run. They are added
+Most services fetch data from the internet – the display loads them itself, the PC does not need to run. They are added
 in the config tool on the left in the tab **Plug-ins** with **Add ▾**:
 
 ![Add menu](img/tool_add_menu.png)
@@ -163,3 +163,30 @@ taken into account.
 | Tile | Whole page | Forecast |
 |---|---|---|
 | <img src="img/blocks/PluginPvForecast.png" alt="PV tile" width="180"> | <img src="img/blocks/PluginPvForecast_full.png" alt="PV whole page" width="220"> | <img src="img/blocks/PluginPvForecast_window.png" alt="PV window" width="200"> |
+
+## Guest Wi-Fi (QR code)
+
+Visitors? Tap, scan with the camera of the phone, connected – without typing the password.
+
+1. **Add ▾ → Services → Guest Wi-Fi (QR code) …** (the config tool must be connected to the display)
+2. Enter the **Wi-Fi name (SSID)** exactly as on the router, including capital letters and spaces.
+3. Choose the **encryption** (WPA/WPA2/WPA3 or open) and enter the **password**.
+4. If needed: **Hidden network**, **Show the password as text below the code** (for laptops without a camera) and
+   **Protected** – the display then asks for the password of the display user before it shows the code.
+5. **OK**, drag the tile onto a page, **Transfer to display**.
+
+![Set up the guest Wi-Fi](img/tool_wifiqr.png)
+
+Tapping the tile shows the code large, always black on white. The window closes by itself after a minute. Up to 4
+Wi-Fis are possible.
+
+> **Tip:** use a separate **guest Wi-Fi** of your router. Anyone standing in front of the display can scan the code –
+> and pass the password on.
+
+**Where is the password?** Only on the display. It is not in the configuration, not in a backup and not in the log.
+After replacing the display the tile therefore shows **Password missing** – open the settings of the guest Wi-Fi in
+the config tool and enter it once more.
+
+| Tile | Whole page | QR code |
+|---|---|---|
+| <img src="img/blocks/PluginWifiQr.png" alt="Guest Wi-Fi tile" width="180"> | <img src="img/blocks/PluginWifiQr_full.png" alt="Guest Wi-Fi whole page" width="220"> | <img src="img/blocks/PluginWifiQr_window.png" alt="QR code of the guest Wi-Fi" width="200"> |

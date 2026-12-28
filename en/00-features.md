@@ -135,6 +135,16 @@ right on the display which kinds of transport appear – only the U-Bahn, only t
 
 [Set up departures](08-weather-calendar.md#departures-wiener-linien-öbb)
 
+## Guest Wi-Fi – scan instead of typing
+
+Visitors ask for the Wi-Fi? Tap the tile, hold up the phone, done. The password lies only on the display.
+
+| Tile | QR code |
+|---|---|
+| ![Guest Wi-Fi as a tile](img/blocks/PluginWifiQr_full.png) | ![QR code of the guest Wi-Fi](img/blocks/PluginWifiQr_window.png) |
+
+[Set up the guest Wi-Fi](08-weather-calendar.md#guest-wi-fi-qr-code)
+
 ## PV forecast – know when the sun delivers
 
 How much power will your PV system deliver today, tomorrow and the day after? The display computes it from the

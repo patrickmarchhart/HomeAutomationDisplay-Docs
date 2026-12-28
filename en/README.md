@@ -24,7 +24,7 @@ All guides in one file: [manual as PDF](../../../releases/download/aktuell/Manua
 | 5 | [Modbus](05-modbus.md) | Use the display and plug-ins in the Miniserver, transfer them into the Miniserver program automatically |
 | 6 | [Nuki](06-nuki.md) | Pair Smart Lock and Opener over Bluetooth |
 | 7 | [Shelly](07-shelly.md) | BLU sensors, Wi-Fi plugs and relays, dimmers, RGBW, bulbs (Gen1 too), presence sensors |
-| 8 | [Weather forecast, calendar, departures and PV forecast](08-weather-calendar.md) | Set up services, calendar rules for the home automation, departures of Wiener Linien and the ÖBB, PV yield forecast |
+| 8 | [Weather, calendar and more services](08-weather-calendar.md) | Weather forecast, calendar, guest Wi-Fi as a QR code; calendar rules for the home automation, departures of Wiener Linien and the ÖBB, PV yield forecast |
 | 14 | [MQTT – Zigbee, Tasmota & co.](14-mqtt.md) | Display as MQTT broker, topics as inputs and outputs of the Miniserver |
 
 ## Everyday use
