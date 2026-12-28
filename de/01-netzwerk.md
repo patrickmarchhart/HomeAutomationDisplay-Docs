@@ -26,11 +26,11 @@ Mehr ist nicht nötig.
 
 ## 2b. Mit WLAN
 
-1. Auf dem Startbildschirm **Netzwerk einrichten** antippen. Es öffnen sich die Einstellungen, Reiter **WLAN**.
-2. **Suchen** antippen. Die Netze in der Nähe erscheinen mit ihrer Signalstärke.
+1. Auf dem Startbildschirm **Netzwerk einrichten** antippen. Es öffnen sich die Einstellungen, Reiter **Netzwerk**.
+2. Nach oben wischen zu **Verfügbare Netzwerke** und **Suchen** antippen. Die Netze in der Nähe erscheinen mit ihrer Signalstärke.
 3. Ihr WLAN antippen und das Passwort über die Bildschirmtastatur eingeben.
 
-![WLAN-Netze am Display](img/display_settings_wifi.png)
+![WLAN-Netze am Display](img/display_settings_network2.png)
 
 *Das sehen Sie jetzt:* Ihr Netz mit „verbunden“. Mit **‹ Zurück** kommen Sie zum Startbildschirm; dort steht jetzt
 die Adresse.

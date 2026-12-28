@@ -10,32 +10,18 @@ unten). Änderungen werden sofort gespeichert; **‹ Zurück** führt wieder zu 
 
 | Reiter | Inhalt |
 |---|---|
-| [**WLAN**](#wlan) | Funknetz suchen, verbinden, vergessen, verborgenes Netz |
-| [**Netzwerk**](#netzwerk) | Zustand von WLAN und LAN, IP-Adresse automatisch oder fest |
+| [**Netzwerk**](#netzwerk) | Zustand von WLAN und LAN, IP-Adresse automatisch oder fest; WLAN-Netze suchen, verbinden, vergessen, verborgenes Netz |
 | [**Anzeige**](#anzeige) | Helligkeit, Bildschirmschoner, Aussehen, Passworteingabe, Nachtmodus, Sprache |
 | [**Ton**](#ton) | Klingel (Ton, Lautstärke), Mikrofon testen |
 | [**Zeit**](#zeit) | Zeitzone, Sommerzeit, Uhrzeit automatisch oder von Hand |
 | [**Zugang**](#zugang) | Verbindung zum Miniserver, Passwort des Displays |
 | [**Info**](#info) | Version, Seriennummer, Systemwerte, Neustart, Werksreset |
 
-## WLAN
-
-![WLAN](img/display_settings_wifi.png)
-
-- **Suchen** zeigt die Funknetze in der Nähe (Schloss = verschlüsselt, „gespeichert“ = schon einmal verbunden).
-- Netz antippen → Passwort über die Bildschirmtastatur → **Verbinden**. Bei gespeicherten Netzen kann das
-  Passwortfeld leer bleiben.
-- **Vergessen** löscht ein gespeichertes Netz.
-- **Verborgenes Netzwerk hinzufügen …** für Netze, die ihren Namen nicht aussenden: Netzwerkname (SSID) und
-  Passwort eintippen.
-
-Mehr dazu, auch zum LAN-Kabel: [Netzwerk einrichten](01-netzwerk.md).
-
 ## Netzwerk
 
-![Netzwerk](img/display_settings_network.png)
+![Netzwerk: Zustand](img/display_settings_network.png)
 
-Für **WLAN** und **LAN** stehen hier Verbindung, IP-Adresse, Gateway (Router), DNS und MAC-Adresse.
+**Zustand:** Für **WLAN** und **LAN** stehen oben Verbindung, IP-Adresse, Gateway (Router), DNS und MAC-Adresse.
 **IP-Einstellungen …** öffnet die Adresseinstellung:
 
 - **Automatisch (DHCP)** – der Router vergibt die Adresse (Standard).
@@ -44,6 +30,19 @@ Für **WLAN** und **LAN** stehen hier Verbindung, IP-Adresse, Gateway (Router), 
 
 > Achtung: Mit falschen Werten ist das Display danach im Netzwerk nicht mehr erreichbar. Zurückstellen können Sie
 > es immer hier am Display (wieder **Automatisch (DHCP)**). Einfacher ist meist eine feste Adresse im Router.
+
+![Netzwerk: WLAN-Netze](img/display_settings_network2.png)
+
+**Verfügbare Netzwerke** (nach oben wischen):
+- **Suchen** zeigt die Funknetze in der Nähe mit Signalstärke („gesichert“ = mit Passwort, „verbunden“ = aktuelles
+  Netz).
+- Netz antippen → Passwort über die Bildschirmtastatur → **Verbinden**. Bei gespeicherten Netzen kann das
+  Passwortfeld leer bleiben.
+- **Vergessen** (im selben Fenster) löscht ein gespeichertes Netz.
+- **Verborgenes Netzwerk hinzufügen …** für Netze, die ihren Namen nicht aussenden: Netzwerkname (SSID) und
+  Passwort eintippen.
+
+Mehr dazu, auch zum LAN-Kabel: [Netzwerk einrichten](01-netzwerk.md).
 
 ## Anzeige
 

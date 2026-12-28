@@ -10,37 +10,36 @@ to the tiles.
 
 | Tab | Content |
 |---|---|
-| [**Wi-Fi**](#wi-fi) | Search, connect, forget networks, hidden network |
-| [**Network**](#network) | State of Wi-Fi and LAN, IP address automatic or static |
+| [**Network**](#network) | State of Wi-Fi and LAN, IP address automatic or static; search, connect, forget Wi-Fi networks, hidden network |
 | [**Display**](#display) | Brightness, screensaver, appearance, password input, night mode, language |
 | [**Sound**](#sound) | Bell (sound, volume), microphone test |
 | [**Time**](#time) | Time zone, summer time, time automatic or by hand |
 | [**Access**](#access) | Connection to the Miniserver, password of the display |
 | [**Info**](#info) | Version, serial number, system values, reboot, factory reset |
 
-## Wi-Fi
-
-![Wi-Fi](img/display_settings_wifi.png)
-
-- **Search** lists the networks nearby (lock = secured, “saved” = connected before).
-- Tap a network → password with the on-screen keyboard → **Connect**. For saved networks the password may stay empty.
-- **Forget** deletes a saved network.
-- **Add hidden network …** for networks that do not broadcast their name: type the network name (SSID) and password.
-
-More, also about the LAN cable: [Network setup](01-network.md).
-
 ## Network
 
-![Network](img/display_settings_network.png)
+![Network: state](img/display_settings_network.png)
 
-For **Wi-Fi** and **LAN** you see the connection, IP address, gateway (router), DNS and MAC address.
-**IP settings …** opens the address settings:
+**State:** for **Wi-Fi** and **LAN** you see the connection, IP address, gateway (router), DNS and MAC address at the
+top. **IP settings …** opens the address settings:
 
 - **Automatic (DHCP)** – the router assigns the address (default).
 - **Static** – fixed address: IP address with prefix (e.g. `192.168.1.50/24`), gateway and DNS servers, **Save**.
 
 > Caution: with wrong values the display can no longer be reached over the network. You can always change it back
 > here on the display (**Automatic (DHCP)** again). A fixed address in the router is usually simpler.
+
+![Network: Wi-Fi networks](img/display_settings_network2.png)
+
+**Available networks** (swipe up):
+- **Search** lists the networks nearby with their signal strength (“secured” = with password, “connected” = current
+  network).
+- Tap a network → password with the on-screen keyboard → **Connect**. For saved networks the password may stay empty.
+- **Forget** (in the same window) deletes a saved network.
+- **Add hidden network …** for networks that do not broadcast their name: type the network name (SSID) and password.
+
+More, also about the LAN cable: [Network setup](01-network.md).
 
 ## Display
 

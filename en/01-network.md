@@ -26,11 +26,11 @@ Nothing else is needed.
 
 ## 2b. With Wi-Fi
 
-1. On the start screen tap **Set up network**. The settings open at the tab **Wi-Fi**.
-2. Tap **Search**. The networks nearby appear with their signal strength.
+1. On the start screen tap **Set up network**. The settings open at the tab **Network**.
+2. Swipe up to **Available networks** and tap **Search**. The networks nearby appear with their signal strength.
 3. Tap your Wi-Fi and enter the password with the on-screen keyboard.
 
-![Wi-Fi networks on the display](img/display_settings_wifi.png)
+![Wi-Fi networks on the display](img/display_settings_network2.png)
 
 *What you see now:* your network with “connected”. **‹ Back** returns to the start screen; it now shows the
 address.
