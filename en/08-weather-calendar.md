@@ -241,3 +241,38 @@ An update or restart of the display app does not interrupt running timers. After
 | Tile | Whole page | Window |
 |---|---|---|
 | <img src="img/blocks/PluginTimer.png" alt="Timer tile" width="180"> | <img src="img/blocks/PluginTimer_full.png" alt="Timer whole page" width="220"> | <img src="img/blocks/PluginTimer_window.png" alt="Timer window" width="200"> |
+
+## Notification
+
+The Miniserver sends a text, and the display shows it large in full screen – for example “The washing machine is
+done” or “The mail is here”. If you like, it plays a sound first and reads the text aloud.
+
+> **Only with network intercommunication.** Modbus cannot carry texts. You switch the connection to the Miniserver as
+> described under [Network intercommunication](05-modbus.md#network-intercommunication).
+
+1. **Add ▾ → Notification …**
+2. Enter a **Name**, e.g. “Laundry”. It is shown at the top of the full screen.
+3. Choose the **Display duration**: this is how long the message stays (10 s to 30 min, default 1 min). With “Until
+   OK” it stays until someone taps **OK**.
+4. Choose the **Sound** and the **Volume**, also “No sound”.
+5. For speech output tick **Read the text aloud** and choose a **Voice**. The first time, click **Set up speech
+   output**: the display downloads Piper (about 210 MB) and the voice (20–70 MB) from the internet. This takes a few
+   minutes. After that the speech output works without internet.
+6. **Test** plays the sound and the speech on the display.
+7. **OK**, then **Transfer into Miniserver program**.
+
+![Setting up a notification](img/tool_notify.png)
+
+**In the Miniserver** the peer “Notification” gets two outputs:
+
+- **Message** (text): set the text, for example with a status block. An empty text closes the message.
+- **Volume** (0–100 %): sets the volume, e.g. quieter at night. At 0 the setting of the config tool applies.
+
+**On the display** the screen switches on, the sound plays, then the speech follows. The message disappears with **OK**,
+after the display duration or with an empty text. The Miniserver repeats its outputs every minute. So the same text does
+not appear again once it has been acknowledged. Only a different text, or an empty text in between, counts as a new
+message. Alarm clock, alarms, door bell and timer take precedence.
+
+<img src="img/display_notify.png" alt="Notification in full screen" width="420">
+
+For several purposes add several notifications (up to 8), each with its own sound.

@@ -131,6 +131,10 @@ Gut zu wissen:
   den Ausgang `AQ` der Lichtsteuerung direkt damit – ein Merker ist hier nicht nötig.
 - Der Miniserver schickt geänderte Werte sofort und wiederholt sie jede Minute. Das Display meldet sich alle paar
   Minuten; der Online-Status jeder Gegenstelle zeigt, ob es erreichbar ist.
+- Die Datenmenge ist gering: Ein Paket hat unter 100 Byte. Ein Display mit rund 15 Geräten (darunter eine
+  Wetterstation) kam in einer Messung auf etwa 0,5 Pakete pro Sekunde, also rund 4 MB am Tag in beide Richtungen.
+  Den größten Teil machen sich ständig ändernde Werte wie Wind und Helligkeit und die minütliche Wiederholung des
+  Miniservers aus. Die Wiederholung lässt sich in Loxone Config pro Ausgang ändern.
 
 ## Alternative: Vorlage von Hand importieren
 

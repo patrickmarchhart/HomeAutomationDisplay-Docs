@@ -130,6 +130,10 @@ Good to know:
   `AQ` of the light controller directly – no memory flag needed here.
 - The Miniserver sends changed values at once and repeats them every minute. The display reports every few minutes;
   the online state of each peer shows whether it is reachable.
+- The amount of data is small: a packet has less than 100 bytes. A display with about 15 devices (among them a weather
+  station) came to about 0.5 packets per second in a measurement, roughly 4 MB a day in both directions. Most of it
+  are constantly changing values such as wind and brightness and the repetition of the Miniserver every minute. The
+  repetition can be changed per output in Loxone Config.
 
 ## Alternative: import a template by hand
 

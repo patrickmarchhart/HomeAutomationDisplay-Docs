@@ -147,6 +147,16 @@ Tipp. Ist die Zeit um, geht das Display an und läutet – und auf Wunsch blinkt
 
 [Timer einrichten](08-wetter-kalender.md#timer-eieruhr)
 
+## Benachrichtigung – der Miniserver meldet sich
+
+„Die Waschmaschine ist fertig“: Der Miniserver schickt einen Text, das Display zeigt ihn im Vollbild, spielt einen Ton
+und liest ihn auf Wunsch vor – mit einer Stimme, die offline am Display spricht. OK tippen oder die eingestellte Zeit
+abwarten, und die Meldung ist weg. Nur mit Netzwerk-Interkommunikation.
+
+<img src="img/display_notify.png" alt="Benachrichtigung im Vollbild" width="420">
+
+[Benachrichtigung einrichten](08-wetter-kalender.md#benachrichtigung)
+
 ## Gäste-WLAN – scannen statt abtippen
 
 Besuch fragt nach dem WLAN? Die Kachel antippen, das Handy hinhalten, fertig. Das Passwort liegt nur am Display.

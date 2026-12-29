@@ -242,3 +242,39 @@ Ein Update oder Neustart der Display-App unterbricht laufende Timer nicht. Nach 
 | Kachel | Ganze Seite | Fenster |
 |---|---|---|
 | <img src="img/blocks/PluginTimer.png" alt="Timer-Kachel" width="180"> | <img src="img/blocks/PluginTimer_full.png" alt="Timer ganze Seite" width="220"> | <img src="img/blocks/PluginTimer_window.png" alt="Timer-Fenster" width="200"> |
+
+## Benachrichtigung
+
+Der Miniserver schickt einen Text, und das Display zeigt ihn groß im Vollbild – zum Beispiel „Die Waschmaschine ist
+fertig“ oder „Die Post ist da“. Auf Wunsch spielt es vorher einen Ton und liest den Text vor.
+
+> **Nur mit Netzwerk-Interkommunikation.** Modbus kann keine Texte übertragen. Die Verbindung zum Miniserver stellen Sie
+> um, wie unter [Netzwerk-Interkommunikation](05-modbus.md#netzwerk-interkommunikation) beschrieben.
+
+1. **Hinzufügen ▾ → Benachrichtigung …**
+2. **Name** vergeben, z. B. „Waschküche“. Er steht oben im Vollbild.
+3. **Anzeigedauer** wählen: So lange bleibt die Meldung stehen (10 s bis 30 min, Voreinstellung 1 min). Mit „Bis OK“
+   bleibt sie, bis jemand **OK** tippt.
+4. **Ton** und **Lautstärke** wählen, auch „Kein Ton“.
+5. Für die Sprachausgabe **Text vorlesen** anhaken und eine **Stimme** wählen. Beim ersten Mal **Sprachausgabe
+   einrichten** klicken: Das Display lädt Piper (etwa 210 MB) und die Stimme (20–70 MB) aus dem Internet. Das dauert
+   einige Minuten. Danach funktioniert die Sprachausgabe ohne Internet.
+6. **Testen** spielt Ton und Sprache am Display ab.
+7. **OK**, dann **In Miniserver-Programm übertragen**.
+
+![Benachrichtigung einrichten](img/tool_notify.png)
+
+**Im Miniserver** bekommt die Gegenstelle „Benachrichtigung“ zwei Ausgänge:
+
+- **Meldung** (Text): Den Text zum Beispiel mit einem Status-Baustein setzen. Ein leerer Text schließt die Meldung.
+- **Lautstärke** (0–100 %): Gibt die Lautstärke vor, etwa leiser in der Nacht. Bei 0 gilt die Einstellung im
+  Config-Tool.
+
+**Am Display** geht das Bild an, der Ton spielt, danach kommt die Sprache. Die Meldung verschwindet mit **OK**, nach der
+Anzeigedauer oder mit einem leeren Text. Der Miniserver wiederholt seine Ausgänge jede Minute. Derselbe Text erscheint
+deshalb nicht noch einmal, sobald er bestätigt ist. Erst ein anderer Text, oder ein leerer Text dazwischen, gilt als neue
+Meldung. Wecker, Alarme, Türklingel und Timer haben Vorrang.
+
+<img src="img/display_notify.png" alt="Benachrichtigung im Vollbild" width="420">
+
+Für mehrere Zwecke fügen Sie mehrere Benachrichtigungen hinzu (bis zu 8), jede mit eigenem Ton.

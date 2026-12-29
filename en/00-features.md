@@ -146,6 +146,16 @@ When the time is up, the display switches on and rings – and if you like, the 
 
 [Set up a timer](08-weather-calendar.md#timer-kitchen-timer)
 
+## Notification – the Miniserver speaks up
+
+“The washing machine is done”: the Miniserver sends a text, the display shows it in full screen, plays a sound and, if
+you like, reads it aloud – with a voice that speaks offline on the display. Tap OK or wait for the set time, and the
+message is gone. Only with network intercommunication.
+
+<img src="img/display_notify.png" alt="Notification in full screen" width="420">
+
+[Set up a notification](08-weather-calendar.md#notification)
+
 ## Guest Wi-Fi – scan instead of typing
 
 Visitors ask for the Wi-Fi? Tap the tile, hold up the phone, done. The password lies only on the display.
