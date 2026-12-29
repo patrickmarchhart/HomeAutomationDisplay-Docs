@@ -13,7 +13,7 @@ plug-ins. No extra server (e.g. Mosquitto) is needed.
 
 ## 1. Read the broker login
 
-Config tool → connect to the display → **Add ▾ → Devices → MQTT device (Zigbee2MQTT, Tasmota …)**. At the top of the
+Config tool → connect to the display → tab **Devices** → **Add ▾ → MQTT device (Zigbee2MQTT, Tasmota …)**. At the top of the
 window is the **broker of the display**:
 
 | Field | Meaning |

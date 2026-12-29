@@ -9,7 +9,7 @@ in the config tool on the left in the tab **Plug-ins** with **Add ▾**:
 
 ## Weather forecast
 
-1. **Add ▾ → Services → Weather forecast …**
+1. **Add ▾ → Weather forecast …**
 2. Search for the place (e.g. “Graz”), choose it from the list, **OK**.
 3. Drag the new tile from the plug-in list onto a page, **Transfer to display**.
 
@@ -51,7 +51,7 @@ The link is a secret – whoever has it sees the dates. The tool therefore shows
 
 ![Calendar setup](img/tool_calendar.png)
 
-1. **Add ▾ → Services → Calendar …**
+1. **Add ▾ → Calendar …**
 2. Enter a name, **Add link**, choose name and colour, paste the link. Up to 6 links.
 3. **Check** loads the selected link once from the PC and shows how many dates were found.
 4. **OK**, drag the tile onto a page, **Transfer to display**.
@@ -87,7 +87,7 @@ are listed on the right of the window. After the transfer to the display, **Modb
 
 The next metro trains, trams, buses and trains at your station – in real time, right next to the front door.
 
-1. **Add ▾ → Services → Departures (Wiener Linien, ÖBB) …**
+1. **Add ▾ → Departures (Wiener Linien, ÖBB) …**
 2. Choose the source – **Wiener Linien** or **ÖBB (unofficial)** –, search for the station (e.g. "Stephansplatz" or
    "Wien Hbf"), **Add station**. Up to 3 stations per tile, also mixed.
 3. **Load lines** and tick the lines/directions you care about (none ticked = all).
@@ -126,7 +126,7 @@ program.
 How much power will your PV system deliver today and tomorrow? The display computes it itself from the irradiance
 forecast of Open-Meteo – no inverter connection, no account.
 
-1. **Add ▾ → Services → PV forecast …**
+1. **Add ▾ → PV forecast …**
 2. Search for the place (e.g. “Graz”) and choose it from the list.
 3. Under **Roof planes** enter every plane – up to 6, e.g. for an east-west roof:
    - **Power (kWp)** of the modules on this plane,
@@ -168,7 +168,7 @@ taken into account.
 
 Visitors? Tap, scan with the camera of the phone, connected – without typing the password.
 
-1. **Add ▾ → Services → Guest Wi-Fi (QR code) …** (the config tool must be connected to the display)
+1. **Add ▾ → Guest Wi-Fi (QR code) …** (the config tool must be connected to the display)
 2. Enter the **Wi-Fi name (SSID)** exactly as on the router, including capital letters and spaces.
 3. Choose the **encryption** (WPA/WPA2/WPA3 or open) and enter the **password**.
 4. If needed: **Hidden network**, **Show the password as text below the code** (for laptops without a camera) and
@@ -203,7 +203,7 @@ the config tool and enter it once more.
 
 Pasta, eggs, tea: tap, done. When the time is up, the display lets you know – even if it is dark at the moment.
 
-1. **Add ▾ → Services → Timer (kitchen timer) …**
+1. **Add ▾ → Timer (kitchen timer) …**
 2. Set the **time when tapping**: a tap on the tile starts with this time.
 3. Under **Quick choice** add your own times with a name, e.g. “Soft-boiled eggs 5:00” (up to 12).
 4. **OK**, drag the tile onto a page, **Transfer to display**.

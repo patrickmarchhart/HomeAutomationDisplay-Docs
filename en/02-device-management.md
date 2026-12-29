@@ -32,7 +32,7 @@ Click the **magnifier**. The window *Search displays* lists every display in the
 | Column | Meaning |
 |---|---|
 | Name | name of the display (“Display” on a new one) |
-| Host name / serial number | unique identification – also shown on the display under Settings → Info |
+| Host name / serial number | unique identification (serial number in MAC notation) – also shown on the display under Settings → Info |
 | IP address | address in the network |
 | Version | installed software |
 | Miniserver | which Miniserver it is connected to |
@@ -79,6 +79,7 @@ The symbol next to the magnifier (or menu *Display → Device management …*) o
 | Column | Meaning |
 |---|---|
 | Name, address | **double-click** to change them (a new address ends an open connection) |
+| Serial number | ID of the display in MAC notation (e.g. 00:00:4E:FF:12:34); its last 4 characters are the display ID of the [intercommunication](05-modbus.md#network-intercommunication) |
 | Status | ● online / ○ offline; **bold** = connected right now; a turning circle and the bar below show that it is still being checked |
 | Version | installed software; **red** = older than the version in the tool → [Software update](10-software-update.md) |
 | Login | whether a password is stored |

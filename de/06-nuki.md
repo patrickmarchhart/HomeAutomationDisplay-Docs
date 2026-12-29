@@ -10,8 +10,8 @@ Bridge oder die Nuki-App funktionieren weiter. Bis zu **4 Schlösser** pro Displ
 
 ## 1. Schloss suchen
 
-1. Im Config-Tool links den Reiter **Plug-ins** öffnen.
-2. **Hinzufügen ▾ → Geräte → Nuki Schloss / Opener …**
+1. Im Config-Tool links den Reiter **Geräte** öffnen.
+2. **Hinzufügen ▾ → Nuki Schloss / Opener …**
 3. **Suchen** klicken. Das *Display* sucht jetzt mit seinem Bluetooth (ca. 12 Sekunden).
 
 ## 2. Kopplungsmodus und Koppeln

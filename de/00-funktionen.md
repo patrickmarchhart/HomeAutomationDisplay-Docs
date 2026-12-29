@@ -185,7 +185,7 @@ Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Disp
 aufsperren, Tür öffnen, Akkustand sehen. Und weil der Zustand auch im Miniserver ankommt, kann z. B. „Haus
 verlassen“ automatisch prüfen, ob abgesperrt ist.
 
-Auch der **Miniserver steuert Schloss und Opener über Modbus TCP** – das Display ist dabei die Brücke:
+Auch der **Miniserver steuert Schloss und Opener über Interkommunikation oder Modbus TCP** – das Display ist dabei die Brücke:
 
 | | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
 |---|---|---|
@@ -212,13 +212,13 @@ erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung. Änderungen komme
 |---|---|
 | ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png) | ![Shelly-Steckdose](img/tool_shelly_plug.png) |
 
-Der Miniserver liest und schaltet alles über **Modbus TCP** – das Display ist die Brücke:
+Der Miniserver liest und schaltet alles über die **Netzwerk-Interkommunikation** oder **Modbus TCP** – das Display ist die Brücke:
 
 | Gerät | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
 |---|---|---|
-| **BLU-Sensoren** (Tür/Fenster, Bewegung, H&T, Taster) | – | Fenster offen, Bewegung, Neigung, Temperatur, Feuchte, Helligkeit, Tastendrücke, Akku, Online |
+| **BLU-Sensoren** (Tür/Fenster, Bewegung, H&T, Taster) | – | Fensterkontakt, Bewegung, Neigung, Temperatur, Feuchte, Helligkeit, Tastendrücke, Akku, Online |
 | **WLAN-Steckdose / Relais** | Ein/Aus | Schaltzustand, Leistung, Spannung, Strom, Energie, Temperatur, Fehler |
-| **Lichtgeräte** (Dimmer, RGB, RGBW, Tunable White, Bulbs) | Helligkeit 0–100 %, SMART-Wert der Lichtsteuerung (Farbe, Farbtemperatur, Überblendzeit) | Zustand, Helligkeit, Online |
+| **Lichtgeräte** (Dimmer, RGB, RGBW, Tunable White, Bulbs) | Dimmer Aktor 0–100 %, SMART Aktor der Lichtsteuerung (Farbe, Farbtemperatur, Überblendzeit) | Zustand, Helligkeit, Online |
 | **Radar-Präsenzmelder** | – | Anwesenheit gesamt und je Zone, Zahl der Personen, Helligkeitsstufe, Online |
 | **Wetterstation** | – | Temperatur, Feuchte, Luftdruck, Wind, Böen, Windrichtung, Regen, UV, Helligkeit, Taupunkt |
 
@@ -294,8 +294,10 @@ Geräte: Batterie schwach, Gerät offline. So bemerken Sie Probleme, bevor sie s
 ## Verbindet sich nahtlos mit dem Miniserver
 
 Alles, was das Display weiß und kann – Nuki, Shelly, Kalender, Wetter, Helligkeit, Nachtmodus – steht dem Miniserver
-über **Modbus TCP** zur Verfügung, in beide Richtungen. Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch
-**automatisch in Ihr Miniserver-Programm** ein. Kein Abtippen von Adressen.
+über die **Loxone Netzwerk-Interkommunikation** oder **Modbus TCP** zur Verfügung, in beide Richtungen. Bei der
+Interkommunikation ist jedes Gerät eine eigene Gegenstelle mit dem Namen „Gerät - Raum“ – Shelly-Lichter sogar als
+echte Smartaktoren. Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch **automatisch in Ihr Miniserver-Programm**
+ein und hält Namen, Räume und Kategorien dort aktuell. Kein Abtippen von Adressen.
 
 Ändert sich ein Wert – ein Fenster geht auf, das Nuki sperrt, ein Termin beginnt –, schickt das Display ihn **sofort
 und direkt** an den Miniserver, ohne auf die nächste Abfrage zu warten. So reagiert Ihre Loxone-Programmierung ohne
@@ -303,7 +305,7 @@ Verzögerung.
 
 ![Modbus-Übersicht](img/tool_modbus_overview.png)
 
-[Modbus und Miniserver](05-modbus.md)
+[Modbus, Interkommunikation und Miniserver](05-modbus.md)
 
 ## Ein Programm für alle Displays
 
@@ -345,7 +347,7 @@ Cloud-Konto.
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen, -Relais, -Dimmer, -RGBW und -Lampen (Gen1 bis Gen4) und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
-| **Miniserver-Anbindung** | Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
+| **Miniserver-Anbindung** | Netzwerk-Interkommunikation oder Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Config-Tool aktualisiert sich selbst, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
 | **Sprachen** | Deutsch und Englisch (automatisch wie der Miniserver) |

@@ -14,7 +14,7 @@ anderen Plug-ins. Ein eigener Server (z. B. Mosquitto) ist nicht nötig.
 
 ## 1. Broker-Zugang ablesen
 
-Config-Tool → mit dem Display verbinden → **Hinzufügen ▾ → Geräte → MQTT-Gerät (Zigbee2MQTT, Tasmota …)**. Oben
+Config-Tool → mit dem Display verbinden → Reiter **Geräte** → **Hinzufügen ▾ → MQTT-Gerät (Zigbee2MQTT, Tasmota …)**. Oben
 im Fenster steht der **Broker des Displays**:
 
 | Feld | Bedeutung |

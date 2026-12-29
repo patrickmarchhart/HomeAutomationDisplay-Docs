@@ -10,8 +10,8 @@ existing bridge or the Nuki app keep working. Up to **4 locks** per display.
 
 ## 1. Search for the lock
 
-1. In the config tool open the tab **Plug-ins** on the left.
-2. **Add ▾ → Devices → Nuki lock / opener …**
+1. In the config tool open the tab **Devices** on the left.
+2. **Add ▾ → Nuki lock / opener …**
 3. Click **Search**. The *display* now searches with its Bluetooth (about 12 seconds).
 
 ## 2. Pairing mode and pairing

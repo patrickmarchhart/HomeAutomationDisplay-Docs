@@ -19,7 +19,7 @@ Es gibt drei Arten:
 
 ## Gerät suchen
 
-1. Reiter **Plug-ins** → **Hinzufügen ▾ → Geräte → Shelly Gerät …**
+1. Reiter **Geräte** → **Hinzufügen ▾ → Shelly Gerät …**
 2. **Bluetooth-Suche starten**.
 3. **Taste am Gerät drücken**, damit es sendet (BLU-Geräte senden sonst nur selten). Es erscheint in der Liste.
 
@@ -34,7 +34,7 @@ Es gibt drei Arten:
    Shelly-BLE-Debug-App, wenn Sie die Verschlüsselung dort einschalten.
 3. **OK** – fertig. Kein Koppeln, die Batterie wird nicht zusätzlich belastet.
 
-Doppelklick auf das Gerät zeigt die Einstellungen mit den Modbus-Werten (z. B. Fenster offen, Batterie, Helligkeit,
+Doppelklick auf das Gerät zeigt die Einstellungen mit den Miniserver-IOs (z. B. Fensterkontakt, Batterie, Helligkeit,
 Drehwinkel):
 
 ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png)
@@ -92,8 +92,8 @@ je Kanal zwei Aktoren im Miniserver-Programm an:
 
 | Aktor | Wofür | Anschließen |
 |---|---|---|
-| **Helligkeit** | einfaches Dimmen 0–100 % | Analogausgang einer Lichtsteuerung oder eines Dimmer-Bausteins. Den Ausgang auf **0–100 %** stellen, sonst kommt nur 0–10 an |
-| **SMART** | Smart-Wert: Helligkeit, Farbe bzw. Farbtemperatur und **Überblendzeit** | über einen **Merker** an den Ausgang `AQ` der Lichtsteuerung (siehe unten) |
+| **Dimmer Aktor** | einfaches Dimmen 0–100 % | Analogausgang einer Lichtsteuerung oder eines Dimmer-Bausteins. Den Ausgang auf **0–100 %** stellen, sonst kommt nur 0–10 an |
+| **SMART Aktor** | Smart-Wert: Helligkeit, Farbe bzw. Farbtemperatur und **Überblendzeit** | über einen **Merker** an den Ausgang `AQ` der Lichtsteuerung (siehe unten) |
 
 Den SMART-Aktor schließen Sie in Loxone Config so an:
 
@@ -107,11 +107,14 @@ Den SMART-Aktor schließen Sie in Loxone Config so an:
    | RGB | **Smartaktor RGBW** (der Weiß-Kanal bleibt ungenutzt) |
 
 2. Den Merker in der Lichtsteuerung als Ausgang verwenden: Ausgang `AQ` der Lichtsteuerung → Merker.
-3. Den Merker mit dem Aktor **SMART** des Shelly-Geräts verbinden und das Programm speichern.
+3. Den Merker mit dem **SMART Aktor** des Shelly-Geräts verbinden und das Programm speichern.
 
 Ohne Merker schickt der Miniserver nur Ein/Aus (0 oder 1). Der SMART-Aktor muss den Datentyp **64-Bit Double**
 haben – das Config-Tool legt ihn so an. Die Überblendzeit kommt aus der Lichtsteuerung (z. B. 1 s beim Schalten,
 0,2 s beim Dimmen) und wird an den Shelly weitergegeben. Die Hinweise stehen auch im Hinweistext des Aktors.
+
+Bei der **Netzwerk-Interkommunikation** ist der SMART Aktor ein echter Smartaktor-Ausgang der Gegenstelle: den
+Ausgang `AQ` der Lichtsteuerung direkt verbinden, ohne Merker ([Interkommunikation](05-modbus.md#netzwerk-interkommunikation)).
 
 ### Präsenzmelder (Presence Gen4)
 

@@ -19,7 +19,7 @@ There are three kinds:
 
 ## Search for the device
 
-1. Tab **Plug-ins** → **Add ▾ → Devices → Shelly device …**
+1. Tab **Devices** → **Add ▾ → Shelly device …**
 2. **Start Bluetooth search**.
 3. **Press the button of the device** so that it sends (BLU devices send only rarely otherwise). It appears in the
    list.
@@ -35,7 +35,7 @@ There are three kinds:
    when you switch on the encryption there.
 3. **OK** – done. No pairing, no extra load on the battery.
 
-Double-clicking the device shows its settings with the Modbus values (e.g. window open, battery, illuminance,
+Double-clicking the device shows its settings with the Miniserver IOs (e.g. window contact, battery, illuminance,
 rotation):
 
 ![Shelly BLU door/window](img/tool_shelly_sensor.png)
@@ -93,8 +93,8 @@ two actuators per channel in the Miniserver program:
 
 | Actuator | Purpose | Connect to |
 |---|---|---|
-| **Brightness** | simple dimming 0–100 % | analog output of a light controller or dimmer block. Set the output to **0–100 %**, otherwise only 0–10 arrives |
-| **SMART** | smart value: brightness, colour or colour temperature and **fading time** | through a **memory flag** to output `AQ` of the light controller (see below) |
+| **Dimmer actuator** | simple dimming 0–100 % | analog output of a light controller or dimmer block. Set the output to **0–100 %**, otherwise only 0–10 arrives |
+| **SMART actuator** | smart value: brightness, colour or colour temperature and **fading time** | through a **memory flag** to output `AQ` of the light controller (see below) |
 
 Connect the SMART actuator in Loxone Config like this:
 
@@ -108,11 +108,14 @@ Connect the SMART actuator in Loxone Config like this:
    | RGB | **Smart actuator RGBW** (the white channel stays unused) |
 
 2. Use the memory flag as output of the light controller: output `AQ` of the light controller → memory flag.
-3. Connect the memory flag to the **SMART** actuator of the Shelly device and save the program.
+3. Connect the memory flag to the **SMART actuator** of the Shelly device and save the program.
 
 Without the memory flag the Miniserver sends only on/off (0 or 1). The SMART actuator needs the data type
 **64-bit double** – the config tool creates it that way. The fading time comes from the light controller (e.g. 1 s
 when switching, 0.2 s when dimming) and is passed on to the Shelly. The hint text of the actuator says the same.
+
+With **network intercommunication** the SMART actuator is a real smart actuator output of the peer: connect output
+`AQ` of the light controller directly, without a memory flag ([intercommunication](05-modbus.md#network-intercommunication)).
 
 ### Presence sensor (Presence Gen4)
 

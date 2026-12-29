@@ -9,7 +9,7 @@ im Config-Tool links im Reiter **Plug-ins** über **Hinzufügen ▾**:
 
 ## Wettervorhersage
 
-1. **Hinzufügen ▾ → Dienste → Wettervorhersage …**
+1. **Hinzufügen ▾ → Wettervorhersage …**
 2. Ort suchen (z. B. „Graz“) und aus der Liste wählen, **OK**.
 3. Die neue Kachel aus der Plug-in-Liste auf eine Seite ziehen, **Auf Display übertragen**.
 
@@ -51,7 +51,7 @@ Der Link ist geheim – wer ihn hat, sieht die Termine. Das Tool zeigt ihn desha
 
 ![Kalender einrichten](img/tool_calendar.png)
 
-1. **Hinzufügen ▾ → Dienste → Kalender …**
+1. **Hinzufügen ▾ → Kalender …**
 2. Namen eingeben, **Link hinzufügen**, Name und Farbe wählen, den Link einfügen. Bis zu 6 Links.
 3. **Prüfen** lädt den markierten Link einmal vom PC und zeigt, wie viele Termine gefunden wurden.
 4. **OK**, die Kachel auf eine Seite ziehen, **Auf Display übertragen**.
@@ -88,7 +88,7 @@ Rechts im Fenster stehen die Modbus-IOs. Nach dem Übertragen ans Display schrei
 
 Die nächsten U-Bahnen, Straßenbahnen, Busse und Züge Ihrer Station – in Echtzeit, direkt neben der Haustür.
 
-1. **Hinzufügen ▾ → Dienste → Abfahrten (Wiener Linien, ÖBB) …**
+1. **Hinzufügen ▾ → Abfahrten (Wiener Linien, ÖBB) …**
 2. Quelle wählen – **Wiener Linien** oder **ÖBB (inoffiziell)** –, Station suchen (z. B. „Stephansplatz“ oder
    „Wien Hbf“), **Station hinzufügen**. Bis zu 3 Stationen pro Kachel, auch gemischt.
 3. **Linien laden** und die Linien/Richtungen anhaken, die Sie interessieren (nichts angehakt = alle).
@@ -127,7 +127,7 @@ Miniserver-Programm.
 Wie viel Strom liefert Ihre PV-Anlage heute und morgen? Das Display rechnet es aus der Strahlungsprognose von
 Open-Meteo selbst aus – ohne Wechselrichter-Anbindung, ohne Konto.
 
-1. **Hinzufügen ▾ → Dienste → PV-Prognose …**
+1. **Hinzufügen ▾ → PV-Prognose …**
 2. Ort suchen (z. B. „Graz“) und aus der Liste wählen.
 3. Unter **Dachflächen** jede Fläche eintragen – bis zu 6, z. B. bei einem Ost-West-Dach:
    - **Leistung (kWp)** der Module auf dieser Fläche,
@@ -169,7 +169,7 @@ der abregelt, sind nicht berücksichtigt.
 
 Besuch da? Antippen, mit der Handykamera scannen, verbunden – ohne Abtippen des Passworts.
 
-1. **Hinzufügen ▾ → Dienste → Gäste-WLAN (QR-Code) …** (das Config-Tool muss mit dem Display verbunden sein)
+1. **Hinzufügen ▾ → Gäste-WLAN (QR-Code) …** (das Config-Tool muss mit dem Display verbunden sein)
 2. **WLAN-Name (SSID)** genau wie am Router eintragen, auch Groß-/Kleinschreibung und Leerzeichen.
 3. **Verschlüsselung** wählen (WPA/WPA2/WPA3 oder offen) und das **Passwort** eingeben.
 4. Wenn nötig: **Verstecktes Netz**, **Passwort auch als Text beim Code anzeigen** (für Laptops ohne Kamera) und
@@ -204,7 +204,7 @@ Einstellungen des Gäste-WLANs öffnen und es einmal neu eingeben.
 
 Nudeln, Eier, Tee: Antippen, fertig. Ist die Zeit um, meldet sich das Display – auch wenn es gerade dunkel ist.
 
-1. **Hinzufügen ▾ → Dienste → Timer (Eieruhr) …**
+1. **Hinzufügen ▾ → Timer (Eieruhr) …**
 2. **Zeit beim Antippen** einstellen: Mit dieser Zeit startet ein Tipp auf die Kachel.
 3. Unter **Schnellwahl** eigene Zeiten mit Namen anlegen, z. B. „Eier weich 5:00“ (bis zu 12).
 4. **OK**, die Kachel auf eine Seite ziehen, **Auf Display übertragen**.

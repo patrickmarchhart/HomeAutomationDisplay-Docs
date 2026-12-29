@@ -22,7 +22,7 @@ Alle Anleitungen in einer Datei: [Handbuch als PDF](../../../releases/download/a
 
 | Nr. | Anleitung | Worum es geht |
 |---|---|---|
-| 5 | [Modbus](05-modbus.md) | Display und Plug-ins im Miniserver nutzen, automatisch ins Miniserver-Programm übertragen |
+| 5 | [Modbus und Interkommunikation](05-modbus.md) | Display und Geräte im Miniserver nutzen, automatisch ins Miniserver-Programm übertragen |
 | 6 | [Nuki](06-nuki.md) | Smart Lock und Opener über Bluetooth koppeln |
 | 7 | [Shelly](07-shelly.md) | BLU-Sensoren, WLAN-Steckdosen und -Relais, Dimmer, RGBW, Lampen (auch Gen1), Präsenzmelder |
 | 8 | [Wetter, Kalender und weitere Dienste](08-wetter-kalender.md) | Wettervorhersage, Kalender, Gäste-WLAN als QR-Code, Timer; Kalender-Regeln für die Gebäudeautomation, Abfahrten der Wiener Linien und der ÖBB, PV-Ertragsprognose |
@@ -58,7 +58,8 @@ Alle Anleitungen in einer Datei: [Handbuch als PDF](../../../releases/download/a
 | **Kachel** | die Fläche am Display, die einen Baustein zeigt und bedient |
 | **Tab** | eine Seite am Display; man wischt zwischen den Tabs |
 | **Plug-in** | ein Gerät oder Dienst, mit dem das Display selbst spricht (Nuki, Shelly, Wetter, Kalender) |
-| **Modbus** | die Sprache, mit der Miniserver und Display Werte austauschen |
+| **Modbus** | eine Sprache, mit der Miniserver und Display Werte austauschen (der Miniserver fragt ab) |
+| **Netzwerk-Interkommunikation** | die zweite Sprache: Miniserver und Display schicken sich Werte gegenseitig zu; jedes Gerät ist eine **Gegenstelle** |
 | **IP-Adresse** | die Adresse eines Geräts im Netzwerk, z. B. 192.168.1.24 |
 | **LAN / WLAN** | Netzwerk mit Kabel / ohne Kabel |
 | **Übertragen** | die Einstellungen aus dem Config-Tool ans Display schicken |
