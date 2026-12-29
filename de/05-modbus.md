@@ -78,7 +78,7 @@ Modbus-Server, bei der Interkommunikation als Gegenstellen. Sie müssen nichts v
    - „Neuer Modbus Server … mit 14 IOs“ (beim ersten Mal)
    - „IOs zum bestehenden Modbus Server hinzufügen“, „nicht mehr verwendete IOs entfernen“
    - „IOs anpassen“: Name, Raum und Kategorie, die Sie im Config-Tool geändert haben, werden nachgezogen – auch
-     zurück auf „nicht zugeordnet“.
+     zurück auf „nicht zugeordnet“. Bei der Interkommunikation auch der Typ (z. B. Analog → Smartaktor).
    - IOs, deren Haken Sie entfernt haben, werden gelöscht. IOs, die im Programm schon **verbunden** sind, werden
      **nie** gelöscht – das Tool nennt sie, Sie entfernen sie bei Bedarf selbst in Loxone Config.
 6. Name und **Adresse** des Modbus-Servers prüfen: DNS-Name oder IP des Displays und Port 502.

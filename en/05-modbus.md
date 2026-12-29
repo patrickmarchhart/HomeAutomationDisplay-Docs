@@ -77,7 +77,7 @@ Modbus server, with intercommunication as peers. You do not have to create anyth
    - “New Modbus server … with 14 IOs” (the first time)
    - “Add IOs to the existing Modbus server”, “Remove IOs that are no longer used”
    - “Adjust IOs”: name, room and category you changed in the config tool are taken over – also back to “not
-     assigned”.
+     assigned”. With intercommunication also the type (e.g. analog → smart actuator).
    - IOs you unticked are deleted. IOs already **connected** in the program are **never** deleted – the tool lists
      them, remove them yourself in Loxone Config if needed.
 6. Check name and **address** of the Modbus server: DNS name or IP of the display and port 502.
