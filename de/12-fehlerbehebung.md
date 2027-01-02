@@ -45,6 +45,7 @@
 | Display zeigt „PLC überlastet“ | Die Logik braucht länger als ein Zyklus. Im Editor die Zykluszeit erhöhen (z. B. 100 ms) oder die Logik vereinfachen. |
 | Schaltuhr schaltet nicht | Das Display braucht die richtige Uhrzeit (Internet bzw. Zeitserver). Ohne Uhrzeit schaltet die Schaltuhr nicht. |
 | Eine PLC-Kachel fehlt in der Bausteinliste | Im Zahnrad-Fenster des Bausteins „Am Display anzeigen“ ankreuzen und die Logik übertragen. |
+| Werte kommen nicht an oder die Verschlüsselung klappt nicht | Im Tool *Display → Wartung → Diagnose (Logs)* den Reiter **Interkommunikation** öffnen und **Start** drücken. Der Monitor zeigt jedes Paket mit Inhalt und bei verworfenen Paketen den Grund (z. B. „Kennwort passt nicht“, falscher Seed). Für Bluetooth-Geräte und Modbus gibt es eigene Monitore. Mit **Speichern …** als JSON sichern, mit **Laden …** wieder ansehen. |
 | Der Miniserver kann ein Gerät nicht mehr schalten | Die PLC schaltet dieses Gerät; es ist dann für den Miniserver gesperrt. Den Ausgang in der Logik entfernen. |
 
 Weitere technische Fälle (Grafik, Protokolle, Installation per SSH) klärt der Support bzw. die technische Referenz für

@@ -93,21 +93,22 @@ If a device is added later: set it up, transfer and repeat the steps above – o
 ## Encryption
 
 The peers can talk **encrypted**, like two Miniservers. Whether a peer is encrypted is set in **Loxone Config** – the
-display recognises it by itself. In the config tool you only enter the password.
+display recognises it by itself. In the config tool you switch the encryption on and enter the password.
 
 1. In **Loxone Config** switch on **Encryption** for every peer that should be encrypted and enter a password. Save
    into the Miniserver.
-2. In the config tool under **Settings → Miniserver connection** enter the same password at **Encryption password**.
+2. In the config tool under **Settings → Miniserver connection** tick **Encrypted** and enter the same password at
+   **Encryption password**.
    It applies to the display and all devices without an own password.
 3. **Own password per device** (optional): in the **device settings** of the device at **Encryption password**.
    Empty means: the password of the display.
-4. **Transfer to display.** The passwords stay on the display and are not shown again; an empty field keeps the
-   stored one, **Delete** removes it.
+4. **Transfer to display.** The passwords stay on the display. The tool shows a stored password only hidden as
+   ●●●●●●●●; to change it, just type a new one, **Delete** removes it.
 5. Open **Display in the Miniserver program …** once. The tool shows which peers are encrypted. Encryption and
    passwords of the peers in Loxone Config stay as they are.
 
-**Switching:** switch encryption of a peer on or off in Loxone Config and save – the display follows by itself,
-nothing to do in the config tool.
+**Switching:** switch encryption of a peer on or off in Loxone Config and save – the display follows by itself.
+Without the tick **Encrypted** the display talks to all peers unencrypted; the password stays stored.
 
 Good to know:
 

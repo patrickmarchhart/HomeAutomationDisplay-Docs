@@ -94,21 +94,23 @@ Kommt später ein Gerät dazu: einrichten, übertragen und die Schritte oben wie
 ## Verschlüsselung
 
 Die Gegenstellen können **verschlüsselt** sprechen, wie zwischen zwei Miniservern. Ob eine Gegenstelle verschlüsselt
-ist, legen Sie in **Loxone Config** fest – das Display erkennt es selbst. Im Config-Tool geben Sie nur das Kennwort ein.
+ist, legen Sie in **Loxone Config** fest – das Display erkennt es selbst. Im Config-Tool schalten Sie die
+Verschlüsselung ein und geben das Kennwort ein.
 
 1. In **Loxone Config** bei jeder Gegenstelle, die verschlüsselt sein soll, **Verschlüsselung** einschalten und ein
    Kennwort eintragen. Ins Miniserver-Programm speichern.
-2. Im Config-Tool unter **Einstellungen → Miniserver-Verbindung** bei **Kennwort Verschlüsselung** dasselbe Kennwort
-   eingeben. Es gilt für das Display und alle Geräte ohne eigenes Kennwort.
+2. Im Config-Tool unter **Einstellungen → Miniserver-Verbindung** **Verschlüsselt** anhaken und bei **Kennwort
+   Verschlüsselung** dasselbe Kennwort eingeben. Es gilt für das Display und alle Geräte ohne eigenes Kennwort.
 3. **Eigenes Kennwort pro Gerät** (optional): in den **Geräteeinstellungen** des Geräts bei **Kennwort
    Verschlüsselung**. Leer bedeutet: das Kennwort des Displays.
-4. **Auf Display übertragen.** Die Kennwörter bleiben auf dem Display und werden nicht mehr angezeigt; ein leeres Feld
-   behält das gespeicherte, **Löschen** entfernt es.
+4. **Auf Display übertragen.** Die Kennwörter bleiben auf dem Display. Ein gespeichertes Kennwort zeigt das Tool nur
+   verdeckt als ●●●●●●●● an; zum Ändern einfach ein neues eintippen, **Löschen** entfernt es.
 5. Einmal **Display im Miniserver-Programm …** aufrufen. Das Tool zeigt, welche Gegenstellen verschlüsselt sind. Die
    Verschlüsselung und die Kennwörter der Gegenstellen in Loxone Config bleiben dabei unverändert.
 
 **Umschalten:** Verschlüsselung in Loxone Config bei einer Gegenstelle aus- oder einschalten und speichern – das
-Display folgt von selbst, im Config-Tool ist nichts zu tun.
+Display folgt von selbst. Ohne den Haken **Verschlüsselt** spricht das Display mit allen Gegenstellen unverschlüsselt;
+das Kennwort bleibt gespeichert.
 
 Gut zu wissen:
 

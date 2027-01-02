@@ -45,6 +45,7 @@
 | The display shows "PLC overloaded" | The logic takes longer than one cycle. Raise the cycle time in the editor (e.g. 100 ms) or simplify the logic. |
 | A schedule does not switch | The display needs the correct time (internet or time server). Without the time the schedule does not switch. |
 | A PLC tile is missing in the block list | Tick "Show on the display" in the gear window of the block and transfer the logic. |
+| Values do not arrive or the encryption does not work | In the tool open *Display → Maintenance → Diagnosis (logs)*, tab **Intercommunication**, and press **Start**. The monitor shows every packet with its content and, for dropped packets, the reason (e.g. “password does not fit”, wrong seed). Bluetooth devices and Modbus have their own monitors. **Save …** stores it as JSON, **Load …** shows it again. |
 | The Miniserver can no longer switch a device | The PLC switches this device, so it is locked for the Miniserver. Remove the output from the logic. |
 
 More technical cases (graphics, logs, installation via SSH) are handled by support or the technical reference for
