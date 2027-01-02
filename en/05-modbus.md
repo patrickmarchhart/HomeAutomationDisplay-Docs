@@ -101,7 +101,8 @@ display recognises it by itself. In the config tool you switch the encryption on
    **Encryption password**.
    It applies to the display and all devices without an own password.
 3. **Own password per device** (optional): in the **device settings** of the device at **Encryption password**.
-   Empty means: the password of the display.
+   Empty means: the password of the display. With the tick **Encrypted** in the device settings a single device
+   can talk unencrypted (tick off) while the display encrypts.
 4. **Transfer to display.** The passwords stay on the display. The tool shows a stored password only hidden as
    ●●●●●●●●; to change it, just type a new one, **Delete** removes it.
 5. Open **Display in the Miniserver program …** once. The tool shows which peers are encrypted. Encryption and

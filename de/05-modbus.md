@@ -102,7 +102,9 @@ Verschlüsselung ein und geben das Kennwort ein.
 2. Im Config-Tool unter **Einstellungen → Miniserver-Verbindung** **Verschlüsselt** anhaken und bei **Kennwort
    Verschlüsselung** dasselbe Kennwort eingeben. Es gilt für das Display und alle Geräte ohne eigenes Kennwort.
 3. **Eigenes Kennwort pro Gerät** (optional): in den **Geräteeinstellungen** des Geräts bei **Kennwort
-   Verschlüsselung**. Leer bedeutet: das Kennwort des Displays.
+   Verschlüsselung**. Leer bedeutet: das Kennwort des Displays. Mit dem Haken **Verschlüsselt** in den
+   Geräteeinstellungen lässt sich ein einzelnes Gerät unverschlüsselt betreiben (Haken aus), während das Display
+   verschlüsselt.
 4. **Auf Display übertragen.** Die Kennwörter bleiben auf dem Display. Ein gespeichertes Kennwort zeigt das Tool nur
    verdeckt als ●●●●●●●● an; zum Ändern einfach ein neues eintippen, **Löschen** entfernt es.
 5. Einmal **Display im Miniserver-Programm …** aufrufen. Das Tool zeigt, welche Gegenstellen verschlüsselt sind. Die
