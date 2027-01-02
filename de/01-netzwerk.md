@@ -43,7 +43,7 @@ Die Adresse (z. B. `192.168.1.24`) brauchen Sie, falls das Config-Tool das Displ
 
 **Empfehlung:** Geben Sie dem Display im Router eine **feste IP-Adresse** (bei der FRITZ!Box: Heimnetz → Netzwerk →
 Gerät bearbeiten → „Diesem Netzwerkgerät immer die gleiche IPv4-Adresse zuweisen“). Das ist wichtig, wenn später
-der Miniserver per Netzwerk-Interkommunikation oder Modbus mit dem Display spricht ([Miniserver](05-modbus.md)).
+der Miniserver per Netzwerk-Interkommunikation mit dem Display spricht ([Miniserver](05-modbus.md)).
 
 Alternativ geht das auch am Display: Einstellungen → **Netzwerk** → **IP-Einstellungen …** → „Statisch“.
 

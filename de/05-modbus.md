@@ -1,87 +1,79 @@
-# 5. Modbus und Netzwerk-Interkommunikation – Display und Geräte im Miniserver nutzen
+# 5. Netzwerk-Interkommunikation – Display und Geräte im Miniserver nutzen
 
 [← Übersicht](README.md) · [English](../en/05-modbus.md)
 
 **Dauer:** 15 Minuten · **Sie brauchen:** ein verbundenes Display mit **fester IP-Adresse**
 ([Netzwerk](01-netzwerk.md)), Loxone Config und einen Miniserver-Benutzer mit Administratorrechten.
 
-## Zwei Wege zum Miniserver
+## So funktioniert es
 
-Das Display tauscht seine Werte auf einem von zwei Wegen mit dem Miniserver aus. Sie wählen ihn im Config-Tool
-unter **Einstellungen → Verbindung zum Miniserver**:
+Display und Miniserver schicken sich ihre Werte gegenseitig über die **Netzwerk-Interkommunikation** von Loxone zu
+(UDP, Port 61263). Damit werden alle Geräte am Display (Nuki, Shelly, Kalender …) im Miniserver **ganz normale Ein- und
+Ausgänge**. Sie verwenden sie in Loxone Config wie jeden anderen Eingang, z. B. „Fenster Bad offen?“ in der
+Fensterüberwachung oder „Steckdose ein“ an einem Taster.
 
-| Weg | So funktioniert es | Voreinstellung |
+Das Display ist eine **Gegenstelle** des Miniservers, und jedes Gerät daran ebenso – jeweils mit eigener ID:
+
+| Gegenstelle | ID | Beispiel |
 |---|---|---|
-| **Netzwerk-Interkommunikation** | Display und Miniserver schicken sich die Werte gegenseitig zu (UDP, Port 61263). Jedes Gerät ist eine eigene **Gegenstelle** unter *Netzwerk-Interkommunikation* in Loxone Config. | für **neue** Displays |
-| **Modbus TCP** | Der Miniserver fragt die Werte regelmäßig ab (Port 502). | bestehende Displays bleiben dabei |
+| Display | **Display-ID** = die letzten 4 Zeichen der Seriennummer | `1234` |
+| Gerät oder Plug-in | Display-ID + Kennung des Geräts (in den Geräteeinstellungen) | `1234W1` |
 
-Beide Wege bieten dieselben Werte und Befehle. Das Config-Tool trägt sie in beiden Fällen automatisch ins
-Miniserver-Programm ein. Die Netzwerk-Interkommunikation ist unten [eigens beschrieben](#netzwerk-interkommunikation).
+So können mehrere Displays an einem Miniserver hängen. Die Gegenstellen heißen in Loxone Config
+**„Gerätename - Raum“**, z. B. „Steckdose - Wohnküche“.
 
-## Was ist Modbus – in einem Satz
+> Bis Version 0.134 gab es als zweiten Weg Modbus TCP. Ab 0.135.0 spricht das Display nur noch über die
+> Netzwerk-Interkommunikation mit dem Miniserver. Das Plug-in **Modbus** für andere Geräte (TCP/RTU) gibt es weiter.
 
-Über **Modbus TCP** fragt der Miniserver regelmäßig Werte beim Display ab (z. B. „Fenster Bad offen?“,
-„Leistung der Steckdose“) und schaltet Dinge am Display (z. B. „Klingel abspielen“, „Steckdose ein“). Das Display ist
-dabei ein **Modbus-Server**, der Miniserver holt sich die Werte.
+## Was das Display selbst anbietet
 
-Damit werden alle Geräte, die am Display hängen (Nuki, Shelly, Kalender), im Miniserver **ganz normale Ein- und
-Ausgänge** – Sie verwenden sie in Loxone Config wie jeden anderen Eingang.
-
-## Was das Display selbst anbietet (Adressen 0–9)
-
-| Art | Adresse | Funktion |
+| Paket-ID | Art | Funktion |
 |---|---|---|
-| Ausgang (Coil) | 0 | **Klingel** – ein kurzer Impuls spielt den Klingelton |
-| Ausgang (Coil) | 1 | **Nachtmodus** ein/aus |
-| Ausgang (Coil) | 2 | **Display aktiv** – 0 = Bildschirm schwarz (z. B. bei Abwesenheit) |
-| Wert (Register) | 0 | **Helligkeit** 0–100 % (wenn am Display „Helligkeit kommt aus: Modbus TCP“) |
-| Wert (Register) | 1 | **Lautstärke der Klingel** 0–100 % |
+| c0 | Ausgang (digital) | **Klingel** (steigende Flanke) |
+| c1 | Ausgang (digital) | **Nachtmodus** ein/aus |
+| c2 | Ausgang (digital) | **Display aktiv** (1 aktiv, 0 = Bildschirm schwarz, z. B. bei Abwesenheit) |
+| r0 | Ausgang (analog) | **Helligkeit** 0–100 % (wenn am Display „Helligkeit kommt vom: Miniserver“) |
+| r1 | Ausgang (analog) | **Lautstärke der Klingel** 0–100 % |
 
-## Plug-ins (ab Adresse 10)
+## Die IOs der Geräte
 
-Jedes Plug-in-Gerät mit Modbus bekommt beim Hinzufügen einen **festen Adressbereich** (reine Anzeigen wie
-Abfahrten oder die Wettervorhersage ohne Pollen haben keinen). Ein späteres Gerät verschiebt nie die
-Adressen der anderen. MQTT-Geräte (Zigbee2MQTT, Tasmota …) funktionieren genauso – siehe [MQTT](14-mqtt.md). In den **Geräteeinstellungen** (Doppelklick auf das Gerät im Reiter **Geräte** bzw. das Plug-in im Reiter **Plug-ins**) sehen Sie rechts die
-**Miniserver-IOs**:
+In den **Geräteeinstellungen** (Doppelklick auf das Gerät im Reiter **Geräte** bzw. das Plug-in im Reiter
+**Plug-ins**) sehen Sie rechts die **Miniserver-IOs**. MQTT-Geräte (Zigbee2MQTT, Tasmota …) funktionieren genauso –
+siehe [MQTT](14-mqtt.md).
 
-![Modbus-IOs einer Shelly-Steckdose](img/tool_shelly_plug.png)
+![Miniserver-IOs einer Shelly-Steckdose](img/tool_shelly_plug.png)
 
 | Spalte | Bedeutung |
 |---|---|
 | Verwenden | Haken = dieser Wert kommt in den Miniserver |
 | Name | Doppelklick: eigener Name (erscheint so in Loxone Config) |
-| Typ | **Coil (Befehl)** = der Miniserver schaltet · **Register** = der Miniserver liest einen Wert |
-| Adresse · Paket-ID | die Modbus-Adresse und die Paket-ID der Interkommunikation (bei Interkommunikation nur die Paket-ID) |
-| Abfrage (s) | wie oft der Miniserver nachfragt (nur bei Modbus) |
+| Typ | **Befehl** = der Miniserver schaltet · **Wert** = der Miniserver bekommt einen Wert |
+| Paket-ID | die Paket-ID des IOs in der Gegenstelle |
 | Live-Wert | der aktuelle Wert, wenn das Tool mit dem Display verbunden ist |
 
 Links stellen Sie **Raum** und **Kategorie** ein; so landen die Eingänge im Miniserver gleich im richtigen Raum.
-Mit „Neue Werte sofort an den Miniserver senden“ kommen Änderungen (z. B. Fenster geht auf) ohne Wartezeit an.
 
-Bei der Netzwerk-Interkommunikation heißt die Spalte „Typ“ **Befehl** bzw. **Wert**.
+Alle IOs auf einen Blick: Rechtsklick auf ein Gerät oder Plug-in → **Übersicht der Miniserver-IOs …**
 
-Alle Adressen auf einen Blick: Rechtsklick auf ein Gerät oder Plug-in → **Übersicht der Miniserver-IOs …**
-
-![Modbus-Übersicht](img/tool_modbus_overview.png)
+![Übersicht der Miniserver-IOs](img/tool_modbus_overview.png)
 
 ## In den Miniserver übertragen – automatisch
 
-Das Config-Tool kann die Ein- und Ausgänge **direkt ins Programm des Miniservers schreiben** – bei Modbus als
-Modbus-Server, bei der Interkommunikation als Gegenstellen. Sie müssen nichts von Hand anlegen.
+Das Config-Tool schreibt die Gegenstellen mit ihren Ein- und Ausgängen **direkt ins Programm des Miniservers**. Sie
+müssen nichts von Hand anlegen.
 
 1. Zuerst alle Plug-ins einrichten und **Auf Display übertragen**.
 2. In **Loxone Config die Verbindung zum Miniserver trennen** (wichtig – sonst überschreibt Loxone Config beim
    nächsten Speichern die Änderung).
-3. Im Config-Tool Menü **Miniserver → Display im Miniserver-Programm (Modbus / Interkommunikation) …**
+3. Im Config-Tool Menü **Miniserver → Display im Miniserver-Programm (Netzwerk-Interkommunikation) …**
 4. Benutzer und Passwort eines Miniserver-**Administrators** eingeben (wird nicht gespeichert).
 5. Das Tool lädt das Programm (nur lesen) und zeigt, was es tun würde, z. B.:
-   - „Neuer Modbus Server … mit 14 IOs“ (beim ersten Mal)
-   - „IOs zum bestehenden Modbus Server hinzufügen“, „nicht mehr verwendete IOs entfernen“
-   - „IOs anpassen“: Name, Raum und Kategorie, die Sie im Config-Tool geändert haben, werden nachgezogen – auch
-     zurück auf „nicht zugeordnet“. Bei der Interkommunikation auch der Typ (z. B. Analog → Smartaktor).
+   - „Neue Gegenstellen: …“ (beim ersten Mal) und „… IOs hinzufügen“
+   - „IOs anpassen“: Name, Typ, Raum und Kategorie, die Sie im Config-Tool geändert haben, werden nachgezogen – auch
+     zurück auf „nicht zugeordnet“.
    - IOs, deren Haken Sie entfernt haben, werden gelöscht. IOs, die im Programm schon **verbunden** sind, werden
      **nie** gelöscht – das Tool nennt sie, Sie entfernen sie bei Bedarf selbst in Loxone Config.
-6. Name und **Adresse** des Modbus-Servers prüfen: DNS-Name oder IP des Displays und Port 502.
+6. Die **Adresse** prüfen: IP (oder DNS-Name) des Displays.
 7. Haken bei **Loxone Config ist nicht mit dem Miniserver verbunden** setzen.
 8. Haken bei **Miniserver danach neu starten** lassen (das neue Programm gilt erst nach dem Neustart).
 9. **In den Miniserver übertragen …** – der Miniserver startet das Programm neu (ca. 1 Minute).
@@ -92,41 +84,44 @@ Vorher legt das Tool eine **Sicherung** des alten Programms an – am Miniserver
 ### Danach in Loxone Config
 
 1. Mit dem Miniserver verbinden und **das Projekt vom Miniserver laden** (nicht die alte Datei vom PC öffnen!).
-2. Unter *Peripherie → Modbus Server* finden Sie „Display …“ und darunter ein Gerät pro Plug-in, z. B.
-   „Fenster Bad“ mit seinen Eingängen.
-3. Die Eingänge wie gewohnt verwenden, z. B. „Fenster Bad – Fenster“ an die Fensterüberwachung.
+2. Unter *Peripherie → Netzwerk-Interkommunikation* finden Sie das Display und darunter eine Gegenstelle pro Gerät,
+   z. B. „Fenster - Bad“ mit seinen Eingängen.
+3. Die Eingänge wie gewohnt verwenden, z. B. „Fenster“ an die Fensterüberwachung.
 4. Speichern.
 
-Kommt später ein Plug-in dazu: einrichten, übertragen und die Schritte oben wiederholen – nur das Neue wird ergänzt.
+Kommt später ein Gerät dazu: einrichten, übertragen und die Schritte oben wiederholen – nur das Neue wird ergänzt.
 
-## Netzwerk-Interkommunikation
+## Verschlüsselung
 
-Bei der Netzwerk-Interkommunikation ist das Display eine **Gegenstelle** des Miniservers, und jedes Gerät daran
-(Shelly, Nuki, Drucker …) ebenso – jeweils mit eigener ID:
+Die Gegenstellen können **verschlüsselt** sprechen, wie zwischen zwei Miniservern. Ob eine Gegenstelle verschlüsselt
+ist, legen Sie in **Loxone Config** fest – das Display erkennt es selbst. Im Config-Tool geben Sie nur das Kennwort ein.
 
-| Gegenstelle | ID | Beispiel |
-|---|---|---|
-| Display | **Display-ID** = die letzten 4 Zeichen der Seriennummer | `1234` |
-| Gerät oder Plug-in | Display-ID + Kennung des Geräts (in den Geräteeinstellungen) | `1234W1` |
+1. In **Loxone Config** bei jeder Gegenstelle, die verschlüsselt sein soll, **Verschlüsselung** einschalten und ein
+   Kennwort eintragen. Ins Miniserver-Programm speichern.
+2. Im Config-Tool unter **Einstellungen → Miniserver-Verbindung** bei **Kennwort Verschlüsselung** dasselbe Kennwort
+   eingeben. Es gilt für das Display und alle Geräte ohne eigenes Kennwort.
+3. **Eigenes Kennwort pro Gerät** (optional): in den **Geräteeinstellungen** des Geräts bei **Kennwort
+   Verschlüsselung**. Leer bedeutet: das Kennwort des Displays.
+4. **Auf Display übertragen.** Die Kennwörter bleiben auf dem Display und werden nicht mehr angezeigt; ein leeres Feld
+   behält das gespeicherte, **Löschen** entfernt es.
+5. Einmal **Display im Miniserver-Programm …** aufrufen. Das Tool zeigt, welche Gegenstellen verschlüsselt sind. Die
+   Verschlüsselung und die Kennwörter der Gegenstellen in Loxone Config bleiben dabei unverändert.
 
-So können mehrere Displays an einem Miniserver hängen. Die Gegenstellen heißen in Loxone Config
-**„Gerätename - Raum“**, z. B. „Steckdose - Wohnküche“.
-
-Was das Display selbst anbietet:
-
-| Paket-ID | Art | Funktion |
-|---|---|---|
-| c0 | Ausgang (digital) | **Klingel** (steigende Flanke) |
-| c1 | Ausgang (digital) | **Nachtmodus** ein/aus |
-| c2 | Ausgang (digital) | **Display aktiv** (1 aktiv, 0 aus) |
-| r0 | Ausgang (analog) | **Helligkeit** 0–100 % |
-| r1 | Ausgang (analog) | **Lautstärke der Klingel** 0–100 % |
+**Umschalten:** Verschlüsselung in Loxone Config bei einer Gegenstelle aus- oder einschalten und speichern – das
+Display folgt von selbst, im Config-Tool ist nichts zu tun.
 
 Gut zu wissen:
 
+- Unverschlüsselte Gegenstellen laufen daneben normal weiter – Sie können einzelne Geräte verschlüsseln.
+- Display und Miniserver zählen pro Gegenstelle einen gemeinsamen Zähler mit. Geht ein Paket verloren, gleichen sie
+  sich in etwa einer Sekunde neu ab; das Display schickt dann seine Werte gleich noch einmal.
+- Ein falsches Kennwort meldet der Miniserver im Systemstatus, das Display in seinem Log („encrypted packet not
+  readable“).
+
+## Gut zu wissen
+
 - Der Miniserver braucht unter *Netzwerk-Interkommunikation* eine **eigene ID**. Ist keine gesetzt, trägt das
   Config-Tool beim Übertragen eine ein.
-- Nur **unverschlüsselt** – die Verschlüsselung der Gegenstellen muss aus bleiben.
 - Lichtgeräte von Shelly bekommen echte **Smartaktor-Ausgänge** (RGBW, Einzelkanal, Tunable White). Sie verbinden
   den Ausgang `AQ` der Lichtsteuerung direkt damit – ein Merker ist hier nicht nötig.
 - Der Miniserver schickt geänderte Werte sofort und wiederholt sie jede Minute. Das Display meldet sich alle paar
@@ -136,18 +131,12 @@ Gut zu wissen:
   Den größten Teil machen sich ständig ändernde Werte wie Wind und Helligkeit und die minütliche Wiederholung des
   Miniservers aus. Die Wiederholung lässt sich in Loxone Config pro Ausgang ändern.
 
-## Alternative: Vorlage von Hand importieren
-
-Menü **Display → Wartung → Loxone-Vorlage (Modbus TCP) erstellen …** speichert eine Vorlagen-Datei. In Loxone Config
-importieren Sie sie als Modbus-Server-Vorlage. Das ist der klassische Weg; Raum und Kategorie müssen Sie dann selbst
-setzen.
-
 ## Wenn es nicht klappt
 
 | Problem | Lösung |
 |---|---|
-| Miniserver liest keine Werte | Hat das Display eine feste IP? Stimmt die Adresse des Modbus-Servers in Loxone Config? Port 502? |
-| Interkommunikation: keine Werte | Hat der Miniserver eine eigene ID? Ist die Verschlüsselung der Gegenstelle aus? Stimmt die Adresse der Gegenstelle? |
+| Keine Werte | Hat der Miniserver eine eigene ID? Stimmt die Adresse der Gegenstelle (feste IP des Displays)? |
+| Verschlüsselte Gegenstelle: keine Werte | Gleiches Kennwort in Loxone Config und im Config-Tool (beim Display oder beim Gerät)? Übertragen? |
 | Wert bleibt 0 | Ist der Haken „Verwenden“ gesetzt und ans Display übertragen? Ist das Gerät online (Live-Wert)? |
 | „Das Programm konnte nicht geändert werden“ | Meist war Loxone Config noch verbunden oder hat gespeichert – trennen und erneut versuchen |
 | Nach der Übertragung fehlen IOs in Loxone Config | Projekt **vom Miniserver** laden, nicht die Datei vom PC |

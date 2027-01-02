@@ -51,7 +51,7 @@ Mehr dazu, auch zum LAN-Kabel: [Netzwerk einrichten](01-netzwerk.md).
 Dieser Reiter ist lang – nach oben wischen zeigt die weiteren Abschnitte.
 
 **Helligkeit**
-- **Helligkeit kommt aus** – **Einstellungen**: Sie stellen sie hier mit dem Schieber ein. **Modbus TCP**: der
+- **Helligkeit kommt aus** – **Einstellungen**: Sie stellen sie hier mit dem Schieber ein. **Miniserver**: der
   Miniserver gibt sie vor (z. B. abhängig vom Tageslicht), der Schieber ist dann gesperrt.
 - **Helligkeit** – wie hell das Display im Betrieb ist.
 
@@ -84,8 +84,8 @@ Im Nachtmodus wird alles dunkel und in einer warmen Farbe gezeichnet – angeneh
 - **Helligkeit im Nachtmodus** – Helligkeit des Bildschirms in der Nacht.
 - **Vorschau (10 s)** – zeigt den Nachtmodus kurz.
 
-Ein- und ausgeschaltet wird er vom Miniserver: Modbus-Ausgang **Nachtmodus**, z. B. mit einer Schaltuhr (siehe
-[Modbus](05-modbus.md)).
+Ein- und ausgeschaltet wird er vom Miniserver: Ausgang **Nachtmodus**, z. B. mit einer Schaltuhr (siehe
+[Miniserver](05-modbus.md)).
 
 **Sprache**
 Steht hier nur zur Information. Eingestellt wird sie im Config-Tool unter **Ansicht → Sprache** – sie gilt für das
@@ -96,8 +96,8 @@ Config-Tool und alle Displays; „automatisch“ übernimmt die Sprache des Mini
 ![Ton](img/display_settings_sound.png)
 
 **Klingel**
-Läuten lässt sie der Miniserver: Modbus-Ausgang **Klingel**, ein kurzer Impuls (siehe [Modbus](05-modbus.md)).
-- **Lautstärke kommt aus** – **Einstellungen** (Schieber) oder **Modbus TCP** (der Miniserver gibt sie vor).
+Läuten lässt sie der Miniserver: Ausgang **Klingel**, ein kurzer Impuls (siehe [Miniserver](05-modbus.md)).
+- **Lautstärke kommt aus** – **Einstellungen** (Schieber) oder **Miniserver** (der Miniserver gibt sie vor).
 - **Ton** – der Knopf zeigt den gewählten Klingelton; antippen klappt die Liste auf. Einen Ton antippen wählt und
   spielt ihn, die Liste klappt wieder zu. **▶ Test** spielt den Ton noch einmal.
 - Eigene Töne (MP3/WAV) laden Sie im Config-Tool unter *Display → Wartung → Wecktöne (eigene MP3/WAV) …* hoch.
@@ -150,7 +150,7 @@ Ohne Einstellungs-PIN kann jeder am Display diese Daten ändern – die PIN lege
 
 Hier steht alles zum Gerät (kein Bild, weil es echte Netzwerkdaten zeigt):
 - **Version**, **Seriennummer**, **Gerätename**, Hostname, IP- und MAC-Adresse.
-- Miniserver-Verbindung, **Modbus TCP** mit Port und Zugriff („nur Miniserver“ oder „alle im Netz“).
+- Miniserver-Verbindung, **Netzwerk-Interkommunikation** mit Port und Zugriff („nur Miniserver“ oder „alle im Netz“).
 - CPU, RAM, Speicher (Flash) mit Verschleiß, Verlauf der CPU-Last, **Letzter Hänger**.
 
 Knöpfe – jeder muss zur Sicherheit **zweimal getippt** werden:

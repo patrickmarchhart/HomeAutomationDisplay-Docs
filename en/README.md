@@ -21,7 +21,7 @@ All guides in one file: [manual as PDF](../../../releases/download/aktuell/Manua
 
 | No. | Guide | What it covers |
 |---|---|---|
-| 5 | [Modbus and intercommunication](05-modbus.md) | Use the display and devices in the Miniserver, transfer them into the Miniserver program automatically |
+| 5 | [Network intercommunication](05-modbus.md) | Use the display and devices in the Miniserver, transfer them into the Miniserver program automatically |
 | 6 | [Nuki](06-nuki.md) | Pair Smart Lock and Opener over Bluetooth |
 | 7 | [Shelly](07-shelly.md) | BLU sensors, Wi-Fi plugs and relays, dimmers, RGBW, bulbs (Gen1 too), presence sensors |
 | 8 | [Weather, calendar and more services](08-weather-calendar.md) | Weather forecast, calendar, guest Wi-Fi as a QR code, timer, notifications with speech output; calendar rules for the home automation, departures of Wiener Linien and the ÖBB, PV yield forecast |
@@ -57,8 +57,7 @@ All guides in one file: [manual as PDF](../../../releases/download/aktuell/Manua
 | **Tile** | the area on the display that shows and operates a block |
 | **Tab** | a page of the display; you swipe between tabs |
 | **Plug-in** | a device or service the display talks to itself (Nuki, Shelly, weather, calendar) |
-| **Modbus** | one language Miniserver and display use to exchange values (the Miniserver polls) |
-| **Network intercommunication** | the second language: Miniserver and display send each other values; every device is a **peer** |
+| **Network intercommunication** | the language in which Miniserver and display send each other values; every device is a **peer** |
 | **IP address** | the address of a device in the network, e.g. 192.168.1.24 |
 | **LAN / Wi-Fi** | network with / without a cable |
 | **Transfer** | send the settings from the config tool to the display |

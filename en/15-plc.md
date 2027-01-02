@@ -66,7 +66,7 @@ The logic needs values from outside and switches something. For this there are:
 - **Virtual inputs/outputs** (HTTP and UDP): other systems send values to the display or receive them from it, for
   example an inverter, a script or a second house.
 
-> A device switched by the PLC is locked for Modbus writes of the Miniserver. This way, two controllers never fight
+> A device switched by the PLC is locked for commands of the Miniserver. This way, two controllers never fight
 > over the same light.
 
 ## 4. Settings of a block – the gear

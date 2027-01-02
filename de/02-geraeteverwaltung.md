@@ -78,7 +78,7 @@ Das Symbol neben der Lupe (oder Menü *Display → Geräteverwaltung …*) öffn
 | Spalte | Bedeutung |
 |---|---|
 | Name, Adresse | **Doppelklick** ändert sie (eine neue Adresse trennt eine offene Verbindung) |
-| Seriennummer | Kennung des Displays im MAC-Format (z. B. 00:00:4E:FF:12:34); die letzten 4 Zeichen sind die Display-ID der [Interkommunikation](05-modbus.md#netzwerk-interkommunikation) |
+| Seriennummer | Kennung des Displays im MAC-Format (z. B. 00:00:4E:FF:12:34); die letzten 4 Zeichen sind die Display-ID der [Interkommunikation](05-modbus.md) |
 | Status | ● online / ○ offline; **fett** = gerade verbunden; ein drehender Kreis und der Balken darunter zeigen, dass noch geprüft wird |
 | Version | installierte Software; **rot** = älter als die Version im Tool → [Software-Update](10-software-update.md) |
 | Zugangsdaten | ob ein Passwort gespeichert ist |

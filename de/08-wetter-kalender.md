@@ -24,7 +24,7 @@ Beifuß, Olive, Ragweed (Ambrosia). Das Display zeigt dann statt Pollenkörnern 
 
 - **Kachel:** ab „mäßig“ steht die Warnung in der Zeile unter dem Namen, z. B. „Sonnig · Birke stark“.
 - **Fenster:** Abschnitt **Pollen** mit heute und den nächsten 3 Tagen, farbig von Grün bis Dunkelrot.
-- **Miniserver:** höchste Stufe heute und morgen, Stufe je Pollenart und „Daten vorhanden“ als Modbus-Eingänge –
+- **Miniserver:** höchste Stufe heute und morgen, Stufe je Pollenart und „Daten vorhanden“ als Eingänge –
   z. B. bei „stark“ die Lüftung drosseln oder die Fenster nicht automatisch öffnen.
 
 Die Werte kommen aus dem europäischen CAMS-Modell (Copernicus) über Open-Meteo und werden stündlich geholt. Es gibt
@@ -80,8 +80,8 @@ Beispiele:
 | Gäste | Gäste, Besuch | 120 min | Gästezimmer vorheizen |
 | Homeoffice | Homeoffice (nur Kalender „Arbeit“) | 30 min | Büro auf Komfort-Temperatur |
 
-Jede Regel liefert dem Miniserver zwei Eingänge über **Modbus**: *ein/aus* und *Minuten bis zum nächsten Termin*.
-Rechts im Fenster stehen die Modbus-IOs. Nach dem Übertragen ans Display schreibt **Modbus im Miniserver-Programm …**
+Jede Regel liefert dem Miniserver zwei Eingänge: *ein/aus* und *Minuten bis zum nächsten Termin*.
+Rechts im Fenster stehen die Miniserver-IOs. Nach dem Übertragen ans Display schreibt **Display im Miniserver-Programm …**
 (Menü Miniserver) die Eingänge direkt ins Programm des Miniservers – danach im Loxone Config verwenden.
 
 ## Abfahrten (Wiener Linien, ÖBB)
@@ -108,7 +108,7 @@ U-Bahn, Straßenbahn, Bus, S-Bahn und Zug – und ob die Kachel die Abfahrtszeit
 zeigt. Jede Änderung gilt sofort, ein Speichern ist nicht nötig. Am Display ist dafür die Einstellungs-PIN nötig (falls gesetzt); das
 Konfigurationstool übernimmt die Änderung beim nächsten Übertragen.
 
-Die Abfahrten sind eine reine Anzeige auf dem Display: Das Plug-in hat keine Modbus-Register und erscheint nicht im
+Die Abfahrten sind eine reine Anzeige auf dem Display: Das Plug-in hat keine Miniserver-IOs und erscheint nicht im
 Miniserver-Programm.
 
 **Datenquellen:**
@@ -155,7 +155,7 @@ Die Änderungen gelten beim Schließen des Fensters – dann rechnet das Display
 <img src="img/blocks/PluginPvForecast_settings.png" alt="Dachflächen am Display" width="260">
 
 **Miniserver:** Ertrag heute, morgen, übermorgen und Rest heute (kWh), erwartete Leistung jetzt, in 1 Stunde und
-Spitze heute (kW) sowie das Alter der Daten gibt es als Modbus-Eingänge (siehe [Modbus](05-modbus.md)) – z. B. den
+Spitze heute (kW) sowie das Alter der Daten gibt es als Eingänge (siehe [Miniserver](05-modbus.md)) – z. B. den
 Boiler erst aufheizen, wenn morgen wenig Sonne kommt, oder das Auto laden, wenn die Leistung jetzt reicht.
 
 Die Prognose ist eine Schätzung aus Wetterdaten: Verschattung, Schnee auf den Modulen oder ein Wechselrichter,
@@ -233,7 +233,7 @@ Im Bildschirmschoner steht unter der Uhr der Timer, der als Nächstes abläuft.
 |---|---|
 | <img src="img/display_timer_ring.png" alt="Timer abgelaufen" width="260"> | <img src="img/display_timer_saver.png" alt="Timer im Bildschirmschoner" width="260"> |
 
-**Miniserver:** Als [Modbus-Eingänge](05-modbus.md) gibt es „Timer läuft“, „Timer abgelaufen“ (1, solange er läutet) und
+**Miniserver:** Als [Eingänge](05-modbus.md) gibt es „Timer läuft“, „Timer abgelaufen“ (1, solange er läutet) und
 die Restzeit in Sekunden, als Ausgänge Start, Stopp und Pause. So blinkt zum Beispiel das Licht im Garten, wenn die
 Nudeln fertig sind, oder ein Taster startet den Timer.
 
@@ -248,8 +248,7 @@ Ein Update oder Neustart der Display-App unterbricht laufende Timer nicht. Nach 
 Der Miniserver schickt einen Text, und das Display zeigt ihn groß im Vollbild – zum Beispiel „Die Waschmaschine ist
 fertig“ oder „Die Post ist da“. Auf Wunsch spielt es vorher einen Ton und liest den Text vor.
 
-> **Nur mit Netzwerk-Interkommunikation.** Modbus kann keine Texte übertragen. Die Verbindung zum Miniserver stellen Sie
-> um, wie unter [Netzwerk-Interkommunikation](05-modbus.md#netzwerk-interkommunikation) beschrieben.
+> Die Texte kommen über die [Netzwerk-Interkommunikation](05-modbus.md).
 
 1. **Hinzufügen ▾ → Benachrichtigung …**
 2. **Name** vergeben, z. B. „Waschküche“. Er steht oben im Vollbild.

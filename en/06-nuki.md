@@ -48,8 +48,8 @@ Double-click the lock in the plug-in list to open the **device settings**:
 
 - **Protected – password of the display user**: before every command on the display the password of the display's Loxone user is asked for – like
   with the burglar alarm. Recommended for front doors.
-- On the right the **Modbus IOs**: state, battery, door open … as inputs for the Miniserver, and commands (lock,
-  unlock) as outputs. Transfer into the Miniserver: [Modbus](05-modbus.md).
+- On the right the **Miniserver IOs**: state, battery, door open … as inputs for the Miniserver, and commands (lock,
+  unlock) as outputs. Transfer into the Miniserver: [Miniserver](05-modbus.md).
 
 ## Nuki Opener (intercom)
 
