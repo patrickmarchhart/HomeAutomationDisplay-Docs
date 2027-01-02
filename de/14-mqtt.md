@@ -6,7 +6,7 @@ Der Loxone Miniserver kann kein MQTT. Viele Geräte sprechen es aber: **Zigbee2M
 -Lampen aller Hersteller), **Tasmota**-Steckdosen, **Shelly**, **ESPHome**, Wetterstationen, Wechselrichter …
 
 Das Display ist dafür der **MQTT-Broker** im Heimnetz. Ein **MQTT-Gerät** im Config-Tool macht aus Themen
-**Eingänge** des Miniservers und aus seinen **Ausgängen** Nachrichten – über [Modbus](05-modbus.md), wie bei den
+**Eingänge** des Miniservers und aus seinen **Ausgängen** Nachrichten – über die [Netzwerk-Interkommunikation](05-modbus.md), wie bei den
 anderen Plug-ins. Ein eigener Server (z. B. Mosquitto) ist nicht nötig.
 
 > Voraussetzung: Display mit Version 0.120.0 oder neuer (das Update öffnet auch den Port 1883 in der Firewall des
@@ -58,7 +58,7 @@ gleich mit:
 | Tasmota | `stat/<Name>/POWER` | `cmnd/<Name>/POWER` mit `ON` / `OFF` |
 | Shelly Gen2 | `<id>/status/switch:0` → Feld `output` | `<id>/command/switch:0` mit `on` / `off` |
 
-![MQTT-Gerät mit Werten, Befehl und Modbus-IOs](img/tool_mqtt.png)
+![MQTT-Gerät mit Werten, Befehl und Miniserver-IOs](img/tool_mqtt.png)
 
 ## 4. Werte und Befehle
 
@@ -83,13 +83,13 @@ Solange noch keine Nachricht kam, steht das Register auf **65535**.
 Dazu kommen pro Gerät zwei Register: **MQTT erreichbar** (1 = Nachricht in den letzten 10 Minuten) und
 **MQTT Alter** (Sekunden seit der letzten Nachricht).
 
-Rechts im Fenster sehen Sie die [Modbus-IOs](05-modbus.md#plug-ins-ab-adresse-10); mit **Speichern** und dem
+Rechts im Fenster sehen Sie die [Miniserver-IOs](05-modbus.md#die-ios-der-geräte); mit **Speichern** und dem
 Übertragen ins Miniserver-Programm sind sie in Loxone Config.
 
 ## Sicherheit
 
 - Nur im **Heimnetz** verwenden; Port 1883 nicht im Router freigeben.
 - Ohne Anmeldung nur, wenn Sie allen Geräten im Netz vertrauen.
-- MQTT überträgt unverschlüsselt – wie Modbus TCP.
+- MQTT überträgt unverschlüsselt.
 - Der Broker hält alles nur im Arbeitsspeicher (höchstens 50 Clients, Nachrichten bis 64 kB, 2000 Themen); nach
   einem Neustart senden die Geräte ihre Werte neu.

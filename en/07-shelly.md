@@ -6,7 +6,7 @@
 device within Bluetooth range.
 
 Shelly devices have **no tile of their own**. The display reads and switches them and passes everything on to the
-Miniserver over **Modbus** ([Modbus](05-modbus.md)). In Loxone Config you then use them like any other input or
+Miniserver over the **network intercommunication** ([Miniserver](05-modbus.md)). In Loxone Config you then use them like any other input or
 output.
 
 There are three kinds:
@@ -86,36 +86,19 @@ e.g. “Dimmer 2 (Gen1)”. Select, enter the password if a login is set on the 
 
 ### Controlling light devices from the Miniserver
 
-For every light device (dimmer, RGB, RGBW, tunable white, bulbs; Gen1 too) **save Modbus configuration** creates
-two actuators per channel in the Miniserver program:
+For every light device (dimmer, RGB, RGBW, tunable white, bulbs; Gen1 too) the peer gets two outputs per channel in
+the Miniserver program:
 
-![Shelly dimmer with Modbus IOs](img/tool_shelly_light.png)
+![Shelly dimmer with Miniserver IOs](img/tool_shelly_light.png)
 
-| Actuator | Purpose | Connect to |
+| Output | Purpose | Connect to |
 |---|---|---|
 | **Dimmer actuator** | simple dimming 0–100 % | analog output of a light controller or dimmer block. Set the output to **0–100 %**, otherwise only 0–10 arrives |
-| **SMART actuator** | smart value: brightness, colour or colour temperature and **fading time** | through a **memory flag** to output `AQ` of the light controller (see below) |
+| **SMART actuator** | smart value: brightness, colour or colour temperature and **fading time** | directly to output `AQ` of the light controller |
 
-Connect the SMART actuator in Loxone Config like this:
-
-1. Create a **memory flag** and choose the matching smart actuator as its type:
-
-   | Shelly device | Type of the memory flag |
-   |---|---|
-   | Dimmer (one channel) | **Smart actuator single channel** |
-   | Tunable white (CCT) | **Smart actuator tunable white** |
-   | RGBW | **Smart actuator RGBW** |
-   | RGB | **Smart actuator RGBW** (the white channel stays unused) |
-
-2. Use the memory flag as output of the light controller: output `AQ` of the light controller → memory flag.
-3. Connect the memory flag to the **SMART actuator** of the Shelly device and save the program.
-
-Without the memory flag the Miniserver sends only on/off (0 or 1). The SMART actuator needs the data type
-**64-bit double** – the config tool creates it that way. The fading time comes from the light controller (e.g. 1 s
-when switching, 0.2 s when dimming) and is passed on to the Shelly. The hint text of the actuator says the same.
-
-With **network intercommunication** the SMART actuator is a real smart actuator output of the peer: connect output
-`AQ` of the light controller directly, without a memory flag ([intercommunication](05-modbus.md#network-intercommunication)).
+The SMART actuator is a real **smart actuator output** of the peer (single channel, tunable white or RGBW – matching
+the device; RGB uses RGBW without white). No memory flag is needed. The fading time comes from the light controller
+(e.g. 1 s when switching, 0.2 s when dimming) and is passed on to the Shelly.
 
 ### Presence sensor (Presence Gen4)
 
@@ -142,12 +125,12 @@ do not need the Shelly app for that.
 back (e.g. after a replacement). **Save as template …** and **Apply template …** copy zones and settings to another
 presence sensor.
 
-In the Miniserver the main zone and up to 4 further zones arrive as their own presence inputs (see *Modbus IOs* in the plug-in settings).
+In the Miniserver the main zone and up to 4 further zones arrive as their own presence inputs (see *Miniserver IOs* in the plug-in settings).
 
 ## Afterwards
 
 1. **Transfer to display**.
-2. **Modbus in the Miniserver program …** – see [Modbus](05-modbus.md).
+2. **Display in the Miniserver program …** – see [Miniserver](05-modbus.md).
 
 ## Problems
 

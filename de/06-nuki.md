@@ -49,8 +49,8 @@ Doppelklick auf das Schloss in der Plug-in-Liste öffnet die **Geräteeinstellun
 
 - **Geschützt – Passwort des Display-Benutzers**: Vor jedem Befehl am Display wird das Passwort des Loxone-Benutzers des Displays abgefragt – wie
   bei der Alarmanlage. Empfohlen für Haustüren.
-- Rechts die **Modbus-IOs**: Zustand, Batterie, Tür offen … als Eingänge für den Miniserver, und Befehle (Zusperren,
-  Aufsperren) als Ausgänge. Übertragen in den Miniserver: [Modbus](05-modbus.md).
+- Rechts die **Miniserver-IOs**: Zustand, Batterie, Tür offen … als Eingänge für den Miniserver, und Befehle (Zusperren,
+  Aufsperren) als Ausgänge. Übertragen in den Miniserver: [Miniserver](05-modbus.md).
 
 ## Nuki Opener (Gegensprechanlage)
 

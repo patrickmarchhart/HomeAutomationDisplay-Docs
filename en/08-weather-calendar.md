@@ -24,7 +24,7 @@ olive, ragweed. The display then shows easy levels instead of grains per m³:
 
 - **Tile:** from "moderate" on, the warning is in the line below the name, e.g. "Sunny · Birch high".
 - **Window:** section **Pollen** with today and the next 3 days, coloured from green to dark red.
-- **Miniserver:** highest level today and tomorrow, level per pollen type and "data available" as Modbus inputs –
+- **Miniserver:** highest level today and tomorrow, level per pollen type and "data available" as inputs –
   e.g. turn the ventilation down at "high" or keep the windows from opening automatically.
 
 The values come from the European CAMS model (Copernicus) via Open-Meteo and are fetched every hour. They exist only
@@ -79,8 +79,8 @@ Examples:
 | Guests | guests, visit | 120 min | Pre-heat the guest room |
 | Home office | home office (only calendar “Work”) | 30 min | Office to comfort temperature |
 
-Each rule gives the Miniserver two inputs over **Modbus**: *on/off* and *minutes until the next date*. The Modbus IOs
-are listed on the right of the window. After the transfer to the display, **Modbus in the Miniserver program …**
+Each rule gives the Miniserver two inputs: *on/off* and *minutes until the next date*. The Miniserver IOs
+are listed on the right of the window. After the transfer to the display, **Display in the Miniserver program …**
 (menu Miniserver) writes the inputs straight into the program of the Miniserver – then use them in Loxone Config.
 
 ## Departures (Wiener Linien, ÖBB)
@@ -107,7 +107,7 @@ U-Bahn, tram, bus, S-Bahn and train – and whether the tile shows the departure
 minutes. Every change applies at once, there is no save button. On the display this needs the settings PIN (if set); the config tool takes the
 change over at the next transfer.
 
-Departures are shown on the display only: the plug-in has no Modbus registers and does not appear in the Miniserver
+Departures are shown on the display only: the plug-in has no Miniserver IOs and does not appear in the Miniserver
 program.
 
 **Data sources:**
@@ -154,7 +154,7 @@ tool only.
 <img src="img/blocks/PluginPvForecast_settings.png" alt="Roof planes on the display" width="260">
 
 **Miniserver:** yield today, tomorrow, the day after and rest of today (kWh), expected power now, in 1 hour and
-peak today (kW) and the age of the data are Modbus inputs (see [Modbus](05-modbus.md)) – e.g. heat the boiler only
+peak today (kW) and the age of the data are inputs (see [Miniserver](05-modbus.md)) – e.g. heat the boiler only
 if little sun comes tomorrow, or charge the car when the power now is enough.
 
 The forecast is an estimate from weather data: shading, snow on the modules or an inverter that curtails are not
@@ -232,7 +232,7 @@ The screensaver shows the timer that ends next below the clock.
 |---|---|
 | <img src="img/display_timer_ring.png" alt="Timer expired" width="260"> | <img src="img/display_timer_saver.png" alt="Timer in the screensaver" width="260"> |
 
-**Miniserver:** as [Modbus inputs](05-modbus.md) there are “Timer running”, “Timer expired” (1 while it rings) and the
+**Miniserver:** as [inputs](05-modbus.md) there are “Timer running”, “Timer expired” (1 while it rings) and the
 remaining time in seconds, as outputs start, stop and pause. So the light in the garden can flash when the pasta is ready,
 or a push button starts the timer.
 
@@ -247,8 +247,7 @@ An update or restart of the display app does not interrupt running timers. After
 The Miniserver sends a text, and the display shows it large in full screen – for example “The washing machine is
 done” or “The mail is here”. If you like, it plays a sound first and reads the text aloud.
 
-> **Only with network intercommunication.** Modbus cannot carry texts. You switch the connection to the Miniserver as
-> described under [Network intercommunication](05-modbus.md#network-intercommunication).
+> The texts come over the [network intercommunication](05-modbus.md).
 
 1. **Add ▾ → Notification …**
 2. Enter a **Name**, e.g. “Laundry”. It is shown at the top of the full screen.

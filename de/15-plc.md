@@ -68,7 +68,7 @@ Die Logik braucht Werte von außen und schaltet etwas. Dafür gibt es:
 - **Virtuelle Ein-/Ausgänge** (HTTP und UDP): Andere Systeme senden Werte an das Display oder empfangen sie von
   ihm, zum Beispiel ein Wechselrichter, ein Skript oder ein zweites Haus.
 
-> Ein Gerät, das die PLC schaltet, ist für Schreibzugriffe des Miniservers über Modbus gesperrt. So kämpfen nicht
+> Ein Gerät, das die PLC schaltet, ist für Befehle des Miniservers gesperrt. So kämpfen nicht
 > zwei Steuerungen um dasselbe Licht.
 
 ## 4. Einstellungen eines Bausteins – das Zahnrad

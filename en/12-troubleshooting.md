@@ -21,7 +21,7 @@
 | No Wi-Fi after a reinstallation | On the display “Set up network” → connect the Wi-Fi again. |
 | Calendar: “Calendar cannot be read” | Test the link in the config tool with **Check**. For Google use the *secret address* (iCal), not the public address of a private calendar. |
 
-## Nuki, Shelly, Modbus
+## Nuki, Shelly, Miniserver
 
 | Problem | Solution |
 |---|---|
@@ -30,10 +30,10 @@
 | Shelly BLU shows no values | Press the button of the device; for encrypted devices check the key – see [Shelly](07-shelly.md) |
 | Shelly plug not reachable | Check the fixed address, **Test connection** |
 | Older Shelly device (Gen1) not found | Bring it into the Wi-Fi with the Shelly app first, then **Search in the Wi-Fi** – see [Shelly](07-shelly.md#older-shelly-devices-gen1) |
-| Shelly light only switches on/off | Connect the SMART actuator through a memory flag (smart actuator) – see [Shelly](07-shelly.md#controlling-light-devices-from-the-miniserver) |
+| Shelly light only switches on/off | Connect the SMART actuator directly to output `AQ` of the light controller – see [Shelly](07-shelly.md#controlling-light-devices-from-the-miniserver) |
 | Presence sensor detects at the wrong place | **Zones and sensor settings …**: check the mounting height, **Calibrate tilt**, compare the zones with the red dots – see [Shelly](07-shelly.md#presence-sensor-presence-gen4) |
-| The Miniserver gets no Modbus values | Fixed IP of the display, address of the Modbus server in Loxone Config, port 502 – see [Modbus](05-modbus.md) |
-| Something missing in Loxone Config after “Modbus in the Miniserver program” | Load the project **from the Miniserver**, not the old file on the PC |
+| The Miniserver gets no values | Fixed IP of the display, address of the peer and own ID of the Miniserver in Loxone Config; with encryption the same password – see [Miniserver](05-modbus.md) |
+| Something missing in Loxone Config after “Display in the Miniserver program” | Load the project **from the Miniserver**, not the old file on the PC |
 
 ## PLC
 
@@ -45,6 +45,7 @@
 | The display shows "PLC overloaded" | The logic takes longer than one cycle. Raise the cycle time in the editor (e.g. 100 ms) or simplify the logic. |
 | A schedule does not switch | The display needs the correct time (internet or time server). Without the time the schedule does not switch. |
 | A PLC tile is missing in the block list | Tick "Show on the display" in the gear window of the block and transfer the logic. |
+| Values do not arrive or the encryption does not work | In the tool open *Display → Maintenance → Diagnosis (logs)*, tab **Intercommunication**, and press **Start**. The monitor shows every packet with its content and, for dropped packets, the reason (e.g. “password does not fit”, wrong seed). Bluetooth devices and Modbus have their own monitors. **Save …** stores it as JSON, **Load …** shows it again. |
 | The Miniserver can no longer switch a device | The PLC switches this device, so it is locked for the Miniserver. Remove the output from the logic. |
 
 More technical cases (graphics, logs, installation via SSH) are handled by support or the technical reference for

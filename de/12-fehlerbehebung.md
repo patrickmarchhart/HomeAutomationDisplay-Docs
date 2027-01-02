@@ -21,7 +21,7 @@
 | Kein WLAN nach einer Neuinstallation | Am Display „Netzwerk einrichten“ → WLAN neu verbinden. |
 | Kalender: „Kalender nicht lesbar“ | Link im Config-Tool mit **Prüfen** testen. Bei Google die *Privatadresse* (iCal) verwenden, nicht die öffentliche Adresse eines privaten Kalenders. |
 
-## Nuki, Shelly, Modbus
+## Nuki, Shelly, Miniserver
 
 | Problem | Lösung |
 |---|---|
@@ -30,10 +30,10 @@
 | Shelly BLU zeigt keine Werte | Taste am Gerät drücken; bei verschlüsselten Geräten Schlüssel prüfen – siehe [Shelly](07-shelly.md) |
 | Shelly-Steckdose nicht erreichbar | Feste Adresse prüfen, **Verbindung testen** |
 | Älteres Shelly-Gerät (Gen1) wird nicht gefunden | Zuerst mit der Shelly-App ins WLAN bringen, dann **Im WLAN suchen** – siehe [Shelly](07-shelly.md#ältere-shelly-geräte-gen1) |
-| Shelly-Licht geht nur ein/aus | SMART-Aktor über einen Merker (Smartaktor) anschließen – siehe [Shelly](07-shelly.md#lichtgeräte-vom-miniserver-steuern) |
+| Shelly-Licht geht nur ein/aus | Den SMART Aktor direkt an den Ausgang `AQ` der Lichtsteuerung anschließen – siehe [Shelly](07-shelly.md#lichtgeräte-vom-miniserver-steuern) |
 | Präsenzmelder erkennt an der falschen Stelle | **Zonen und Sensoreinstellungen …**: Montagehöhe prüfen, **Neigung kalibrieren**, Zonen mit den roten Punkten abgleichen – siehe [Shelly](07-shelly.md#präsenzmelder-presence-gen4) |
-| Miniserver bekommt keine Modbus-Werte | Feste IP des Displays, Adresse des Modbus-Servers in Loxone Config, Port 502 – siehe [Modbus](05-modbus.md) |
-| Nach „Modbus im Miniserver-Programm“ fehlt etwas in Loxone Config | Projekt **vom Miniserver** laden, nicht die alte Datei vom PC |
+| Miniserver bekommt keine Werte | Feste IP des Displays, Adresse der Gegenstelle und eigene ID des Miniservers in Loxone Config; bei Verschlüsselung dasselbe Passwort – siehe [Miniserver](05-modbus.md) |
+| Nach „Display im Miniserver-Programm“ fehlt etwas in Loxone Config | Projekt **vom Miniserver** laden, nicht die alte Datei vom PC |
 
 ## PLC
 
@@ -45,6 +45,7 @@
 | Display zeigt „PLC überlastet“ | Die Logik braucht länger als ein Zyklus. Im Editor die Zykluszeit erhöhen (z. B. 100 ms) oder die Logik vereinfachen. |
 | Schaltuhr schaltet nicht | Das Display braucht die richtige Uhrzeit (Internet bzw. Zeitserver). Ohne Uhrzeit schaltet die Schaltuhr nicht. |
 | Eine PLC-Kachel fehlt in der Bausteinliste | Im Zahnrad-Fenster des Bausteins „Am Display anzeigen“ ankreuzen und die Logik übertragen. |
+| Werte kommen nicht an oder die Verschlüsselung klappt nicht | Im Tool *Display → Wartung → Diagnose (Logs)* den Reiter **Interkommunikation** öffnen und **Start** drücken. Der Monitor zeigt jedes Paket mit Inhalt und bei verworfenen Paketen den Grund (z. B. „Kennwort passt nicht“, falscher Seed). Für Bluetooth-Geräte und Modbus gibt es eigene Monitore. Mit **Speichern …** als JSON sichern, mit **Laden …** wieder ansehen. |
 | Der Miniserver kann ein Gerät nicht mehr schalten | Die PLC schaltet dieses Gerät; es ist dann für den Miniserver gesperrt. Den Ausgang in der Logik entfernen. |
 
 Weitere technische Fälle (Grafik, Protokolle, Installation per SSH) klärt der Support bzw. die technische Referenz für

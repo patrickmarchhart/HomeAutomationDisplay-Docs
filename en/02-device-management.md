@@ -79,7 +79,7 @@ The symbol next to the magnifier (or menu *Display → Device management …*) o
 | Column | Meaning |
 |---|---|
 | Name, address | **double-click** to change them (a new address ends an open connection) |
-| Serial number | ID of the display in MAC notation (e.g. 00:00:4E:FF:12:34); its last 4 characters are the display ID of the [intercommunication](05-modbus.md#network-intercommunication) |
+| Serial number | ID of the display in MAC notation (e.g. 00:00:4E:FF:12:34); its last 4 characters are the display ID of the [intercommunication](05-modbus.md) |
 | Status | ● online / ○ offline; **bold** = connected right now; a turning circle and the bar below show that it is still being checked |
 | Version | installed software; **red** = older than the version in the tool → [Software update](10-software-update.md) |
 | Login | whether a password is stored |

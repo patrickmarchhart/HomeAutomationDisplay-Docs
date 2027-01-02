@@ -5,8 +5,8 @@
 **Dauer:** 5–10 Minuten pro Gerät · **Sie brauchen:** ein verbundenes Display, das im **WLAN** oder LAN ist, und
 das Shelly-Gerät in Bluetooth-Reichweite.
 
-Shelly-Geräte haben **keine eigene Kachel**. Das Display liest und schaltet sie und gibt alles per **Modbus** an den
-Miniserver weiter ([Modbus](05-modbus.md)). In Loxone Config verwenden Sie sie dann wie jeden anderen Eingang oder
+Shelly-Geräte haben **keine eigene Kachel**. Das Display liest und schaltet sie und gibt alles über die **Netzwerk-Interkommunikation**
+an den Miniserver weiter ([Miniserver](05-modbus.md)). In Loxone Config verwenden Sie sie dann wie jeden anderen Eingang oder
 Ausgang.
 
 Es gibt drei Arten:
@@ -85,36 +85,19 @@ Zusatz **(Gen1)**, z. B. „Dimmer 2 (Gen1)“. Auswählen, Passwort eingeben, f
 
 ### Lichtgeräte vom Miniserver steuern
 
-Für jedes Lichtgerät (Dimmer, RGB, RGBW, Tunable White, Bulbs; auch Gen1) legt **Modbus-Konfiguration speichern**
-je Kanal zwei Aktoren im Miniserver-Programm an:
+Für jedes Lichtgerät (Dimmer, RGB, RGBW, Tunable White, Bulbs; auch Gen1) bekommt die Gegenstelle je Kanal zwei
+Ausgänge im Miniserver-Programm:
 
-![Shelly-Dimmer mit Modbus-IOs](img/tool_shelly_light.png)
+![Shelly-Dimmer mit Miniserver-IOs](img/tool_shelly_light.png)
 
-| Aktor | Wofür | Anschließen |
+| Ausgang | Wofür | Anschließen |
 |---|---|---|
 | **Dimmer Aktor** | einfaches Dimmen 0–100 % | Analogausgang einer Lichtsteuerung oder eines Dimmer-Bausteins. Den Ausgang auf **0–100 %** stellen, sonst kommt nur 0–10 an |
-| **SMART Aktor** | Smart-Wert: Helligkeit, Farbe bzw. Farbtemperatur und **Überblendzeit** | über einen **Merker** an den Ausgang `AQ` der Lichtsteuerung (siehe unten) |
+| **SMART Aktor** | Smart-Wert: Helligkeit, Farbe bzw. Farbtemperatur und **Überblendzeit** | direkt an den Ausgang `AQ` der Lichtsteuerung |
 
-Den SMART-Aktor schließen Sie in Loxone Config so an:
-
-1. Einen **Merker** anlegen und als Typ den passenden Smartaktor wählen:
-
-   | Shelly-Gerät | Typ des Merkers |
-   |---|---|
-   | Dimmer (ein Kanal) | **Smartaktor Einzelkanal** |
-   | Tunable White (CCT) | **Smartaktor Tunable White** |
-   | RGBW | **Smartaktor RGBW** |
-   | RGB | **Smartaktor RGBW** (der Weiß-Kanal bleibt ungenutzt) |
-
-2. Den Merker in der Lichtsteuerung als Ausgang verwenden: Ausgang `AQ` der Lichtsteuerung → Merker.
-3. Den Merker mit dem **SMART Aktor** des Shelly-Geräts verbinden und das Programm speichern.
-
-Ohne Merker schickt der Miniserver nur Ein/Aus (0 oder 1). Der SMART-Aktor muss den Datentyp **64-Bit Double**
-haben – das Config-Tool legt ihn so an. Die Überblendzeit kommt aus der Lichtsteuerung (z. B. 1 s beim Schalten,
-0,2 s beim Dimmen) und wird an den Shelly weitergegeben. Die Hinweise stehen auch im Hinweistext des Aktors.
-
-Bei der **Netzwerk-Interkommunikation** ist der SMART Aktor ein echter Smartaktor-Ausgang der Gegenstelle: den
-Ausgang `AQ` der Lichtsteuerung direkt verbinden, ohne Merker ([Interkommunikation](05-modbus.md#netzwerk-interkommunikation)).
+Der SMART Aktor ist ein echter **Smartaktor-Ausgang** der Gegenstelle (Einzelkanal, Tunable White oder RGBW – passend
+zum Gerät; RGB nutzt RGBW ohne Weiß). Ein Merker ist nicht nötig. Die Überblendzeit kommt aus der Lichtsteuerung
+(z. B. 1 s beim Schalten, 0,2 s beim Dimmen) und wird an den Shelly weitergegeben.
 
 ### Präsenzmelder (Presence Gen4)
 
@@ -142,12 +125,12 @@ fest – die Shelly-App brauchen Sie dafür nicht.
 **Wiederherstellen …** schreibt sie zurück (z. B. nach einem Tausch). **Als Vorlage speichern …** und **Vorlage
 anwenden …** übertragen Zonen und Einstellungen auf einen anderen Präsenzmelder.
 
-Im Miniserver kommen die Hauptzone und bis zu 4 weitere Zonen als eigene Anwesenheits-Eingänge an (siehe *Modbus-IOs* in den Plug-in-Einstellungen).
+Im Miniserver kommen die Hauptzone und bis zu 4 weitere Zonen als eigene Anwesenheits-Eingänge an (siehe *Miniserver-IOs* in den Plug-in-Einstellungen).
 
 ## Danach
 
 1. **Auf Display übertragen**.
-2. **Modbus im Miniserver-Programm …** – siehe [Modbus](05-modbus.md).
+2. **Display im Miniserver-Programm …** – siehe [Miniserver](05-modbus.md).
 
 ## Probleme
 

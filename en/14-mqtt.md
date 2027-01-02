@@ -6,7 +6,7 @@ The Loxone Miniserver does not speak MQTT. Many devices do: **Zigbee2MQTT** (Zig
 brand), **Tasmota** plugs, **Shelly**, **ESPHome**, weather stations, inverters …
 
 The display is the **MQTT broker** of the home network for them. An **MQTT device** in the config tool turns topics
-into **inputs** of the Miniserver and its **outputs** into messages – over [Modbus](05-modbus.md), like the other
+into **inputs** of the Miniserver and its **outputs** into messages – over the [network intercommunication](05-modbus.md), like the other
 plug-ins. No extra server (e.g. Mosquitto) is needed.
 
 > Requires display version 0.120.0 or newer (the update also opens port 1883 in the firewall of the display).
@@ -55,7 +55,7 @@ digital input. For well-known devices the **switch command** comes along:
 | Tasmota | `stat/<name>/POWER` | `cmnd/<name>/POWER` with `ON` / `OFF` |
 | Shelly Gen2 | `<id>/status/switch:0` → field `output` | `<id>/command/switch:0` with `on` / `off` |
 
-![MQTT device with values, command and Modbus IOs](img/tool_mqtt.png)
+![MQTT device with values, command and Miniserver IOs](img/tool_mqtt.png)
 
 ## 4. Values and commands
 
@@ -80,13 +80,13 @@ Until the first message arrives the register reads **65535**.
 Each device also has two registers: **MQTT reachable** (1 = a message within the last 10 minutes) and **MQTT age**
 (seconds since the last message).
 
-On the right of the window are the [Modbus IOs](05-modbus.md#plug-ins-from-address-10); after saving and the transfer
+On the right of the window are the [Miniserver IOs](05-modbus.md#the-ios-of-the-devices); after saving and the transfer
 into the Miniserver program they are in Loxone Config.
 
 ## Security
 
 - Use it only in the **home network**; do not open port 1883 in the router.
 - Without login only if you trust every device in the network.
-- MQTT is not encrypted – like Modbus TCP.
+- MQTT is not encrypted.
 - The broker keeps everything in memory only (at most 50 clients, messages up to 64 kB, 2000 topics); after a
   restart the devices send their values again.

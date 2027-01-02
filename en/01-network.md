@@ -43,7 +43,7 @@ You need the address (e.g. `192.168.1.24`) if the config tool does not find the 
 
 **Recommendation:** give the display a **fixed IP address** in the router (FRITZ!Box: Home Network → Network → edit
 device → “Always assign this network device the same IPv4 address”). This matters once the Miniserver talks to the
-display over network intercommunication or Modbus ([Miniserver](05-modbus.md)).
+display over network intercommunication ([Miniserver](05-modbus.md)).
 
 You can also do this on the display: Settings → **Network** → **IP settings …** → “Static”.
 

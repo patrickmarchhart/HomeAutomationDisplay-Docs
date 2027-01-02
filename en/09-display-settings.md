@@ -48,7 +48,7 @@ More, also about the LAN cable: [Network setup](01-network.md).
 This tab is long – swipe up to see the further sections.
 
 **Brightness**
-- **Brightness comes from** – **Settings**: you set it here with the slider. **Modbus TCP**: the Miniserver sets it
+- **Brightness comes from** – **Settings**: you set it here with the slider. **Miniserver**: the Miniserver sets it
   (e.g. depending on daylight); the slider is locked then.
 - **Brightness** – how bright the display is in operation.
 
@@ -80,7 +80,7 @@ In night mode everything is drawn dark and in a warm colour – pleasant in the 
 - **Brightness in night mode** – brightness of the screen at night.
 - **Preview (10 s)** – shows the night mode briefly.
 
-The Miniserver switches it on and off: Modbus output **Night mode**, e.g. with a timer (see [Modbus](05-modbus.md)).
+The Miniserver switches it on and off: output **Night mode**, e.g. with a timer (see [Miniserver](05-modbus.md)).
 
 **Language**
 Shown here for information only. It is set in the config tool under **View → Language** – it applies to the config
@@ -91,8 +91,8 @@ tool and all displays; “automatic” takes the language of the Miniserver.
 ![Sound](img/display_settings_sound.png)
 
 **Bell**
-The Miniserver rings it: Modbus output **Bell**, a short pulse (see [Modbus](05-modbus.md)).
-- **Volume comes from** – **Settings** (slider) or **Modbus TCP** (the Miniserver sets it).
+The Miniserver rings it: output **Bell**, a short pulse (see [Miniserver](05-modbus.md)).
+- **Volume comes from** – **Settings** (slider) or **Miniserver** (the Miniserver sets it).
 - **Sound** – the button shows the chosen bell sound; a tap opens the list. Tapping a sound chooses and plays it,
   the list closes again. **▶ Test** plays the sound once more.
 - Upload own sounds (MP3/WAV) in the config tool under *Display → Maintenance → Alarm sounds (own MP3/WAV) …*.
@@ -145,7 +145,7 @@ Without a settings PIN anyone at the display can change these data – you set t
 
 Everything about the device (no picture, because it shows real network data):
 - **Version**, **Serial number**, **Device name**, hostname, IP and MAC address.
-- Miniserver connection, **Modbus TCP** with port and access (“Miniserver only” or “everyone in the network”).
+- Miniserver connection, **network intercommunication** with port and access (“Miniserver only” or “everyone in the network”).
 - CPU, RAM, storage (flash) with wear, CPU history, **Last hang**.
 
 Buttons – each must be **tapped twice** for safety:

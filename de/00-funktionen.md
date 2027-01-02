@@ -195,7 +195,7 @@ Nuki Smart Lock und Nuki Opener verbinden sich per Bluetooth direkt mit dem Disp
 aufsperren, Tür öffnen, Akkustand sehen. Und weil der Zustand auch im Miniserver ankommt, kann z. B. „Haus
 verlassen“ automatisch prüfen, ob abgesperrt ist.
 
-Auch der **Miniserver steuert Schloss und Opener über Interkommunikation oder Modbus TCP** – das Display ist dabei die Brücke:
+Auch der **Miniserver steuert Schloss und Opener über die Netzwerk-Interkommunikation** – das Display ist dabei die Brücke:
 
 | | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
 |---|---|---|
@@ -203,7 +203,7 @@ Auch der **Miniserver steuert Schloss und Opener über Interkommunikation oder M
 | **Opener** | Ring to Open ein/aus, Tür öffnen, Daueröffnung ein/aus | Zustand, Ring to Open, Daueröffnung, Akku, letzte Aktion, Fehler |
 
 So sperrt z. B. „Haus verlassen“ die Tür automatisch zu, oder die Klingel öffnet tagsüber für den Paketdienst. Das
-Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Programm ein ([Modbus](05-modbus.md)).
+Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Programm ein ([Miniserver](05-modbus.md)).
 
 | Nuki Smart Lock | Nuki Opener |
 |---|---|
@@ -222,7 +222,7 @@ erweitern Sie Ihr Loxone-System günstig und ohne Verkabelung. Änderungen komme
 |---|---|
 | ![Shelly BLU Tür/Fenster](img/tool_shelly_sensor.png) | ![Shelly-Steckdose](img/tool_shelly_plug.png) |
 
-Der Miniserver liest und schaltet alles über die **Netzwerk-Interkommunikation** oder **Modbus TCP** – das Display ist die Brücke:
+Der Miniserver liest und schaltet alles über die **Netzwerk-Interkommunikation** – das Display ist die Brücke:
 
 | Gerät | Ausgänge (Miniserver schaltet) | Eingänge (Miniserver liest) |
 |---|---|---|
@@ -233,7 +233,7 @@ Der Miniserver liest und schaltet alles über die **Netzwerk-Interkommunikation*
 | **Wetterstation** | – | Temperatur, Feuchte, Luftdruck, Wind, Böen, Windrichtung, Regen, UV, Helligkeit, Taupunkt |
 
 Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch gleich ins Miniserver-Programm ein
-([Modbus](05-modbus.md)).
+([Miniserver](05-modbus.md)).
 
 **Radar-Präsenzmelder Shelly Presence Gen4:** Anders als ein klassischer Bewegungsmelder erkennt das Radar
 Personen auch, wenn sie ruhig auf dem Sofa sitzen oder am Schreibtisch arbeiten. Neben der Hauptzone legen Sie bis
@@ -266,10 +266,10 @@ Abends wird das ganze Display dunkel und warm: Seiten, Kacheln und Uhr erscheine
 Wahl, z. B. Bernstein, mit eigener, sehr niedriger Helligkeit. Kein grelles Weiß im Schlaf- oder Kinderzimmer – und
 trotzdem bleibt alles lesbar und bedienbar.
 
-Den Nachtmodus schaltet Ihr Miniserver: über eine Schaltuhr, mit „Gute Nacht“ oder wenn das Licht ausgeht – per
-Modbus, ohne zusätzliche Verkabelung. Farbe, Farbhelligkeit und Helligkeit stellen Sie am Display ein; **Vorschau
+Den Nachtmodus schaltet Ihr Miniserver: über eine Schaltuhr, mit „Gute Nacht“ oder wenn das Licht ausgeht – über
+die Netzwerk-Interkommunikation, ohne zusätzliche Verkabelung. Farbe, Farbhelligkeit und Helligkeit stellen Sie am Display ein; **Vorschau
 (10 s)** zeigt sofort das Ergebnis. [Einstellungen am Display](09-einstellungen-display.md) ·
-[Modbus](05-modbus.md)
+[Miniserver](05-modbus.md)
 
 | Tag | Nacht |
 |---|---|
@@ -304,8 +304,7 @@ Geräte: Batterie schwach, Gerät offline. So bemerken Sie Probleme, bevor sie s
 ## Verbindet sich nahtlos mit dem Miniserver
 
 Alles, was das Display weiß und kann – Nuki, Shelly, Kalender, Wetter, Helligkeit, Nachtmodus – steht dem Miniserver
-über die **Loxone Netzwerk-Interkommunikation** oder **Modbus TCP** zur Verfügung, in beide Richtungen. Bei der
-Interkommunikation ist jedes Gerät eine eigene Gegenstelle mit dem Namen „Gerät - Raum“ – Shelly-Lichter sogar als
+über die **Loxone Netzwerk-Interkommunikation** zur Verfügung, in beide Richtungen, auf Wunsch verschlüsselt. Jedes Gerät eine eigene Gegenstelle mit dem Namen „Gerät - Raum“ – Shelly-Lichter sogar als
 echte Smartaktoren. Das Config-Tool trägt die Ein- und Ausgänge auf Wunsch **automatisch in Ihr Miniserver-Programm**
 ein und hält Namen, Räume und Kategorien dort aktuell. Kein Abtippen von Adressen.
 
@@ -313,9 +312,9 @@ ein und hält Namen, Räume und Kategorien dort aktuell. Kein Abtippen von Adres
 und direkt** an den Miniserver, ohne auf die nächste Abfrage zu warten. So reagiert Ihre Loxone-Programmierung ohne
 Verzögerung.
 
-![Modbus-Übersicht](img/tool_modbus_overview.png)
+![Übersicht der Miniserver-IOs](img/tool_modbus_overview.png)
 
-[Modbus, Interkommunikation und Miniserver](05-modbus.md)
+[Netzwerk-Interkommunikation und Miniserver](05-modbus.md)
 
 ## Ein Programm für alle Displays
 
@@ -357,7 +356,7 @@ Cloud-Konto.
 | **Am Display** | Bildschirmschoner mit großer Uhr, Nachtmodus, Wecker, Klingel, Meldungen des Miniservers |
 | **Geräte direkt am Display** | Nuki Smart Lock und Opener (Bluetooth), Shelly BLU-Sensoren, Shelly WLAN-Steckdosen, -Relais, -Dimmer, -RGBW und -Lampen (Gen1 bis Gen4) und Radar-Präsenzmelder (Presence Gen4), Bambu-Lab-3D-Drucker, MQTT-Broker für Zigbee2MQTT, Tasmota, Shelly, ESPHome … |
 | **Dienste aus dem Internet** | Wettervorhersage mit Pollenwarnung (Open-Meteo), Abfahrten der Wiener Linien und der ÖBB (inoffiziell) in Echtzeit, PV-Ertragsprognose für bis zu 6 Dachflächen, Kalender im ICS-Format, nur lesend (Google, Outlook, iCloud …) |
-| **Miniserver-Anbindung** | Netzwerk-Interkommunikation oder Modbus TCP in beide Richtungen, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
+| **Miniserver-Anbindung** | Netzwerk-Interkommunikation in beide Richtungen, auf Wunsch verschlüsselt, Änderungen werden sofort übertragen; das Config-Tool schreibt die Ein-/Ausgänge **automatisch ins Miniserver-Programm** |
 | **Verwaltung** | Displays im Netzwerk finden und identifizieren, mehrere Displays, Updates für alle auf einmal, Config-Tool aktualisiert sich selbst, Backup und Wiederherstellung |
 | **Sicherheit** | Visualisierungspasswort für Alarm & Co. per Ziffernblock oder Tastatur, Passwort für den Zugang, Einstellungs-PIN, verschlüsselte und signierte Updates, Firewall |
 | **Sprachen** | Deutsch und Englisch (automatisch wie der Miniserver) |
